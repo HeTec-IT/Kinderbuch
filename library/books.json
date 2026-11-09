@@ -367,6 +367,21 @@
       "showCover": true,
       "pageWidth": 1673,
       "pageHeight": 2400
+    },
+    {
+      "id": "repo-lio-wunderhaus-feuerwehrauto",
+      "dir": "lio-wunderhaus-feuerwehrauto",
+      "title": "Lio und das Feuerwehrauto Fips",
+      "subtitle": "",
+      "category": "Deutsch",
+      "order": 7,
+      "rev": 1,
+      "pages": 19,
+      "pageAspect": 0.63,
+      "layout": "spread",
+      "showCover": true,
+      "pageWidth": 1512,
+      "pageHeight": 2400
     }
   ],
   "removed": [
