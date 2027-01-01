@@ -7,15 +7,17 @@ import { tierKlang, tierWort } from "./leser.js";
 /* Fenster im Ort (Mitte x/y, Radius) als Anteil von Breite/Höhe der Zeichnung 600×780 */
 export const ORTE = {
   ballon: { x: 0.5, y: 0.336, r: 0.287, hoch: 4 }, haus: { x: 0.5, y: 0.5026, r: 0.28, hoch: 0 }, pilz: { x: 0.5, y: 0.6026, r: 0.267, hoch: 0 },
-  rakete: { x: 0.5, y: 0.4333, r: 0.2634, hoch: 2 }, baum: { x: 0.5, y: 0.3718, r: 0.2734, hoch: 0 }
+  rakete: { x: 0.5, y: 0.4333, r: 0.2634, hoch: 2 }, baum: { x: 0.5, y: 0.3718, r: 0.2734, hoch: 0 },
+  memory: { x: 0.5, y: 0.5641, r: 0.2767, hoch: 0 }       // kein Buch, sondern das Eier-Spiel
 };
 const FOLGE = ["pilz", "haus", "baum", "ballon", "rakete"];
 const TIEFE = [0, 2.5, -1.5, 1.5, -0.5];       // damit nicht alles auf einer Linie steht
 
 export class Welt {
-  constructor(wurzel, { oeffne, eltern, einstellung }) {
+  constructor(wurzel, { oeffne, memory, eltern, einstellung }) {
     this.w = wurzel;
     this.oeffne = oeffne;
+    this.memory = memory;
     this.einstellung = einstellung;
     this.urls = [];
     this.himmel = el("div", { class: "himmel" }, [
@@ -69,26 +71,28 @@ export class Welt {
       const c = b.buch.cover || {};
       const u = await bildAdresse(b, c.bild);
       this.urls.push(u);
-      const art = ORTE[b.buch.ort] ? b.buch.ort : FOLGE[i % FOLGE.length];
-      const o = ORTE[art], f = c.fokus || [50, 45];
-      const fenster = el("span", { class: "fenster", style: { left: (o.x - o.r) * 100 + "%", top: `calc(${o.y * 100}% - ${o.r} * var(--b))`, width: o.r * 200 + "%" } }, [
-        el("img", { src: u, alt: "", draggable: false, style: { objectPosition: `${f[0]}% ${f[1]}%` } })
-      ]);
-      const knopf = el("button", { class: "ort " + art, type: "button", "aria-label": tx(b.buch.titel, s) }, [fenster, el("img", { class: "zeichnung", src: `img/ort-${art}.webp`, alt: "", draggable: false })]);
-      knopf.addEventListener("click", () => this.tauche(b, knopf, u));
-      const platz = el("div", { class: "platz", style: { "--hoch": o.hoch + TIEFE[i % TIEFE.length] } }, [
-        knopf,
-        el("div", { class: "schild", text: tx(b.buch.titel, s) }),
-        b.fertig ? this.tier(b) : this.ei(b)
-      ]);
-      teile.push(platz);
+      const art = FOLGE.includes(b.buch.ort) ? b.buch.ort : FOLGE[i % FOLGE.length];
+      teile.push(this.platz(art, tx(b.buch.titel, s), u, c.fokus || [50, 45], TIEFE[i % TIEFE.length], () => this.oeffne(b), b.fertig ? this.tier(b) : this.ei(b)));
       i++;
     }
+    // Das Memory-Haus steht immer ganz vorn
+    if (teile.length) teile.unshift(this.platz("memory", s === "pt" ? "Casa da Memória" : "Memory-Haus", "img/memory-fenster.webp", [50, 50], 0, () => this.memory()));
     this.streifen.replaceChildren(...teile);
     if (!buecher.length) this.streifen.append(el("p", { class: "leer", text: "Hier wachsen bald Bücher." }));
     alt.forEach(gibFrei);
     for (const l of [...this.lagen, this.gras]) l.kachel = 0;
     this.schiebe();
+  }
+
+  /** Ein Ort in der Landschaft: Haus mit rundem Fenster, Schild und etwas daneben */
+  platz(art, name, url, fokus, tiefe, oeffne, daneben = null) {
+    const o = ORTE[art], stelle = `${fokus[0]}% ${fokus[1]}%`;
+    const fenster = el("span", { class: "fenster", style: { left: (o.x - o.r) * 100 + "%", top: `calc(${o.y * 100}% - ${o.r} * var(--b))`, width: o.r * 200 + "%" } }, [
+      el("img", { src: url, alt: "", draggable: false, style: { objectPosition: stelle } })
+    ]);
+    const knopf = el("button", { class: "ort " + art, type: "button", "aria-label": name }, [fenster, el("img", { class: "zeichnung", src: `img/ort-${art}.webp`, alt: "", draggable: false })]);
+    knopf.addEventListener("click", () => this.tauche(knopf, url, stelle, oeffne));
+    return el("div", { class: "platz", style: { "--hoch": o.hoch + tiefe } }, [knopf, el("div", { class: "schild", text: name }), daneben]);
   }
 
   ei(b) {
@@ -135,15 +139,15 @@ export class Welt {
   }
 
   /** In das Fenster eintauchen */
-  async tauche(b, knopf, url) {
+  async tauche(knopf, url, stelle, oeffne) {
     if (this.taucht) return;
     this.taucht = true;
     spiele("huiii");
     const r = knopf.querySelector(".fenster").getBoundingClientRect(), q = this.w.getBoundingClientRect();
-    const iris = el("div", { class: "iris", style: { "--x": r.left - q.left + r.width / 2 + "px", "--y": r.top - q.top + r.height / 2 + "px", "--r": r.width / 2 + "px", "--weit": Math.hypot(q.width, q.height) + "px" } }, [el("img", { src: url, alt: "", style: { objectPosition: (b.buch.cover.fokus || [50, 45]).map((v) => v + "%").join(" ") } })]);
+    const iris = el("div", { class: "iris", style: { "--x": r.left - q.left + r.width / 2 + "px", "--y": r.top - q.top + r.height / 2 + "px", "--r": r.width / 2 + "px", "--weit": Math.hypot(q.width, q.height) + "px" } }, [el("img", { src: url, alt: "", style: { objectPosition: stelle } })]);
     this.w.append(iris);
     const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    await Promise.all([schlaf(ruhig ? 50 : 560), this.oeffne(b)]);
+    await Promise.all([schlaf(ruhig ? 50 : 560), oeffne()]);
     iris.remove();
     this.taucht = false;
   }

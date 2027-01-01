@@ -12,6 +12,7 @@ const FORM = {
   note: (x) => { x.beginPath(); x.ellipse(-0.35, 0.65, 0.42, 0.3, -0.3, 0, 7); x.fill(); x.fillRect(-0.02, -1, 0.16, 1.65); x.beginPath(); x.moveTo(0.1, -1); x.quadraticCurveTo(0.8, -0.7, 0.65, 0); x.quadraticCurveTo(0.55, -0.45, 0.1, -0.5); x.fill(); },
   tropfen: (x) => { x.beginPath(); x.moveTo(0, -1); x.quadraticCurveTo(0.75, 0.1, 0.55, 0.5); x.arc(0, 0.45, 0.55, 0, Math.PI); x.quadraticCurveTo(-0.75, 0.1, 0, -1); x.fill(); },
   blase: (x) => { x.globalAlpha *= 0.85; x.lineWidth = 0.12; x.beginPath(); x.arc(0, 0, 0.92, 0, 7); x.fillStyle = "rgba(255,255,255,.22)"; x.fill(); x.strokeStyle = "rgba(255,255,255,.95)"; x.stroke(); x.beginPath(); x.arc(-0.35, -0.38, 0.17, 0, 7); x.fillStyle = "#fff"; x.fill(); },
+  schale: (x) => { x.beginPath(); x.moveTo(-1, 0.3); x.lineTo(-0.35, -0.75); x.lineTo(0.15, -0.35); x.lineTo(0.85, -0.6); x.lineTo(0.6, 0.55); x.lineTo(-0.2, 0.75); x.closePath(); x.fill(); },
   schnipsel: (x) => x.fillRect(-0.8, -0.45, 1.6, 0.9),
   blatt: (x) => { x.beginPath(); x.moveTo(-1, 0); x.quadraticCurveTo(0, -0.95, 1, 0); x.quadraticCurveTo(0, 0.95, -1, 0); x.fill(); },
   punkt: (x) => { x.beginPath(); x.arc(0, 0, 1, 0, 7); x.fill(); },
@@ -28,6 +29,7 @@ const STOSS = {
   blasen: () => ({ form: "blase", farbe: "#fff", g: -16, leben: z(1, 1.9), s: z(0.8, 2) }),
   funken: () => ({ form: "punkt", farbe: wahl(["#FFC72C", "#FF9F2E", "#E9493B"]), g: -10, leben: z(0.4, 0.9), s: z(0.25, 0.6) }),
   konfetti: () => ({ form: wahl(["schnipsel", "schnipsel", "stern", "punkt"]), farbe: wahl(FARBEN), g: 42, leben: z(1.1, 2), s: z(0.5, 0.95), dreh: z(-9, 9) }),
+  schalen: () => ({ form: "schale", farbe: wahl(["#FFFDF7", "#FFFDF7", "#FFFDF7", "#E9493B", "#2F9FC8", "#FFC72C"]), g: 64, leben: z(0.6, 1.1), s: z(0.55, 1.25), dreh: z(-11, 11) }),
   rauch: () => ({ form: "punkt", farbe: wahl(["rgba(150,190,90,.5)", "rgba(180,210,120,.5)"]), g: -12, leben: z(0.7, 1.3), s: z(1.4, 2.8), wachs: 1.3 })
 };
 

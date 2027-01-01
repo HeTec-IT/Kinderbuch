@@ -1,7 +1,7 @@
 /* Service Worker: hält die App selbst offline bereit. Die Bücher liegen in der Datenbank des Geräts
    (IndexedDB) und werden hier weder gespeichert noch gelöscht.
    Bei jeder Änderung an der App: VERSION erhöhen. Neue Dateien unten eintragen. */
-const VERSION = "3.2.3";
+const VERSION = "3.3.0";
 const LAGER = "buecherwelt-" + VERSION;
 const APP = [
   "./",
@@ -17,6 +17,7 @@ const APP = [
   "js/import.js",
   "js/klang.js",
   "js/leser.js",
+  "js/memory.js",
   "js/pdf-tools.js",
   "js/spiele.js",
   "js/teilchen.js",
@@ -36,14 +37,18 @@ const APP = [
   "img/land-gras.webp",
   "img/land-huegel.webp",
   "img/land-wiese.webp",
+  "img/memory-fenster.webp",
   "img/mond.webp",
+  "img/nest.webp",
   "img/ort-ballon.webp",
   "img/ort-baum.webp",
   "img/ort-haus.webp",
+  "img/ort-memory.webp",
   "img/ort-pilz.webp",
   "img/ort-rakete.webp",
   "img/schnecke.webp",
   "img/sonne.webp",
+  "img/stall.webp",
   "img/tier-dino.webp",
   "img/tier-elefant.webp",
   "img/tier-ente.webp",
@@ -56,6 +61,7 @@ const APP = [
   "img/tier-kuh.webp",
   "img/tier-schaf.webp",
   "img/tier-schwein.webp",
+  "img/tier-stern.webp",
   "img/wolke-1.webp",
   "img/wolke-2.webp",
   "icons/apple-touch-icon.png",

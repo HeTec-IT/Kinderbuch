@@ -228,6 +228,44 @@ img { display: block; -webkit-user-drag: none; }
 .endewort { font: 700 clamp(20px, 3.8vmin, 34px)/1.2 var(--titel); margin: 0; background: var(--papier); padding: .4em 1em .3em; border-radius: 20px 26px 18px 28px; box-shadow: 0 5px 0 rgba(31, 42, 86, .2); max-width: 90vw; }
 .endeknoepfe { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; animation: aufploppen .5s .9s both; }
 
+/* ---------- Memory-Haus: 15 Nester auf Brettern ---------- */
+.mspiel { --sp: 5; --re: 3; --hh: 100vh; --z: min((100vw - 150px - var(--links) - var(--rechts)) / var(--sp), (var(--hh) - 20px - var(--oben) - var(--unten)) / var(--re) / 1.16); position: fixed; inset: 0; z-index: 10; overflow: hidden; display: grid; place-items: center; background: #2E8F8A url("../img/stall.webp") 50% 0 / 420px; touch-action: none; }
+@supports (height: 1dvh) { .mspiel { --hh: 100dvh; } }
+.mspiel[hidden] { display: none; }
+@media (orientation: portrait) {
+  .mspiel { --sp: 3; --re: 5; --z: min((100vw - 14px) / var(--sp), (var(--hh) - 92px - var(--oben) - var(--unten)) / var(--re) / 1.16); }
+  .mgitter { margin-top: calc(72px + var(--oben)); }
+}
+.mspiel .teilchen { z-index: 3; }
+.mgitter { display: grid; grid-template-columns: repeat(var(--sp), var(--z)); }
+.mei { position: relative; width: var(--z); height: calc(1.16 * var(--z)); animation: aufploppen .45s calc(var(--i) * 45ms) cubic-bezier(.3, 1.6, .5, 1) backwards; }
+.mei::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 10%; background: linear-gradient(#C98D52, #B0743A); box-shadow: 0 6px 8px rgba(10, 40, 40, .35); }
+.mei > * { position: absolute; left: 50%; pointer-events: none; }
+.mloch { bottom: 9%; width: 78%; height: 22%; margin-left: -39%; border-radius: 50%; background: #8A5A1C; }
+.mnest { bottom: 4%; width: 92%; margin-left: -46%; }
+.mganz, .moben, .munten { bottom: 13%; width: 62%; margin-left: -31%; transform-origin: 50% 90%; }
+.mtier { bottom: 14%; width: 82%; margin-left: -41%; transform-origin: 50% 92%; visibility: hidden; }
+.moben, .munten { visibility: hidden; }
+.mei.wackelt .mganz { animation: wackeln .5s; }
+.mei.wackelt .mtier, .mei.huepft .mtier { animation: sprung .7s; }
+.mei[data-stand="offen"] .mganz, .mei[data-stand="gefunden"] .mganz { visibility: hidden; }
+.mei[data-stand="offen"] .mtier, .mei[data-stand="gefunden"] .mtier { visibility: visible; animation: mschluepf .42s cubic-bezier(.3, 1.7, .5, 1); }
+.mei[data-stand="offen"] .munten { visibility: visible; }
+.mei[data-stand="offen"] .moben { visibility: visible; animation: mdeckel .6s ease-in forwards; }
+.mei[data-stand="gefunden"] .munten { visibility: visible; animation: mweg .5s ease-in forwards; }
+.mei[data-stand="gefunden"].huepft .mtier, .mei[data-stand="gefunden"].wackelt .mtier { animation: sprung .7s; }
+.mei.zugeht .mganz { animation: mzu .4s cubic-bezier(.3, 1.6, .5, 1); }
+.mei.guckt .mtier { visibility: visible; }
+.mei .mganz { transition: opacity .25s; }
+.mei.guckt .mganz { opacity: .16; }
+.jubel .mei .mtier { animation: sprung .8s calc(var(--i) * 70ms) infinite; }
+.mnochmal { position: absolute; z-index: 5; left: 50%; bottom: calc(5vmin + var(--unten)); translate: -50% 0; font-size: clamp(24px, 4.6vmin, 38px); min-height: clamp(64px, 11vmin, 92px); padding-inline: 1.3em; animation: aufploppen .5s cubic-bezier(.3, 1.8, .5, 1); }
+.mnochmal[hidden] { display: none; }
+@keyframes mschluepf { from { transform: translateY(20%) scale(.35); } }
+@keyframes mdeckel { to { transform: translate(70%, -95%) rotate(95deg); opacity: 0; } }
+@keyframes mweg { to { transform: translateY(35%) scale(.8); opacity: 0; } }
+@keyframes mzu { from { transform: scale(1.14, .7); } }
+
 .hoppla { position: fixed; z-index: 60; left: 50%; top: calc(16px + var(--oben)); transform: translateX(-50%); background: var(--papier); border-radius: 20px; padding: 12px 54px 12px 18px; box-shadow: 0 8px 24px rgba(22, 32, 74, .4); display: grid; gap: 4px; max-width: 92vw; }
 .hoppla b { font: 800 22px/1 var(--titel); }
 .hoppla button { justify-self: start; text-decoration: underline; min-height: 40px; }

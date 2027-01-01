@@ -126,6 +126,33 @@ for n in range(4): B[f'ei-{n}']=(220,290,1.3,g(f'<path d="{EI}" fill="#FFFDF7"/>
 Z='14 168 L40 146 L66 172 L92 144 L118 174 L144 146 L172 172 L206 150'
 B['ei-oben']=(220,290,1.3,g(f'<clipPath id="eo"><path d="M0 0H220V150 L{Z.split(" L")[-1]} '+' '.join('L'+x for x in reversed(Z.split(' L')[1:-1]))+' L14 168 L0 160Z"/></clipPath><g clip-path="url(#eo)"><path d="'+EI+'" fill="#FFFDF7"/>'+MUST+'</g>'),5)
 B['ei-unten']=(220,290,1.3,g(f'<clipPath id="eu"><path d="M0 290V168 L{Z} L220 150V290Z"/></clipPath><g clip-path="url(#eu)"><path d="'+EI+'" fill="#FFFDF7"/>'+MUST+'</g>'),5)
+# ---------- Memory-Haus (Hühnerhaus mit Eiern) ----------
+def klein(k,x,y,s,dreh=0): return f'<g transform="translate({x},{y}) rotate({dreh}) scale({s})">{B[k][3]}</g>'
+def halme_(x0,x1,y,h,f,seed,schritt=13):
+    """Strohkante: lauter kurze Halme nach unten"""
+    r=random.Random(seed); d=f'M{x0} {y-16} L{x1} {y-16} '; x=x1
+    while x>x0: d+=f'L{x:.0f} {y+r.uniform(.45,1)*h:.0f} L{x-schritt/2:.0f} {y+r.uniform(0,.3)*h:.0f} '; x-=schritt
+    return P(d+'Z',f)
+huhn=(P('M352 70 Q404 20 410 74 Q410 112 366 118Z','#F3EBDD')+P('M196 74 Q196 22 244 22 Q280 24 290 62 Q330 84 380 62 Q396 138 304 146 Q206 146 196 74Z','#FFFDF7')+
+ P('M222 26 q-6 -30 14 -26 q4 -18 18 -4 q18 -10 16 14 q2 10 -8 16z','#E9493B')+P('M198 62 l-28 12 l28 10z','#FFC72C')+P('M200 86 q-10 22 6 26 q14 -4 8 -24z','#E9493B')+auge(226,62,9)+backe(246,82,9)+P('M288 88 Q330 76 352 92 Q338 126 302 120 Q288 110 288 88Z','#F3EBDD'))
+ort('memory',600,780,300,440,166,
+ R(118,660,34,112,'#8A5A3B',6)+R(448,660,34,112,'#8A5A3B',6)+
+ R(78,262,444,430,'#2FA39A',10)+''.join(f'<path d="M{x} 268 V688" stroke="#1F7F79" stroke-width="6" opacity=".55"/>' for x in range(152,500,74))+
+ R(66,676,468,28,'#FFFDF7',8)+R(70,270,26,420,'#FFFDF7',8)+R(504,270,26,420,'#FFFDF7',8)+
+ f'<g transform="translate(0,16)">{huhn}</g>'+
+ P('M150 138 H450 L588 286 Q590 300 574 300 H26 Q10 300 12 286Z','#F2B632')+''.join(f'<path d="M{190+i*44} 146 L{92+i*83} 292" stroke="#C98A1C" stroke-width="5" opacity=".5"/>' for i in range(6))+
+ halme_(18,582,300,34,'#FFD45E',3)+halme_(146,454,148,22,'#FFD45E',4)+
+ P('M236 700 H364 L392 776 H208Z','#B9783F')+''.join(f'<path d="M{232-i*7} {716+i*19} H{368+i*7}" stroke="#8A5A3B" stroke-width="7" stroke-linecap="round"/>' for i in range(3))+
+ klein('ei-0',66,676,.36,-8)+klein('ei-1',136,690,.31,9)+klein('ei-0',436,692,.31,-6)+klein('ei-2',492,676,.36,8))
+B['memory-fenster']=(500,500,1.2,'<rect width="500" height="500" fill="#5B3A24"/>'+R(-20,-20,540,540,'#6E4A30')+''.join(f'<path d="M{x} 0 V500" stroke="#533420" stroke-width="7"/>' for x in range(70,500,90))+
+ klein('ei-0',18,176,.86,-10)+klein('ei-0',300,182,.86,10)+f'<g transform="translate(110,100) scale(.88)">{B["tier-dino"][3]}</g>'+klein('ei-oben',168,18,.74,-12)+klein('ei-unten',116,112,1.22)+
+ P('M-20 462 '+' '.join(f'L{x} {432+(x*37%23)} L{x+9} 462' for x in range(-12,520,18))+' V520 H-20Z','#F2B632')+P('M-20 488 '+' '.join(f'L{x} {462+(x*29%19)} L{x+8} 488' for x in range(-16,520,16))+' V520 H-20Z','#FFD45E'),5)
+r=random.Random(12)
+B['nest']=(320,150,1.3,P('M14 60 Q8 140 90 146 H230 Q312 140 306 60 Q300 44 270 62 Q160 104 50 62 Q20 44 14 60Z','#D99A26')+
+ ''.join(g(f'<path d="M{x:.0f} {y:.0f} q{l/2:.0f} {b:.0f} {l:.0f} {c:.0f}" stroke="{f}" stroke-width="7" fill="none" stroke-linecap="round"/>') for x,y,l,b,c,f in ((r.uniform(14,210),r.uniform(74,130),r.uniform(60,110),r.uniform(4,26),r.uniform(-16,10),r.choice(['#FFD45E','#F2B632','#FFE08A'])) for _ in range(20)) if True),4)
+B['tier-stern']=(320,320,1.3,stern(160,168,146,'#FFC72C',.56)+f'<g transform="translate(0,10)">{auge(126,150,14)}{auge(194,150,14)}{backe(96,180,14)}{backe(224,180,14)}<path d="M132 182 q28 32 56 0" stroke="{INK}" stroke-width="8" fill="none" stroke-linecap="round"/></g>',5)
+r=random.Random(3); BR=100
+B['stall']=(600,600,1,''.join(g(f'<rect x="{x-BR/2+2}" y="-30" width="{BR-4}" height="660" fill="{["#2E8F8A","#2B8782","#33968F"][(x//BR)%3]}"/>') for x in range(-BR,800,BR))+'<rect width="600" height="600" fill="none"/>'+''.join(f'<path d="M{x} -10 V610" stroke="#1C625E" stroke-width="5"/>' for x in range(50,600,BR))+''.join(f'<circle cx="{x}" cy="{y}" r="5" fill="#1C625E"/>' for x in range(100,700,BR) for y in (60,540)),0.01)
 # ---------- Himmel ----------
 strahl=' '.join(f'{200+(190 if i%2==0 else 142)*math.cos(math.radians(i*11.25)):.0f},{200+(190 if i%2==0 else 142)*math.sin(math.radians(i*11.25)):.0f}' for i in range(32))
 B['sonne']=(400,400,1,g(f'<polygon points="{strahl}" fill="#FF9F2E"/>')+C(200,200,126,'#FFCF33')+f'<g transform="translate(0,6)">{auge(160,186,13)}{auge(240,186,13)}{backe(132,218,16)}{backe(268,218,16)}<path d="M170 222 q30 30 60 0" stroke="{INK}" stroke-width="8" fill="none" stroke-linecap="round"/></g>',6)

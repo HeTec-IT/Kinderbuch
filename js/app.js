@@ -4,6 +4,7 @@ import { alleBuecher, aendereBuch, gleicheAb, ladeBilder, uebernimmAlte, wert, s
 import { starteAudio, setzeLautstaerke } from "./klang.js";
 import { Leser, TIER_FOLGE } from "./leser.js";
 import { Welt } from "./welt.js";
+import { Memory } from "./memory.js";
 
 const $ = (i) => document.getElementById(i);
 
@@ -42,8 +43,9 @@ function verlassenSchutz() {
 }
 
 /* ---------- Bausteine verbinden ---------- */
-const welt = new Welt($("welt"), { einstellung, oeffne: (b) => leser.oeffne(b), eltern: oeffneEltern });
+const welt = new Welt($("welt"), { einstellung, oeffne: (b) => leser.oeffne(b), memory: () => memory.oeffne(), eltern: oeffneEltern });
 const leser = new Leser($("leser"), { einstellung, zuHause: () => zeigeWelt() });
+const memory = new Memory($("memory"), { einstellung, zuHause: () => { if (wartet || neueVersion) zeigeWelt(); } });
 
 async function buecher() {
   const l = (await alleBuecher()).filter((b) => b.aktiv !== false);
@@ -59,8 +61,9 @@ async function buecher() {
 }
 let wartet = false;
 async function zeigeWelt() {
-  if (leser.offen) { wartet = true; return; }
+  if (leser.offen || memory.offen) { wartet = true; return; }
   wartet = false;
+  if (neueVersion) { location.reload(); return; }
   await welt.zeige(await buecher());
 }
 
@@ -69,9 +72,22 @@ async function oeffneEltern() {
   new Eltern($("eltern"), { einstellung, fertig: () => zeigeWelt() }).tor();
 }
 
+/* ---------- Neue Version sofort zeigen (aber nie mitten in einem Buch oder Spiel) ---------- */
+let neueVersion = false;
+const frei = () => !leser.offen && !memory.offen && $("eltern").hidden;
+function haltFrisch() {
+  if (!("serviceWorker" in navigator) || !/^https?:$/.test(location.protocol)) return;
+  const sw = navigator.serviceWorker, hatte = !!sw.controller;
+  sw.addEventListener("controllerchange", () => { if (!hatte || neueVersion) return; neueVersion = true; if (frei()) location.reload(); });
+  sw.register("service-worker.js").then((r) => {
+    let zuletzt = Date.now();
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - zuletzt > 60000) { zuletzt = Date.now(); r.update().catch(() => {}); } });
+  }).catch(() => {});
+}
+
 /* ---------- Los ---------- */
 async function start() {
-  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("service-worker.js").catch(() => {});
+  haltFrisch();
   verlassenSchutz();
   try {
     await einstellung.lade();
@@ -89,5 +105,5 @@ async function start() {
   bleibDa();
   ladeBilder().catch(() => {});
 }
-window.__app = { leser, welt, einstellung };
+window.__app = { leser, welt, memory, einstellung };
 start();

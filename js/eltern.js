@@ -263,6 +263,7 @@ export class Eltern {
     const laut = el("input", { type: "range", id: "laut", min: 0, max: 1, step: 0.05, value: this.e.laut });
     laut.addEventListener("change", () => { this.e.setze("laut", +laut.value); spiele("glocke"); });
     const weg = await wert("geloescht", []);
+    const lager = self.caches ? (await caches.keys().catch(() => [])).find((k) => k.startsWith("buecherwelt-")) : "";
     this.leere(this.kopf("Sichern und Einstellungen", () => this.start()), el("div", { class: "einhalt" }, [
       el("section", { class: "karte" }, [
         el("h2", { text: "Einstellungen" }),
@@ -280,6 +281,7 @@ export class Eltern {
       el("section", { class: "karte" }, [
         el("h2", { text: "Speicher" }),
         el("p", { text: `Die Bücher belegen ${groesse(await speicherInfo())} auf diesem Gerät.` }),
+        lager ? el("p", { text: `Version der App: ${lager.replace("buecherwelt-", "")}` }) : null,
         weg.length ? knopf(`Entfernte Bücher zurückholen (${weg.length})`, () => this.versuche(async () => { await setzeWert("geloescht", []); this.melde("Bücher werden geladen …"); await gleicheAb(); ladeBilder(); this.melde("Die Bücher sind wieder da.", "gut"); })) : null
       ])
     ]));
