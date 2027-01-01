@@ -5,7 +5,7 @@ import { spiele } from "./klang.js";
 import { sprich, spieleAufnahme, still, zahlwort } from "./stimme.js";
 import { Teilchen } from "./teilchen.js";
 import { baueSpiel } from "./spiele.js";
-import { Blatt } from "./blaettern.js";
+import { Blatt, klappGroesse } from "./blaettern.js";
 
 /* Wie sich ein angetippter Gegenstand bewegt und was herausfliegt (je Klang) */
 const BEWEGT = { donner: "zittert", sirene: "wackelt", hubschrauber: "schwebt", herz: "pocht", lachen: "wackelt", schnarchen: "pocht", auto: "zittert", feuer: "zittert", hm: "nickt", oh: "nickt", plapper: "nickt", wind: "schwebt", flugzeug: "schwebt", huiii: "schwebt", biene: "schwebt", klick: "pocht", stern: "dreht", zauber: "dreht", klopfen: "zittert", schnurren: "zittert", pups: "zittert", glocke: "wackelt", tuer: "wackelt" };
@@ -104,8 +104,10 @@ export class Leser {
       v.p = (async () => {
         const a = nr > this.szenen.length ? this.baueEnde() : await this.baueSzene(nr);
         if (this.vorrat.get(nr) !== v || !this.offen) return null;      // inzwischen überholt
-        a.el.classList.add("wartet");
-        this.rahmen.append(a.el);
+        // Liegt fertig gezeichnet unter der offenen Seite: beim Umblättern muss nichts mehr entstehen.
+        a.falz = el("div", { class: "falz wartet " + (nr < this.nr ? "vorige" : "naechste") }, [a.el]);
+        a.falz.inert = true;
+        this.rahmen.append(a.falz);
         this.ordne(a);
         v.a = a;
         return a;
@@ -114,7 +116,7 @@ export class Leser {
     return v.p;
   }
   leereVorrat(behalte = () => false) {
-    for (const [n, v] of this.vorrat) if (!behalte(n)) { this.vorrat.delete(n); if (v.a) v.a.el.remove(); }
+    for (const [n, v] of this.vorrat) if (!behalte(n)) { this.vorrat.delete(n); if (v.a) v.a.falz.remove(); }
   }
 
   async zeige(nr, richtung) {
@@ -126,30 +128,31 @@ export class Leser {
     if (m !== this.marke || !this.offen || !neu) return;
     const alt = this.akt;
     if (richtung && alt && alt.el.isConnected && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      neu.el.classList.remove("wartet");
       const vor = richtung > 0;
-      const blatt = new Blatt(this.rahmen, (vor ? alt : neu).el, (vor ? neu : alt).el);
+      const blatt = new Blatt(this.rahmen, vor ? alt : neu, vor ? neu : alt);
       if (!vor) blatt.setze(1);
       await blatt.fahre(vor ? 1 : 0, 900);
-      blatt.ende();
-      if (m !== this.marke) return;
-    }
-    await this.ankunft(neu, m);
+      if (m !== this.marke) { blatt.ende(); return; }
+      this.ankunft(neu, m, blatt);
+    } else this.ankunft(neu, m);
   }
 
   /** Die neue Seite liegt offen: alte weg, Leben an, Nachbarn vorbereiten. */
-  async ankunft(neu, m) {
+  async ankunft(neu, m, blatt) {
     const alt = this.akt;
     this.vorrat.delete(neu.nr);
     this.akt = neu;
     this.nr = neu.nr;
-    neu.el.classList.remove("wartet");
-    if (alt && alt !== neu) alt.el.remove();
+    // Erst die neue Seite nach oben, dann die alte weg – in einem Zug, ohne leeres Bild dazwischen
+    neu.falz.className = "falz dran";
+    neu.falz.inert = false;
+    if (alt && alt !== neu) alt.falz.remove();
+    if (blatt) blatt.ende();
     this.leereVorrat((n) => Math.abs(n - this.nr) === 1);
     this.sperre = false;
     this.raeume();
     const nr = this.nr, letzte = this.szenen.length;
-    setTimeout(() => { if (m !== this.marke || !this.offen) return; if (nr <= letzte) this.hole(nr + 1); if (nr > 0) this.hole(nr - 1); }, 260);
+    setTimeout(() => { if (m !== this.marke || !this.offen) return; if (nr <= letzte) this.hole(nr + 1).then(() => { if (m === this.marke && nr > 0) this.hole(nr - 1); }); else this.hole(nr - 1); }, 220);
     if (neu.ende) { neu.beginne(); return; }
     if (nr > (this.eintrag.weit || 0)) { this.eintrag.weit = nr; aendereBuch(this.eintrag.id, { weit: nr }).catch(() => {}); }
     neu.teilchen.stimmung(neu.daten.stimmung);
@@ -173,10 +176,23 @@ export class Leser {
     const a = { nr, daten: d, punkte: punkteVon(this.eintrag, nr), gefunden: new Set(), verh: img.naturalWidth ? img.naturalWidth / img.naturalHeight : (d.breite || 1) / (d.hoehe || 1), url };
     let grund = "none";
     try {
-      const c = el("canvas", { width: 20, height: Math.max(8, Math.round(20 / a.verh)) });
-      c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
-      grund = `url("${c.toDataURL("image/png")}")`;
+      // winzig verkleinern und stufenweise vergrößern = weich verschwommen, ohne teuren Filter
+      let c = img;
+      for (const b of [14, 42, 126, 320]) {
+        const n = el("canvas", { width: b, height: Math.max(6, Math.round(b / a.verh)) });
+        const x = n.getContext("2d");
+        x.imageSmoothingQuality = "high";
+        x.drawImage(c, 0, 0, n.width, n.height);
+        c = n;
+      }
+      grund = `url("${c.toDataURL("image/jpeg", 0.8)}")`;
     } catch (_) { /* dann einfarbig */ }
+    const durch = new Image();
+    durch.decoding = "sync";
+    durch.src = url;
+    durch.alt = "";
+    try { await durch.decode(); } catch (_) { /* dann leere Rückseite */ }
+    a.schein = el("div", { class: "b-schein" }, [durch]);
     a.bild = el("div", { class: "bild" }, [img]);
     a.leinwand = el("canvas", { class: "teilchen", "aria-hidden": "true" });
     a.ebene = el("div", { class: "ebene" });
@@ -254,6 +270,7 @@ export class Leser {
     if (!a) return;
     const W = this.rahmen.clientWidth, H = this.rahmen.clientHeight;
     if (!W) return;
+    for (const [k, v] of [["--W", W], ["--H", H], ["--S", klappGroesse(W, H)]]) this.rahmen.style.setProperty(k, v + "px");
     if (!a.bild) { a.teilchen.groesse(W, H); return; }
     const klein = Math.min(W, H) < 600;
     const wunsch = klein ? 17 : 21, max = klemme(Math.min(W, H) * 0.04, 19, 34);
@@ -289,6 +306,7 @@ export class Leser {
     a.el.classList.toggle("schwebt-frei", neben ? bh < H - 2 : bw < W - 2);
     Object.assign(a.bild.style, { left: (neben ? 0 : (W - bw) / 2) + "px", top: (neben ? (H - bh) / 2 : 0) + "px", width: bw + "px", height: bh + "px" });
     Object.assign(a.bild.firstChild.style, { left: a.masse.x + "px", top: a.masse.y + "px", width: w + "px", height: h + "px" });
+    for (const k of ["left", "top", "width", "height"]) { a.schein.style[k] = a.bild.style[k]; a.schein.firstChild.style[k] = a.bild.firstChild.style[k]; }
     Object.assign(a.zettel.style, neben ? { left: bw + "px", top: "0px", width: W - bw + "px", height: H + "px" } : { left: "0px", top: bh + "px", width: W + "px", height: H - bh + "px" });
     // Schrift so groß, wie sie passt
     const t = a.textfeld, zuGross = () => t.scrollHeight > t.clientHeight + 1 || t.scrollWidth > t.clientWidth + 1;
@@ -348,14 +366,14 @@ export class Leser {
     const neu = v.a, q = this.rahmen.getBoundingClientRect(), W = q.width;
     this.sperre = true;
     clearTimeout(this.ht);
-    neu.el.classList.remove("wartet");
-    const blatt = new Blatt(this.rahmen, (d > 0 ? akt : neu).el, (d > 0 ? neu : akt).el, s.y - q.top < q.height * 0.35);
+    akt.teilchen.pause(true);
+    const blatt = new Blatt(this.rahmen, d > 0 ? akt : neu, d > 0 ? neu : akt, s.y - q.top < q.height * 0.35);
     const sx = s.x - q.left;
     // Weg der Ecke passend zum Platz, den der Finger noch hat
-    const mal = klemme((1.9 * W) / Math.max(1, d > 0 ? sx - W * 0.1 : W * 0.9 - sx), 1.3, 3.2);
+    const mal = klemme((1.9 * W) / Math.max(1, d > 0 ? sx - W * 0.1 : W * 0.9 - sx), 1.2, 2.4);
     const folge = (dx, dy) => {
       const weg = Math.max(0, -d * dx - 20) * mal;
-      blatt.setze(Math.acos(klemme((d > 0 ? W - weg : weg - W) / W, -1, 1)) / Math.PI, klemme(dy, -q.height * 0.3, q.height * 0.3) * 0.6);
+      blatt.fuehre(Math.acos(klemme((d > 0 ? W - weg : weg - W) / W, -1, 1)) / Math.PI, klemme(dy, -q.height * 0.3, q.height * 0.3) * 0.5);
     };
     if (d < 0) blatt.setze(1);
     const los = async (tempo, abbruch) => {
@@ -365,10 +383,10 @@ export class Leser {
       if (fertig) { still(); this.ruhe(); spiele("_blaettern"); }
       const ziel = fertig === d > 0 ? 1 : 0;
       await blatt.fahre(ziel, 220 + 480 * Math.abs(ziel - blatt.t), false);
+      if (m !== this.marke || !this.offen) { blatt.ende(); return; }
+      if (fertig) { this.ankunft(neu, m, blatt); return; }
       blatt.ende();
-      if (m !== this.marke || !this.offen) return;
-      if (fertig) { this.ankunft(neu, m); return; }
-      neu.el.classList.add("wartet");
+      akt.teilchen.pause(false);
       this.sperre = false;
       this.planeHinweis();
     };

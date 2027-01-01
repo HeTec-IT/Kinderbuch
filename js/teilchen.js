@@ -86,8 +86,10 @@ export class Teilchen {
   }
   start() { if (!this.laeuft && this.an) { this.laeuft = true; this.vor = performance.now(); requestAnimationFrame(this._f); } }
   ende() { this.an = false; this.l = []; }
+  /** Beim Umblättern stehen bleiben, damit alle Kraft in die Seite geht. */
+  pause(ja) { this.ruht = ja; if (!ja) this.start(); }
   _bild(jetzt) {
-    if (!this.an || !this.c.isConnected) { this.laeuft = false; return; }
+    if (!this.an || this.ruht || !this.c.isConnected) { this.laeuft = false; return; }
     const dt = Math.min(0.05, (jetzt - this.vor) / 1000);
     this.vor = jetzt;
     this.zeit += dt;
