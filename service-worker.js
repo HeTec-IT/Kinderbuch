@@ -8,7 +8,7 @@ const APP = [
   "index.html",
   "manifest.json",
   "css/app.css",
-  "js/app.js",
+  "js/start.js",
   "js/auftrag.js",
   "js/blaettern.js",
   "js/daten.js",
