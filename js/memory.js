@@ -1,6 +1,7 @@
 /* Memory-Haus: 15 Eier zum Kaputtmachen. In 14 sitzen Tierchen, immer zwei gleiche. Wer ein Paar findet, darf es behalten.
-   Passen zwei nicht zusammen, geht das Ei wieder zu (mit einem Riss, damit man sieht: hier war ich schon).
-   Im 15. Ei steckt der Zauberstern: Er lässt kurz in alle Eier schauen. */
+   Passen zwei nicht zusammen, gehen sie wieder zu (mit einem Riss, damit man sieht: hier war ich schon),
+   und jedes Mal kann man ganz kurz in alle Eier schauen und sich die Tiere merken.
+   Im 15. Ei steckt der Zauberstern: Auch er lässt kurz in alle Eier schauen. */
 import { el, SYMBOL, halteKnopf } from "./hilfe.js";
 import { spiele } from "./klang.js";
 import { Teilchen } from "./teilchen.js";
@@ -8,8 +9,8 @@ import { TIER_FOLGE, tierKlang, tierWort } from "./leser.js";
 
 const PAARE = 7;
 const KNACK = 130;          // ms zwischen zwei Rissen
-const ANSEHEN = 1700;       // so lange bleiben zwei verschiedene Tiere zu sehen
-const GUCKEN = 2600;        // so lange zeigt der Stern alle Tiere
+const ANSEHEN = 1100;       // so lange bleiben zwei verschiedene Tiere offen
+const GUCKEN = 1900;        // danach sind so lange alle Tiere zu sehen
 
 const misch = (l) => { for (let i = l.length - 1; i > 0; i--) { const k = (Math.random() * (i + 1)) | 0; [l[i], l[k]] = [l[k], l[i]]; } return l; };
 
@@ -50,6 +51,8 @@ export class Memory {
   /** Neue Runde: 7 Paare und ein Stern, gut gemischt */
   neu() {
     for (const e of this.eier) clearTimeout(e.t);
+    clearTimeout(this.zt);
+    clearTimeout(this.gt);
     const s = this.einstellung.sprache;
     const tiere = misch([...TIER_FOLGE]).slice(0, PAARE);
     this.fertig = false;
@@ -124,9 +127,10 @@ export class Memory {
     }, 620);
   }
 
-  /** Die offenen Eier gehen wieder zu. */
+  /** Falsches Paar: Die beiden gehen wieder zu, dann kurz in alle Eier gucken. */
   zu() {
     clearTimeout(this.zt);
+    if (!this.auf.length) return;
     for (const e of this.auf) {
       this.stand(e, "zu");
       this.risse(e, 1);
@@ -134,8 +138,16 @@ export class Memory {
       e.el.classList.add("zugeht");
       e.t = setTimeout(() => e.el.classList.remove("zugeht"), 420);
     }
-    if (this.auf.length) spiele("plopp");
+    spiele("plopp");
     this.auf = [];
+    this.gucke();
+  }
+
+  /** Ganz kurz alle Tiere in den geschlossenen Eiern zeigen */
+  gucke() {
+    clearTimeout(this.gt);
+    for (const e of this.eier) if (e.stand === "zu") { e.gesehen = true; e.el.classList.add("guckt"); }
+    this.gt = setTimeout(() => this.eier.forEach((e) => e.el.classList.remove("guckt")), GUCKEN);
   }
 
   /** Zauberstern: einmal in alle Eier gucken */
@@ -146,9 +158,7 @@ export class Memory {
     this.teilchen.stoss("sterne", ...this.ort(e), 30);
     setTimeout(() => {
       if (r !== this.runde) return;
-      const zu = this.eier.filter((x) => x.stand === "zu");
-      for (const x of zu) { x.el.classList.add("guckt"); x.gesehen = true; }
-      setTimeout(() => zu.forEach((x) => x.el.classList.remove("guckt")), GUCKEN);
+      this.gucke();
       this.pruefe();
     }, 650);
   }

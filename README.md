@@ -10,7 +10,7 @@ Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf 
   Einzelne Bilder plus Text oder eine PDF gehen auch.
 - **Ansicht:** im Querformat immer links das Bild und rechts der Text, im Hochformat oben das Bild und unten der Text.
 - **Tipp-Punkte:** Buch antippen → „Texte und Tipp-Punkte“, dann ins Bild tippen, Geräusch und Wort wählen, mit dem Finger verschieben.
-- **Memory-Haus:** steht ganz links in der Welt. Eier antippen, bis sie kaputtgehen, und gleiche Tierchen finden.
+- **Memory-Haus:** steht ganz links in der Welt. Eier antippen, bis sie kaputtgehen, und gleiche Tierchen finden. Bei jedem falschen Paar sieht man kurz alle Tiere.
 - **Sichern:** „Sichern und Einstellungen“ → „Alles sichern“. Sicherungen der früheren App lassen sich ebenfalls zurückholen.
 - **Aus dem Buch heraus:** Haus-Knopf oben links gedrückt halten.
 
