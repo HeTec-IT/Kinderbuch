@@ -1,0 +1,722 @@
+{
+  "format": "erlebnisbuch-1",
+  "titel": {
+    "de": "Lio und Luan fliegen los!",
+    "pt": "Lio e Luan vão voar!"
+  },
+  "untertitel": {
+    "de": "Ein Abenteuer über den Wolken",
+    "pt": "Uma aventura acima das nuvens"
+  },
+  "ort": "rakete",
+  "farbe": "#1C86C4",
+  "cover": {
+    "bild": "00.jpg",
+    "breite": 1254,
+    "hoehe": 1254,
+    "fokus": [
+      33,
+      27
+    ],
+    "punkte": [
+      {
+        "x": 33,
+        "y": 27,
+        "r": 12,
+        "ton": "lachen",
+        "wort": {
+          "de": "der Lio",
+          "pt": "o Lio"
+        }
+      },
+      {
+        "x": 55,
+        "y": 30,
+        "r": 12,
+        "ton": "hurra",
+        "wort": {
+          "de": "der Luan",
+          "pt": "o Luan"
+        }
+      },
+      {
+        "x": 17,
+        "y": 68,
+        "r": 11,
+        "ton": "quietsch",
+        "wort": {
+          "de": "der Teddy",
+          "pt": "o ursinho"
+        }
+      },
+      {
+        "x": 79,
+        "y": 70,
+        "r": 13,
+        "ton": "klick",
+        "wort": {
+          "de": "der Koffer",
+          "pt": "a mala"
+        }
+      },
+      {
+        "x": 86,
+        "y": 28,
+        "r": 12,
+        "ton": "flugzeug",
+        "wort": {
+          "de": "das Flugzeug",
+          "pt": "o avião"
+        }
+      }
+    ]
+  },
+  "szenen": [
+    {
+      "bild": "01.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Koffer packen",
+        "pt": "Arrumando as malas"
+      },
+      "text": {
+        "de": "Lio und Luan packen ihre Koffer. Teddy darf natürlich mit nach Brasilien! Ritsch, ratsch, schon ist der Koffer zu.",
+        "pt": "Lio e Luan arrumam suas malas. Claro que o ursinho vai junto para o Brasil! Ziiip, a mala está fechada."
+      },
+      "punkte": [
+        {
+          "x": 26,
+          "y": 26,
+          "r": 12,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 77,
+          "y": 30,
+          "r": 12,
+          "ton": "hurra",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 39,
+          "y": 44,
+          "r": 10,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 56,
+          "y": 72,
+          "r": 13,
+          "ton": "klick",
+          "wort": {
+            "de": "der Koffer",
+            "pt": "a mala"
+          }
+        },
+        {
+          "x": 49,
+          "y": 89,
+          "r": 9,
+          "ton": "papier",
+          "wort": {
+            "de": "das T-Shirt",
+            "pt": "a camiseta"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "zaehle",
+        "frage": {
+          "de": "Zähle die drei T-Shirts!",
+          "pt": "Conte as três camisetas!"
+        },
+        "ziele": [
+          [
+            23,
+            89
+          ],
+          [
+            49,
+            89
+          ],
+          [
+            76,
+            89
+          ]
+        ],
+        "r": 9,
+        "anzahl": 3,
+        "ton": "klick"
+      }
+    },
+    {
+      "bild": "02.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Am Flughafen",
+        "pt": "No aeroporto"
+      },
+      "text": {
+        "de": "Mit Mama und Papa entdecken die beiden riesige Flugzeuge. Wuuusch! Ein Flugzeug rollt am Fenster vorbei.",
+        "pt": "Com mamãe e papai, os dois descobrem aviões enormes. Vuuush! Um avião passa pela janela."
+      },
+      "punkte": [
+        {
+          "x": 36,
+          "y": 44,
+          "r": 9,
+          "ton": "oh",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 55,
+          "y": 44,
+          "r": 9,
+          "ton": "hurra",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 75,
+          "y": 22,
+          "r": 12,
+          "ton": "flugzeug",
+          "wort": {
+            "de": "das Flugzeug",
+            "pt": "o avião"
+          }
+        },
+        {
+          "x": 23,
+          "y": 75,
+          "r": 9,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 67,
+          "y": 78,
+          "r": 11,
+          "ton": "klick",
+          "wort": {
+            "de": "der Koffer",
+            "pt": "a mala"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "finde",
+        "frage": {
+          "de": "Wo ist das Flugzeug?",
+          "pt": "Onde está o avião?"
+        },
+        "x": 75,
+        "y": 22,
+        "r": 12
+      }
+    },
+    {
+      "bild": "03.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Rein ins Flugzeug",
+        "pt": "Entrando no avião"
+      },
+      "text": {
+        "de": "Lio und Luan sitzen nebeneinander am Fenster. Klick, klick, die Sicherheitsgurte sind zu! Teddy sitzt gemütlich auf Lios Schoß.",
+        "pt": "Lio e Luan sentam juntos perto da janela. Clique, clique, os cintos estão fechados! O ursinho fica confortável no colo de Lio."
+      },
+      "punkte": [
+        {
+          "x": 25,
+          "y": 29,
+          "r": 12,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 54,
+          "y": 32,
+          "r": 12,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 19,
+          "y": 49,
+          "r": 10,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 31,
+          "y": 64,
+          "r": 7,
+          "ton": "klick",
+          "wort": {
+            "de": "der Sicherheitsgurt",
+            "pt": "o cinto de segurança"
+          }
+        },
+        {
+          "x": 86,
+          "y": 27,
+          "r": 12,
+          "ton": "flugzeug",
+          "wort": {
+            "de": "das Fenster",
+            "pt": "a janela"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "reihenfolge",
+        "frage": {
+          "de": "Teddy, Gurt, Fenster!",
+          "pt": "Ursinho, cinto, janela!"
+        },
+        "ziele": [
+          [
+            19,
+            49
+          ],
+          [
+            31,
+            64
+          ],
+          [
+            86,
+            27
+          ]
+        ],
+        "r": 9
+      }
+    },
+    {
+      "bild": "04.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Wir heben ab!",
+        "pt": "Vamos decolar!"
+      },
+      "text": {
+        "de": "Wroooom! Das Flugzeug wird immer schneller und hebt ab. Luan staunt, denn die Häuser werden plötzlich ganz klein.",
+        "pt": "Vruuum! O avião fica cada vez mais rápido e decola. Luan fica admirado, pois as casas ficam pequenininhas."
+      },
+      "stimmung": "wind",
+      "punkte": [
+        {
+          "x": 59,
+          "y": 34,
+          "r": 15,
+          "ton": "flugzeug",
+          "wort": {
+            "de": "das Flugzeug",
+            "pt": "o avião"
+          }
+        },
+        {
+          "x": 17,
+          "y": 78,
+          "r": 12,
+          "ton": "klingel",
+          "wort": {
+            "de": "das Haus",
+            "pt": "a casa"
+          }
+        },
+        {
+          "x": 81,
+          "y": 84,
+          "r": 8,
+          "ton": "auto",
+          "wort": {
+            "de": "das Auto",
+            "pt": "o carro"
+          }
+        },
+        {
+          "x": 86,
+          "y": 10,
+          "r": 9,
+          "ton": "wind",
+          "wort": {
+            "de": "die Wolke",
+            "pt": "a nuvem"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "bringe",
+        "frage": {
+          "de": "Bring dem Flugzeug einen Stern!",
+          "pt": "Leve uma estrela para o avião!"
+        },
+        "ding": "⭐",
+        "x": 59,
+        "y": 34,
+        "r": 15
+      }
+    },
+    {
+      "bild": "05.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Über den Wolken",
+        "pt": "Acima das nuvens"
+      },
+      "text": {
+        "de": "Die Wolken sehen aus wie riesige Zuckerwatte. Lio entdeckt eine Wolke, die wie ein Dino aussieht. Luan ruft: „Roaaaar!“",
+        "pt": "As nuvens parecem algodão-doce gigante. Lio encontra uma nuvem que parece um dinossauro. Luan grita: „Roooar!“"
+      },
+      "stimmung": "herzen",
+      "punkte": [
+        {
+          "x": 21,
+          "y": 35,
+          "r": 12,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 48,
+          "y": 39,
+          "r": 11,
+          "ton": "drache",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 17,
+          "y": 61,
+          "r": 10,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 77,
+          "y": 24,
+          "r": 11,
+          "ton": "drache",
+          "wort": {
+            "de": "die Dinowolke",
+            "pt": "a nuvem de dinossauro"
+          }
+        },
+        {
+          "x": 88,
+          "y": 10,
+          "r": 7,
+          "ton": "herz",
+          "wort": {
+            "de": "die Herzwolke",
+            "pt": "a nuvem de coração"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "zaehle",
+        "frage": {
+          "de": "Zähle die drei großen Wolken!",
+          "pt": "Conte as três nuvens grandes!"
+        },
+        "ziele": [
+          [
+            77,
+            24
+          ],
+          [
+            88,
+            10
+          ],
+          [
+            90,
+            40
+          ]
+        ],
+        "r": 8,
+        "anzahl": 3,
+        "ton": "plopp"
+      }
+    },
+    {
+      "bild": "06.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Picknick am Himmel",
+        "pt": "Piquenique no céu"
+      },
+      "text": {
+        "de": "Mama gibt den beiden leckere Snacks und Apfelsaft. Knack, mampf, schlürf! Sogar Teddy bekommt einen kleinen Keks.",
+        "pt": "Mamãe dá lanchinhos gostosos e suco de maçã aos dois. Croc, nham, slurp! Até o ursinho ganha um biscoitinho."
+      },
+      "punkte": [
+        {
+          "x": 19,
+          "y": 35,
+          "r": 11,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "r": 11,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 13,
+          "y": 54,
+          "r": 10,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 64,
+          "y": 45,
+          "r": 7,
+          "ton": "wasser",
+          "wort": {
+            "de": "der Apfelsaft",
+            "pt": "o suco de maçã"
+          }
+        },
+        {
+          "x": 61,
+          "y": 66,
+          "r": 8,
+          "ton": "knack",
+          "wort": {
+            "de": "der Keks",
+            "pt": "o biscoito"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "finde",
+        "frage": {
+          "de": "Wo ist der Keks?",
+          "pt": "Onde está o biscoito?"
+        },
+        "x": 61,
+        "y": 66,
+        "r": 11
+      }
+    },
+    {
+      "bild": "07.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Hallo, Brasilien!",
+        "pt": "Olá, Brasil!"
+      },
+      "text": {
+        "de": "Durch das Fenster sehen Lio und Luan Palmen, bunte Häuser und das blaue Meer. Rumpel, rumpel! Das Flugzeug landet sicher.",
+        "pt": "Pela janela, Lio e Luan veem palmeiras, casas coloridas e o mar azul. Bum, bum! O avião pousa em segurança."
+      },
+      "stimmung": "sonne",
+      "punkte": [
+        {
+          "x": 53,
+          "y": 50,
+          "r": 15,
+          "ton": "flugzeug",
+          "wort": {
+            "de": "das Flugzeug",
+            "pt": "o avião"
+          }
+        },
+        {
+          "x": 86,
+          "y": 24,
+          "r": 10,
+          "ton": "wind",
+          "wort": {
+            "de": "die Palme",
+            "pt": "a palmeira"
+          }
+        },
+        {
+          "x": 16,
+          "y": 34,
+          "r": 9,
+          "ton": "klingel",
+          "wort": {
+            "de": "die Häuser",
+            "pt": "as casas"
+          }
+        },
+        {
+          "x": 52,
+          "y": 34,
+          "r": 7,
+          "ton": "wasser",
+          "wort": {
+            "de": "das Meer",
+            "pt": "o mar"
+          }
+        },
+        {
+          "x": 69,
+          "y": 10,
+          "r": 7,
+          "ton": "stern",
+          "wort": {
+            "de": "die Sonne",
+            "pt": "o sol"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "reihenfolge",
+        "frage": {
+          "de": "Häuser, Sonne, Flugzeug!",
+          "pt": "Casas, sol, avião!"
+        },
+        "ziele": [
+          [
+            16,
+            34
+          ],
+          [
+            69,
+            10
+          ],
+          [
+            53,
+            50
+          ]
+        ],
+        "r": 9
+      }
+    },
+    {
+      "bild": "08.jpg",
+      "breite": 1254,
+      "hoehe": 1254,
+      "titel": {
+        "de": "Ab ins Abenteuer!",
+        "pt": "Que comece a aventura!"
+      },
+      "text": {
+        "de": "Lio und Luan bauen eine große Sandburg am Strand. Platsch, platsch, eine kleine Welle kommt näher! Was für ein tolles Flugabenteuer!",
+        "pt": "Lio e Luan constroem um castelo de areia na praia. Splash, splash, uma pequena onda se aproxima! Que aventura maravilhosa!"
+      },
+      "stimmung": "sonne",
+      "punkte": [
+        {
+          "x": 39,
+          "y": 44,
+          "r": 11,
+          "ton": "lachen",
+          "wort": {
+            "de": "der Lio",
+            "pt": "o Lio"
+          }
+        },
+        {
+          "x": 78,
+          "y": 48,
+          "r": 11,
+          "ton": "hurra",
+          "wort": {
+            "de": "der Luan",
+            "pt": "o Luan"
+          }
+        },
+        {
+          "x": 14,
+          "y": 63,
+          "r": 11,
+          "ton": "quietsch",
+          "wort": {
+            "de": "der Teddy",
+            "pt": "o ursinho"
+          }
+        },
+        {
+          "x": 55,
+          "y": 70,
+          "r": 13,
+          "ton": "klopfen",
+          "wort": {
+            "de": "die Sandburg",
+            "pt": "o castelo de areia"
+          }
+        },
+        {
+          "x": 77,
+          "y": 79,
+          "r": 9,
+          "ton": "platsch",
+          "wort": {
+            "de": "der Eimer",
+            "pt": "o balde"
+          }
+        }
+      ],
+      "spiel": {
+        "art": "wische",
+        "frage": {
+          "de": "Wisch den Meeresschaum weg!",
+          "pt": "Limpe a espuma do mar!"
+        },
+        "decke": "schaum",
+        "ton": "wasser"
+      }
+    }
+  ]
+}
