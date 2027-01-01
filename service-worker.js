@@ -1,7 +1,7 @@
 /* Service Worker: hält die App selbst offline bereit. Die Bücher liegen in der Datenbank des Geräts
    (IndexedDB) und werden hier weder gespeichert noch gelöscht.
    Bei jeder Änderung an der App: VERSION erhöhen. Neue Dateien unten eintragen. */
-const VERSION = "3.2.1";
+const VERSION = "3.2.2";
 const LAGER = "buecherwelt-" + VERSION;
 const APP = [
   "./",
@@ -97,7 +97,8 @@ self.addEventListener("install", (e) => {
 
 self.addEventListener("activate", (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== LAGER) await caches.delete(k);
+    // Nur eigene Lager aufräumen: unter derselben Adresse liegen auch andere Apps.
+    for (const k of await caches.keys()) if (/^(buecherwelt|kb)-/.test(k) && k !== LAGER) await caches.delete(k);
     await self.clients.claim();
   })());
 });
