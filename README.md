@@ -27,6 +27,7 @@ Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf 
 | `js/app.js` | Start, Einstellungen, Schutz vor versehentlichem Verlassen |
 | `js/welt.js` | Startwelt mit Tag und Nacht |
 | `js/leser.js` | Szene anzeigen, Tipp-Punkte, Vorlesen, Ei am Ende |
+| `js/blaettern.js` | Umblättern wie eine echte Buchseite |
 | `js/spiele.js` | Mitmach-Spiele |
 | `js/klang.js` | alle Geräusche, live erzeugt |
 | `js/stimme.js` | Aufnahme oder Computerstimme |

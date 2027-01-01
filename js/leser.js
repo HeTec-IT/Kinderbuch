@@ -5,6 +5,7 @@ import { spiele } from "./klang.js";
 import { sprich, spieleAufnahme, still, zahlwort } from "./stimme.js";
 import { Teilchen } from "./teilchen.js";
 import { baueSpiel } from "./spiele.js";
+import { Blatt } from "./blaettern.js";
 
 /* Wie sich ein angetippter Gegenstand bewegt und was herausfliegt (je Klang) */
 const BEWEGT = { donner: "zittert", sirene: "wackelt", hubschrauber: "schwebt", herz: "pocht", lachen: "wackelt", schnarchen: "pocht", auto: "zittert", feuer: "zittert", hm: "nickt", oh: "nickt", plapper: "nickt", wind: "schwebt", flugzeug: "schwebt", huiii: "schwebt", biene: "schwebt", klick: "pocht", stern: "dreht", zauber: "dreht", klopfen: "zittert", schnurren: "zittert", pups: "zittert", glocke: "wackelt", tuer: "wackelt" };
@@ -34,7 +35,9 @@ export class Leser {
     this.w.append(this.rahmen, this.heim);
     this.marke = 0;
     let t;
-    new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => this.offen && this.ordne(), 120); }).observe(wurzel);
+    new ResizeObserver(() => { clearTimeout(t); t = setTimeout(() => { if (!this.offen) return; this.ordne(); for (const v of this.vorrat.values()) if (v.a) this.ordne(v.a); }, 120); }).observe(wurzel);
+    this.vorrat = new Map();       // Nachbarseiten, fertig aufgebaut und unsichtbar: nr → { p, a }
+    this.hoereAufFinger();
     window.addEventListener("keydown", (e) => {
       if (!this.offen || e.target.closest("input,textarea")) return;
       if (e.key === "ArrowRight") this.gehe(1);
@@ -50,6 +53,7 @@ export class Leser {
     this.offen = true;
     this.sprache = this.sprachen().includes(this.einstellung.sprache) ? this.einstellung.sprache : "de";
     this.vorlesen = false;
+    this.leereVorrat();
     this.urls = new Map();
     this.aufnahmen = new Set((await stimmenVon(eintrag.id).catch(() => [])).map((k) => k[1] + k[2]));
     this.w.hidden = false;
@@ -65,6 +69,8 @@ export class Leser {
     still();
     this.ruhe();
     this.w.hidden = true;
+    this.leereVorrat();
+    this.akt = null;
     this.rahmen.replaceChildren();
     for (const u of this.urls.values()) u.then(gibFrei);
     this.urls = new Map();
@@ -89,37 +95,66 @@ export class Leser {
     this.zeige(n, d);
   }
 
+  /** Seite holen: entweder liegt sie schon bereit oder sie wird jetzt gebaut. */
+  hole(nr) {
+    let v = this.vorrat.get(nr);
+    if (!v) {
+      v = { a: null };
+      this.vorrat.set(nr, v);
+      v.p = (async () => {
+        const a = nr > this.szenen.length ? this.baueEnde() : await this.baueSzene(nr);
+        if (this.vorrat.get(nr) !== v || !this.offen) return null;      // inzwischen überholt
+        a.el.classList.add("wartet");
+        this.rahmen.append(a.el);
+        this.ordne(a);
+        v.a = a;
+        return a;
+      })();
+    }
+    return v.p;
+  }
+  leereVorrat(behalte = () => false) {
+    for (const [n, v] of this.vorrat) if (!behalte(n)) { this.vorrat.delete(n); if (v.a) v.a.el.remove(); }
+  }
+
   async zeige(nr, richtung) {
     const m = ++this.marke;
     this.sperre = true;
     still();
     this.ruhe();
-    this.nr = nr;
-    const ende = nr > this.szenen.length;
-    const neu = ende ? this.baueEnde() : await this.baueSzene(nr);
-    if (m !== this.marke || !this.offen) return;
-    const alt = this.buehne;
-    this.buehne = neu.el;
+    const neu = await this.hole(nr);
+    if (m !== this.marke || !this.offen || !neu) return;
+    const alt = this.akt;
+    if (richtung && alt && alt.el.isConnected && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      neu.el.classList.remove("wartet");
+      const vor = richtung > 0;
+      const blatt = new Blatt(this.rahmen, (vor ? alt : neu).el, (vor ? neu : alt).el);
+      if (!vor) blatt.setze(1);
+      await blatt.fahre(vor ? 1 : 0, 900);
+      blatt.ende();
+      if (m !== this.marke) return;
+    }
+    await this.ankunft(neu, m);
+  }
+
+  /** Die neue Seite liegt offen: alte weg, Leben an, Nachbarn vorbereiten. */
+  async ankunft(neu, m) {
+    const alt = this.akt;
+    this.vorrat.delete(neu.nr);
     this.akt = neu;
-    this.rahmen.append(neu.el);
-    this.ordne();
-    if (richtung && alt && alt.isConnected) {
-      neu.el.classList.add(richtung > 0 ? "klappt-auf" : "klappt-auf-zurueck");
-      alt.classList.add(richtung > 0 ? "klappt-weg" : "klappt-weg-zurueck");
-      await schlaf(matchMedia("(prefers-reduced-motion: reduce)").matches ? 60 : 620);
-      alt.remove();
-      neu.el.classList.remove("klappt-auf", "klappt-auf-zurueck");
-    } else if (alt) alt.remove();
-    if (m !== this.marke) return;
+    this.nr = neu.nr;
+    neu.el.classList.remove("wartet");
+    if (alt && alt !== neu) alt.el.remove();
+    this.leereVorrat((n) => Math.abs(n - this.nr) === 1);
     this.sperre = false;
     this.raeume();
-    if (!ende) {
-      if (nr > (this.eintrag.weit || 0)) { this.eintrag.weit = nr; aendereBuch(this.eintrag.id, { weit: nr }).catch(() => {}); }
-      if (neu.teilchen) neu.teilchen.stimmung(neu.daten.stimmung);
-      this.url(nr + 1).then((u) => { if (u) new Image().src = u; });
-      if (nr > 0 && this.vorlesen) { await schlaf(350); if (m === this.marke) this.lies(); }
-      this.planeHinweis(1500);
-    }
+    const nr = this.nr, letzte = this.szenen.length;
+    setTimeout(() => { if (m !== this.marke || !this.offen) return; if (nr <= letzte) this.hole(nr + 1); if (nr > 0) this.hole(nr - 1); }, 260);
+    if (neu.ende) { neu.beginne(); return; }
+    if (nr > (this.eintrag.weit || 0)) { this.eintrag.weit = nr; aendereBuch(this.eintrag.id, { weit: nr }).catch(() => {}); }
+    neu.teilchen.stimmung(neu.daten.stimmung);
+    this.planeHinweis(1500);
+    if (nr > 0 && this.vorlesen) { await schlaf(350); if (m === this.marke) this.lies(); }
   }
 
   /* ---------- Szene ---------- */
@@ -149,7 +184,6 @@ export class Leser {
     a.teilchen = new Teilchen(a.leinwand);
     a.zettel = titel ? this.baueTitel(d, s, a) : this.baueZettel(d, s, a);
     a.el = el("div", { class: "buehne" + (titel ? " titelseite" : ""), style: { "--bild": grund } }, [el("div", { class: "grund" }), a.bild, a.zettel]);
-    this.hoereAufFinger(a);
     if (!titel && d.spiel) a.spiel = baueSpiel(d.spiel, a, this);
     return a;
   }
@@ -167,7 +201,7 @@ export class Leser {
       el("div", { class: "fuss" }, [
         ls.length > 1 ? el("div", { class: "sprachen" }, ls.map((l) => el("button", {
           class: "flagge" + (l === s ? " an" : ""), type: "button", "aria-pressed": String(l === s), "aria-label": l === "de" ? "Deutsch" : "Português", svg: FLAGGE[l],
-          onclick: () => { if (l === this.sprache) return; this.sprache = l; this.einstellung.setze("sprache", l); spiele("_tippen"); this.zeige(0, 0).then(() => sprich(tx(d.titel, l), l)); }
+          onclick: () => { if (l === this.sprache) return; this.sprache = l; this.leereVorrat(); this.einstellung.setze("sprache", l); spiele("_tippen"); this.zeige(0, 0).then(() => sprich(tx(d.titel, l), l)); }
         }))) : null,
         el("button", { class: "breit tomate", type: "button", onclick: () => start(true) }, [el("span", { svg: SYMBOL.ton }), w.vor]),
         el("button", { class: "breit weiss", type: "button", onclick: () => start(false) }, [el("span", { svg: SYMBOL.buch }), w.selbst])
@@ -216,11 +250,11 @@ export class Leser {
   }
 
   /* ---------- Anordnung: Bild so groß wie möglich, Zettel nur so groß, wie der Text es braucht ---------- */
-  ordne() {
-    const a = this.akt;
+  ordne(a = this.akt) {
     if (!a) return;
     const W = this.rahmen.clientWidth, H = this.rahmen.clientHeight;
-    if (!W || !a.bild) return;
+    if (!W) return;
+    if (!a.bild) { a.teilchen.groesse(W, H); return; }
     const klein = Math.min(W, H) < 600;
     const wunsch = klein ? 17 : 21, max = klemme(Math.min(W, H) * 0.04, 19, 34);
     for (const mehr of [0, 0.05, 0.1, 0.15, 0.2]) if (this.stelle(a, W, H, mehr, wunsch, max)) break;
@@ -270,19 +304,75 @@ export class Leser {
   ort(x, y, a = this.akt) { const m = a.masse; return [m.x + (x / 100) * m.w, m.y + (y / 100) * m.h]; }
 
   /* ---------- Finger ---------- */
-  hoereAufFinger(a) {
-    let start = null;
-    a.bild.addEventListener("pointerdown", (e) => { start = { x: e.clientX, y: e.clientY, t: performance.now(), id: e.pointerId }; });
-    a.bild.addEventListener("pointerup", (e) => {
-      if (!start || this.sperre) return;
-      const dx = e.clientX - start.x, dy = e.clientY - start.y, dt = performance.now() - start.t;
-      start = null;
-      if (a.spiel && a.spiel.faengt) return;           // beim Wischen/Ziehen nicht blättern
-      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4 && dt < 900) { if (a.nr > 0 || dx < 0) this.gehe(dx < 0 ? 1 : -1); return; }
-      if (Math.hypot(dx, dy) > 24) return;
-      const r = a.bild.getBoundingClientRect();
-      this.tipp(a, e.clientX - r.left, e.clientY - r.top);
+  hoereAufFinger() {
+    const r = this.rahmen;
+    let s = null;
+    r.addEventListener("pointerdown", (e) => {
+      if (s || this.sperre || !this.akt || (e.pointerType === "mouse" && e.button)) return;
+      s = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), lx: e.clientX, lt: performance.now(), v: 0, a: this.akt, bild: !!this.akt.bild && this.akt.bild.contains(e.target) };
     });
+    r.addEventListener("pointermove", (e) => {
+      if (!s || e.pointerId !== s.id) return;
+      const dx = e.clientX - s.x, dy = e.clientY - s.y, jetzt = performance.now();
+      if (jetzt > s.lt) { s.v = 0.6 * s.v + 0.4 * ((e.clientX - s.lx) / (jetzt - s.lt)); s.lx = e.clientX; s.lt = jetzt; }
+      if (!s.zug) {
+        if (this.akt !== s.a || this.sperre || Math.abs(dx) < 20 || Math.abs(dx) < Math.abs(dy) * 1.1) return;
+        s.zug = this.beginneZug(dx < 0 ? 1 : -1, s);
+        if (!s.zug) return;
+        try { r.setPointerCapture(s.id); } catch (_) { /* egal */ }
+      }
+      s.zug.folge(dx, dy);
+    });
+    const los = (e) => {
+      if (!s || e.pointerId !== s.id) return;
+      const q = s;
+      s = null;
+      const weg = e.type === "pointercancel";
+      if (q.zug) { q.zug.los(performance.now() - q.lt > 90 ? 0 : q.v, weg); return; }   // stehen geblieben = kein Schwung
+      if (weg || this.sperre || this.akt !== q.a) return;
+      const dx = e.clientX - q.x, dy = e.clientY - q.y;
+      // Schneller Wisch, bevor die Nachbarseite bereit war
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4 && performance.now() - q.t < 900) { this.gehe(dx < 0 ? 1 : -1); return; }
+      if (!q.bild || Math.hypot(dx, dy) > 24) return;
+      const b = q.a.bild.getBoundingClientRect();
+      this.tipp(q.a, e.clientX - b.left, e.clientY - b.top);
+    };
+    r.addEventListener("pointerup", los);
+    r.addEventListener("pointercancel", los);
+  }
+
+  /** Die Seite hängt am Finger. d = 1 vorwärts, -1 zurück */
+  beginneZug(d, s) {
+    const v = this.vorrat.get(this.nr + d), akt = this.akt;
+    if (!v || !v.a) return null;
+    const neu = v.a, q = this.rahmen.getBoundingClientRect(), W = q.width;
+    this.sperre = true;
+    clearTimeout(this.ht);
+    neu.el.classList.remove("wartet");
+    const blatt = new Blatt(this.rahmen, (d > 0 ? akt : neu).el, (d > 0 ? neu : akt).el, s.y - q.top < q.height * 0.35);
+    const sx = s.x - q.left;
+    // Weg der Ecke passend zum Platz, den der Finger noch hat
+    const mal = klemme((1.9 * W) / Math.max(1, d > 0 ? sx - W * 0.1 : W * 0.9 - sx), 1.3, 3.2);
+    const folge = (dx, dy) => {
+      const weg = Math.max(0, -d * dx - 20) * mal;
+      blatt.setze(Math.acos(klemme((d > 0 ? W - weg : weg - W) / W, -1, 1)) / Math.PI, klemme(dy, -q.height * 0.3, q.height * 0.3) * 0.6);
+    };
+    if (d < 0) blatt.setze(1);
+    const los = async (tempo, abbruch) => {
+      const stand = d > 0 ? blatt.t : 1 - blatt.t, schwung = -d * tempo;
+      const fertig = !abbruch && schwung > -0.3 && (stand > 0.35 || schwung > 0.3);
+      const m = fertig ? ++this.marke : this.marke;
+      if (fertig) { still(); this.ruhe(); spiele("_blaettern"); }
+      const ziel = fertig === d > 0 ? 1 : 0;
+      await blatt.fahre(ziel, 220 + 480 * Math.abs(ziel - blatt.t), false);
+      blatt.ende();
+      if (m !== this.marke || !this.offen) return;
+      if (fertig) { this.ankunft(neu, m); return; }
+      neu.el.classList.add("wartet");
+      this.sperre = false;
+      this.planeHinweis();
+    };
+    return { folge, los };
   }
 
   /** Nächster Treffer aus einer Liste {x,y,r}; kleine Ziele werden für Kinderfinger größer. */
@@ -420,7 +510,6 @@ export class Leser {
     a.el = el("div", { class: "buehne ende" }, [el("div", { class: "strahlen" }), leinwand, el("h2", { text: w.ende }), nest, sag, knoepfe]);
     a.teilchen = new Teilchen(leinwand);
     const mitte = () => { const r = nest.getBoundingClientRect(), q = a.el.getBoundingClientRect(); return [r.left - q.left + r.width / 2, r.top - q.top + r.height / 2]; };
-    requestAnimationFrame(() => a.teilchen.groesse(a.el.clientWidth, a.el.clientHeight));
     let n = 0;
     const da = (neu) => {
       nest.classList.add("geschluepft");
@@ -433,8 +522,8 @@ export class Leser {
       knoepfe.hidden = false;
     };
     const bild = (k) => nest.replaceChildren(...(k === "tier" ? [el("img", { class: "unten", src: "img/ei-unten.webp", alt: "" }), el("img", { class: "tier", src: `img/tier-${tier}.webp`, alt: "" }), el("img", { class: "oben", src: "img/ei-oben.webp", alt: "" })] : [el("img", { class: "ei", src: `img/ei-${k}.webp`, alt: "" })]));
-    if (schon) { bild("tier"); setTimeout(() => { if (this.akt === a) da(false); }, 700); }
-    else { bild(1); sag.textContent = w.tipp; setTimeout(() => { if (this.akt === a && n === 0) sprich(w.tipp, s); }, 900); }
+    if (schon) bild("tier"); else { bild(1); sag.textContent = w.tipp; }
+    a.beginne = () => setTimeout(() => { if (this.akt !== a) return; if (schon) da(false); else if (n === 0) sprich(w.tipp, s); }, 500);
     nest.addEventListener("click", () => {
       if (nest.classList.contains("geschluepft")) { spiele(tierKlang(tier)); a.teilchen.stoss("herzen", ...mitte(), 10); nest.classList.remove("freut"); void nest.offsetWidth; nest.classList.add("freut"); return; }
       n++;

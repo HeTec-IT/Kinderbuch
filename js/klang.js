@@ -221,7 +221,7 @@ export const KLAENGE = {
   stern: { name: "Stern (Pling)", f: (t) => { glocken(t, 1568, 0.28, 0.9); glocken(t + 0.09, 2093, 0.2, 1); } },
   tada: { name: "Tadaa!", f: (t) => { for (const [d, l, hs] of [[0, 0.14, [392, 523, 659]], [0.2, 0.75, [523, 659, 784, 1046]]]) for (const h of hs) ton(t + d, l, h, { art: "sawtooth", pegel: 0.12, an: 0.02, aus: l * 0.55, filter: 2600 }); glocken(t + 0.22, 2093, 0.1, 1); } },
   /* nur für die App selbst */
-  _blaettern: { f: (t) => { rausche(t, 0.34, [[0, 900], [0.5, 2900], [1, 1300]], { pegel: 0.3, q: 0.8, an: 0.07, aus: 0.2 }); rausche(t + 0.26, 0.08, 500, { pegel: 0.35, q: 0.8, aus: 0.06 }); } },
+  _blaettern: { f: (t) => { rausche(t, 0.62, [[0, 700], [0.45, 3400], [0.8, 1900], [1, 800]], { pegel: 0.3, q: 0.7, an: 0.16, aus: 0.3 }); for (let i = 0; i < 9; i++) rausche(t + 0.05 + i * 0.05 + zufall(0, 0.02), 0.03, zufall(2600, 5600), { pegel: zufall(0.05, 0.16), q: 1, aus: 0.02 }); rausche(t + 0.6, 0.09, 420, { pegel: 0.4, q: 0.8, aus: 0.07 }); } },
   _tippen: { f: (t) => plopp(t, 1.1, 0.25) },
   _daneben: { f: (t) => ton(t, 0.16, [[0, 330], [1, 250]], { pegel: 0.16, aus: 0.1, art: "triangle" }) },
   _zaehl: { f: (t, n = 1) => stab(t, PENTA[Math.min(7, n - 1)], 0.5) },
