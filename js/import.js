@@ -128,7 +128,7 @@ export async function sichte(dateien) {
       for (const k of namen) {
         const typ = MIME[k.split(".").pop().toLowerCase()];
         if (IST_BILD(k)) erg.bilder.push({ name: kurz(k), blob: await z.getBlob(k, typ) });
-        else if (/\.(json|txt|md)$/i.test(k)) { const t = await (await z.getBlob(k, "text/plain")).text(); if (/szenen|scenes/.test(t)) erg.text = t; }
+        else if (/\.(json|txt|md)$/i.test(k)) { const t = await (await z.getBlob(k, "text/plain")).text(); if (/(szenen|seiten|scenes)["“”]?\s*:\s*\[/.test(t)) erg.text = t; }
       }
     } else if (/\.pdf$/i.test(n) || f.type === "application/pdf") erg.pdf = f;
     else if (IST_BILD(n) || f.type.startsWith("image/")) erg.bilder.push({ name: n || "bild.png", blob: f });
