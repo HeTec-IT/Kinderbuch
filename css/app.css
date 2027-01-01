@@ -54,11 +54,14 @@ img { display: block; -webkit-user-drag: none; }
 .sternenzelt { position: absolute; inset: 0 0 35%; opacity: 0; transition: opacity 1.2s; }
 .nacht .sternenzelt { opacity: .9; }
 .gestirn { position: absolute; z-index: 1; left: calc(4% + var(--links)); top: calc(3 * var(--u) + var(--oben)); width: calc(21 * var(--u)); aspect-ratio: 1; }
-.gestirn img { position: absolute; inset: 0; width: 100%; height: 100%; transition: transform .9s cubic-bezier(.5, -.3, .4, 1.3), opacity .5s; }
-.sonne { animation: wiegen 7s ease-in-out infinite; }
-.mond, .nacht .sonne { transform: translateY(120%) rotate(60deg); opacity: 0; }
-.nacht .mond { transform: none; opacity: 1; }
-.nacht .sonne { animation: none; }
+/* Die Hülle geht auf und unter, das Bild darin schaukelt. Beides auf einem Element stört sich gegenseitig.
+   Erst geht das eine unter, dann steigt das andere auf. */
+.sonne, .mond { position: absolute; inset: 0; transition: transform .8s cubic-bezier(.25, .75, .3, 1) .45s, opacity .35s .45s; }
+.gestirn > span { pointer-events: none; }
+.gestirn img { width: 100%; height: 100%; }
+.sonne img { animation: wiegen 7s ease-in-out infinite; }
+.mond, .nacht .sonne { transform: translateY(115%) scale(.85); opacity: 0; transition: transform .6s cubic-bezier(.5, 0, .8, .5), opacity .3s .28s; }
+.nacht .mond { transform: none; opacity: 1; transition: transform .8s cubic-bezier(.25, .75, .3, 1) .45s, opacity .35s .45s; }
 .wolke { position: absolute; width: calc(30 * var(--u)); animation: ziehen var(--d) ease-in-out infinite alternate; }
 .wolke img { width: 100%; transition: filter .3s, opacity 1s; }
 .nacht .wolke img { opacity: .35; }

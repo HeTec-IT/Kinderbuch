@@ -22,7 +22,7 @@ export class Welt {
     this.urls = [];
     this.himmel = el("div", { class: "himmel" }, [
       el("div", { class: "sternenzelt", style: { background: Array.from({ length: 70 }, (_, i) => `radial-gradient(circle at ${(Math.random() * 100).toFixed(1)}% ${(Math.random() * 100).toFixed(1)}%, ${i % 3 ? "#fff" : "#FFE9A3"} ${i % 7 ? 1.3 : 2.4}px, transparent ${i % 7 ? 2 : 3.2}px)`).join(",") } }),
-      (this.sonne = el("button", { class: "gestirn", type: "button", "aria-label": "Tag und Nacht" }, [el("img", { class: "sonne", src: "img/sonne.webp", alt: "" }), el("img", { class: "mond", src: "img/mond.webp", alt: "" })])),
+      (this.sonne = el("button", { class: "gestirn", type: "button", "aria-label": "Tag und Nacht" }, [el("span", { class: "sonne" }, [el("img", { src: "img/sonne.webp", alt: "", draggable: false })]), el("span", { class: "mond" }, [el("img", { src: "img/mond.webp", alt: "", draggable: false })])])),
       ...[[1, 30, 9, 70], [2, 62, 20, 95], [1, 88, 5, 120]].map(([n, l, t, d]) => el("button", { class: "wolke", type: "button", "aria-label": "Wolke", style: { left: l + "%", top: `calc(${t} * var(--u))`, "--d": d + "s" }, onclick: (e) => this.regne(e.currentTarget) }, [el("img", { src: `img/wolke-${n}.webp`, alt: "" })]))
     ]);
     this.lagen = [["berge", 0.12], ["huegel", 0.32], ["wiese", 1]].map(([n, f]) => { const d = el("div", { class: "lage " + n }); d.f = f; return d; });
