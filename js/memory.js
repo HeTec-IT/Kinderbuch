@@ -1,11 +1,14 @@
 /* Memory-Haus: 15 Eier zum Kaputtmachen. In 14 sitzen Tierchen, immer zwei gleiche. Wer ein Paar findet, darf es behalten.
    Passen zwei nicht zusammen, gehen sie wieder zu (mit einem Riss, damit man sieht: hier war ich schon),
    und jedes Mal kann man ganz kurz in alle Eier schauen und sich die Tiere merken.
-   Im 15. Ei steckt der Zauberstern: Auch er lässt kurz in alle Eier schauen. */
+   Im 15. Ei steckt der Zauberstern: Auch er lässt kurz in alle Eier schauen.
+   Jede Runde bringt andere Tiere: Alle Tiere liegen gemischt auf einem Stapel, von dem gezogen wird. Erst wenn er leer ist,
+   wird neu gemischt. Der Stapel bleibt gespeichert, auch wenn die App geschlossen wird. */
 import { el, SYMBOL, halteKnopf } from "./hilfe.js";
 import { spiele } from "./klang.js";
 import { Teilchen } from "./teilchen.js";
-import { TIER_FOLGE, tierKlang, tierWort } from "./leser.js";
+import { wert, setzeWert } from "./daten.js";
+import { TIERE, TIER_FOLGE, NEUERE, tierKlang, tierWort, aehnlich } from "./tiere.js";
 
 const PAARE = 7;
 const KNACK = 130;          // ms zwischen zwei Rissen
@@ -29,14 +32,19 @@ export class Memory {
     halteKnopf(heim, 700, () => this.schliesse());
     this.w.append(this.gitter, leinwand, this.nochmal, heim);
     window.addEventListener("resize", () => this.miss());
+    // Beim allerersten Mal kommen die neueren Tiere zuerst
+    this.letzte = [];
+    this.stapel = [...misch([...NEUERE]), ...misch(TIER_FOLGE.filter((t) => !NEUERE.includes(t)))];
+    this.bereit = wert("memoryStapel", null).then((m) => { if (m) { this.stapel = m.stapel.filter((t) => TIERE[t]); this.letzte = m.letzte; } }).catch(() => {});
   }
 
-  oeffne() {
+  async oeffne() {
+    await this.bereit;
     this.offen = true;
     this.w.hidden = false;
     this.teilchen.an = true;
     this.miss();
-    if (!this.eier.length || this.fertig) this.neu(); else this.winke();
+    this.neu();
   }
   schliesse() {
     if (!this.offen) return;
@@ -48,13 +56,35 @@ export class Memory {
   }
   miss() { if (this.offen) this.teilchen.groesse(this.w.clientWidth, this.w.clientHeight); }
 
+  /** Die nächsten Tiere vom Stapel, ohne Verwechslungsgefahr (nicht Pferd und Zebra zusammen) */
+  ziehe(n) {
+    const da = [];
+    const nimm = (streng) => {
+      this.stapel = this.stapel.filter((t) => {
+        if (da.length >= n || da.includes(t) || (streng && da.some((x) => aehnlich(x, t)))) return true;
+        da.push(t);
+        return false;
+      });
+    };
+    nimm(true);
+    if (da.length < n) {       // Stapel (fast) leer: neu mischen und unten anlegen, die Tiere der letzten Runde ganz nach unten
+      const frei = misch(TIER_FOLGE.filter((t) => !da.includes(t) && !this.stapel.includes(t)));
+      this.stapel.push(...frei.filter((t) => !this.letzte.includes(t)), ...frei.filter((t) => this.letzte.includes(t)));
+      nimm(true);
+      nimm(false);
+    }
+    this.letzte = da;
+    setzeWert("memoryStapel", { stapel: this.stapel, letzte: da }).catch(() => {});
+    return da;
+  }
+
   /** Neue Runde: 7 Paare und ein Stern, gut gemischt */
   neu() {
     for (const e of this.eier) clearTimeout(e.t);
     clearTimeout(this.zt);
     clearTimeout(this.gt);
     const s = this.einstellung.sprache;
-    const tiere = misch([...TIER_FOLGE]).slice(0, PAARE);
+    const tiere = this.ziehe(PAARE);
     this.fertig = false;
     this.auf = [];            // offene Eier, die noch kein Paar sind (höchstens zwei)
     this.runde = (this.runde || 0) + 1;

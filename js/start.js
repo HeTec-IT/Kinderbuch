@@ -2,7 +2,8 @@
 import { el } from "./hilfe.js";
 import { alleBuecher, aendereBuch, gleicheAb, ladeBilder, uebernimmAlte, wert, setzeWert, bleibDa } from "./daten.js";
 import { starteAudio, setzeLautstaerke } from "./klang.js";
-import { Leser, TIER_FOLGE } from "./leser.js";
+import { Leser } from "./leser.js";
+import { TIER_FOLGE } from "./tiere.js";
 import { Welt } from "./welt.js";
 import { Memory } from "./memory.js";
 

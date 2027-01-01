@@ -2,7 +2,7 @@
 import { el, tx, klemme, wahl, SYMBOL, halteKnopf, schlaf } from "./hilfe.js";
 import { bildAdresse, gibFrei } from "./daten.js";
 import { spiele } from "./klang.js";
-import { tierKlang, tierWort } from "./leser.js";
+import { tierKlang, tierWort } from "./tiere.js";
 
 /* Fenster im Ort (Mitte x/y, Radius) als Anteil von Breite/Höhe der Zeichnung 600×780 */
 export const ORTE = {

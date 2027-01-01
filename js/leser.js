@@ -5,6 +5,7 @@ import { spiele } from "./klang.js";
 import { Teilchen } from "./teilchen.js";
 import { baueSpiel } from "./spiele.js";
 import { Blatt, klappGroesse } from "./blaettern.js";
+import { TIER_FOLGE, tierWort, tierKlang, tierEr } from "./tiere.js";
 
 /* Wie sich ein angetippter Gegenstand bewegt und was herausfliegt (je Klang) */
 const BEWEGT = { donner: "zittert", sirene: "wackelt", hubschrauber: "schwebt", herz: "pocht", lachen: "wackelt", schnarchen: "pocht", auto: "zittert", feuer: "zittert", hm: "nickt", oh: "nickt", plapper: "nickt", wind: "schwebt", flugzeug: "schwebt", huiii: "schwebt", biene: "schwebt", klick: "pocht", stern: "dreht", zauber: "dreht", klopfen: "zittert", schnurren: "zittert", pups: "zittert", glocke: "wackelt", tuer: "wackelt" };
@@ -13,14 +14,6 @@ const WORT = {
   de: { los: "Los geht’s", nochmal: "Nochmal", welt: "In meine Welt", ende: "Ende", tipp: "Tippe auf das Ei!" },
   pt: { los: "Vamos lá", nochmal: "De novo", welt: "Para o meu mundo", ende: "Fim", tipp: "Toque no ovo!" }
 };
-const TIERE = {
-  fuchs: ["ein Fuchs", "uma raposa", "fuchs"], hase: ["ein Hase", "um coelho", "hase"], igel: ["ein Igel", "um ouriço", "igel"], eule: ["eine Eule", "uma coruja", "eule"],
-  schaf: ["ein Schaf", "uma ovelha", "schaf"], kuh: ["eine Kuh", "uma vaca", "kuh"], frosch: ["ein Frosch", "um sapo", "frosch"], ente: ["eine Ente", "um pato", "ente"],
-  schwein: ["ein Schwein", "um porquinho", "schwein"], elefant: ["ein Elefant", "um elefante", "elefant"], katze: ["eine Katze", "um gato", "katze"], dino: ["ein Dino", "um dinossauro", "drache"]
-};
-export const TIER_FOLGE = ["dino", "fuchs", "schwein", "eule", "schaf", "elefant", "frosch", "ente", "hase", "igel", "kuh", "katze"];
-export const tierWort = (t, s) => (TIERE[t] || TIERE.fuchs)[s === "pt" ? 1 : 0];
-export const tierKlang = (t) => (TIERE[t] || TIERE.fuchs)[2];
 
 export class Leser {
   constructor(wurzel, { zuHause, einstellung }) {
@@ -470,7 +463,7 @@ export class Leser {
       nest.classList.add("geschluepft");
       nest.setAttribute("aria-label", tierWort(tier, s));
       const wort = tierWort(tier, s);
-      sag.textContent = s === "pt" ? (neu ? `Olha só: ${wort}! Agora mora no seu mundo.` : `${wort[0].toUpperCase() + wort.slice(1)} está feliz em ver você!`) : (neu ? `Hurra, ${wort}! Ab jetzt wohnt ${/^eine /.test(wort) ? "sie" : /Schaf|Schwein/.test(wort) ? "es" : "er"} in deiner Welt.` : `${wort[0].toUpperCase() + wort.slice(1)} freut sich, dass du da bist!`);
+      sag.textContent = s === "pt" ? (neu ? `Olha só: ${wort}! Agora mora no seu mundo.` : `${wort[0].toUpperCase() + wort.slice(1)} está feliz em ver você!`) : (neu ? `Hurra, ${wort}! Ab jetzt wohnt ${tierEr(tier)} in deiner Welt.` : `${wort[0].toUpperCase() + wort.slice(1)} freut sich, dass du da bist!`);
       spiele(tierKlang(tier));
       a.teilchen.stoss("konfetti", ...mitte(), 70);
       setTimeout(() => spiele("tada"), 900);
