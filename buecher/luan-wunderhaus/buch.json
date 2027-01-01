@@ -1,0 +1,1659 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Luan und das magische Wunderhaus",
+  "pt": "Luan e a Casa Mágica das Maravilhas"
+ },
+ "untertitel": {
+  "de": "Ein großes Abenteuer mit sechs tierischen Freunden",
+  "pt": "Uma grande aventura com seis amigos animais"
+ },
+ "ort": "ballon",
+ "farbe": "#8A4FBF",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1012,
+  "fokus": [
+   27,
+   70
+  ],
+  "punkte": [
+   {
+    "ton": "maus",
+    "x": 11,
+    "y": 80,
+    "r": 9,
+    "wort": {
+     "de": "Milo",
+     "pt": "Milo"
+    }
+   },
+   {
+    "ton": "maus",
+    "x": 47,
+    "y": 82,
+    "r": 8,
+    "wort": {
+     "de": "Mimi",
+     "pt": "Mimi"
+    }
+   },
+   {
+    "ton": "ente",
+    "x": 61,
+    "y": 84,
+    "r": 6,
+    "wort": {
+     "de": "Dodo",
+     "pt": "Dodo"
+    }
+   },
+   {
+    "ton": "ente",
+    "x": 73,
+    "y": 85,
+    "r": 6,
+    "wort": {
+     "de": "Daisy",
+     "pt": "Daisy"
+    }
+   },
+   {
+    "ton": "hund",
+    "x": 86,
+    "y": 73,
+    "r": 8,
+    "wort": {
+     "de": "Gino",
+     "pt": "Gino"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 32,
+    "y": 64,
+    "r": 11,
+    "wort": {
+     "de": "Luan",
+     "pt": "Luan"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 1331,
+   "titel": {
+    "de": "Der goldene Schlüssel",
+    "pt": "A chave dourada"
+   },
+   "text": {
+    "de": "An einem sonnigen Morgen spielt Luan im Garten. Zwischen den Blumen glitzert plötzlich etwas im Gras. Er kniet sich hin und entdeckt einen kleinen goldenen Schlüssel. Der sieht aus wie aus einem Märchen! Vorsichtig nimmt Luan ihn in die Hand. Der Schlüssel fühlt sich warm an und funkelt, als würde er flüstern: „Komm mit!“ Luan schaut neugierig umher. Wohin könnte dieser Schlüssel wohl gehören?",
+    "pt": "Numa manhã ensolarada, o Luan brinca no jardim. De repente, algo brilha na grama, entre as flores. Ele se ajoelha e descobre uma pequena chave dourada. Ela parece saída de um conto de fadas! Com cuidado, o Luan a pega na mão. A chave está quentinha e cintila, como se estivesse sussurrando: “Venha comigo!” O Luan olha curioso em volta. A quem será que essa chave pertence?"
+   },
+   "mitmachen": {
+    "de": "Kannst du den goldenen Schlüssel entdecken?",
+    "pt": "Você consegue descobrir a chave dourada?"
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "zauber",
+     "x": 69,
+     "y": 62,
+     "r": 11,
+     "wort": {
+      "de": "der goldene Schlüssel",
+      "pt": "a chave dourada"
+     }
+    },
+    {
+     "ton": "glocke",
+     "x": 15,
+     "y": 51,
+     "r": 9,
+     "wort": {
+      "de": "die Blume",
+      "pt": "a flor"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 47,
+     "y": 38,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "biene",
+     "x": 88,
+     "y": 38,
+     "r": 8,
+     "wort": {
+      "de": "die lila Blume",
+      "pt": "a flor roxa"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der goldene Schlüssel?",
+     "pt": "Onde está a chave dourada?"
+    },
+    "x": 68,
+    "y": 65,
+    "r": 15
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 1402,
+   "titel": {
+    "de": "Die magische Tür",
+    "pt": "A porta mágica"
+   },
+   "text": {
+    "de": "Kaum hat Luan den Schlüssel aufgehoben, beginnen die Blumen leise zu klingen. Vor ihm erscheint eine hohe, bunte Tür, mitten im Garten! Ihr Rahmen glänzt wie ein Regenbogen. Luan staunt. „Da war doch eben noch gar keine Tür!“ Er steckt den Schlüssel ins Schloss. Klick! Ein Lichtstrahl tanzt über seine Nase. Ganz langsam öffnet sich die Tür und zeigt einen warmen, funkelnden Weg.",
+    "pt": "Assim que o Luan pega a chave, as flores começam a tilintar baixinho. Diante dele surge uma porta alta e colorida, bem no meio do jardim! A moldura brilha como um arco-íris. O Luan fica admirado. “Agorinha não tinha porta nenhuma aqui!” Ele coloca a chave na fechadura. Clique! Um raio de luz dança sobre o seu nariz. Bem devagar, a porta se abre e mostra um caminho quente e cintilante."
+   },
+   "mitmachen": {
+    "de": "Welche Farben kannst du an der Tür erkennen?",
+    "pt": "Que cores você consegue ver na porta?"
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "tuer",
+     "x": 71,
+     "y": 42,
+     "r": 12,
+     "wort": {
+      "de": "die magische Tür",
+      "pt": "a porta mágica"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 55,
+     "y": 60,
+     "r": 7,
+     "wort": {
+      "de": "der Schlüssel",
+      "pt": "a chave"
+     }
+    },
+    {
+     "ton": "glocke",
+     "x": 7,
+     "y": 74,
+     "r": 8,
+     "wort": {
+      "de": "die Blume",
+      "pt": "a flor"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 29,
+     "y": 40,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Steck den Schlüssel in die Tür!",
+     "pt": "Coloque a chave na porta!"
+    },
+    "ding": "🗝️",
+    "x": 71,
+    "y": 45,
+    "r": 16,
+    "ton": "tuer"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 1504,
+   "titel": {
+    "de": "Luan trifft Milo",
+    "pt": "O Luan conhece o Milo"
+   },
+   "text": {
+    "de": "Hinter der Tür wartet ein gemütliches Haus voller Licht und Farben. Auf einer kleinen Treppe sitzt eine freundliche graue Maus. Sie trägt eine blaue Latzhose und eine gelbe Fliege. „Hallo! Ich bin Milo“, sagt die Maus und winkt. „Und du musst Luan sein! Wir haben schon auf dich gewartet.“ Luan lacht überrascht. Eine sprechende Maus! Milo streckt seine Pfote aus und begrüßt ihn ganz herzlich.",
+    "pt": "Atrás da porta, espera uma casa aconchegante, cheia de luz e de cores. Numa escadinha, está sentado um simpático rato cinzento. Ele usa um macacão azul e uma gravata-borboleta amarela. “Oi! Eu sou o Milo”, diz o rato, acenando. “E você deve ser o Luan! Já estávamos esperando por você.” O Luan ri, surpreso. Um rato que fala! O Milo estende a patinha e o cumprimenta de coração."
+   },
+   "mitmachen": {
+    "de": "Kannst du mit Milo dreimal in die Hände klatschen?",
+    "pt": "Você consegue bater palmas três vezes junto com o Milo?"
+   },
+   "punkte": [
+    {
+     "ton": "maus",
+     "x": 55,
+     "y": 47,
+     "r": 15,
+     "wort": {
+      "de": "Milo",
+      "pt": "Milo"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 72,
+     "y": 11,
+     "r": 8,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 86,
+     "y": 55,
+     "r": 7,
+     "wort": {
+      "de": "der Schlüssel",
+      "pt": "a chave"
+     }
+    },
+    {
+     "ton": "tuer",
+     "x": 7,
+     "y": 46,
+     "r": 8,
+     "wort": {
+      "de": "die Tür",
+      "pt": "a porta"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Klatsche dreimal mit Milo!",
+     "pt": "Bata palmas três vezes com o Milo!"
+    },
+    "anzahl": 3,
+    "x": 55,
+    "y": 50,
+    "r": 22,
+    "ton": "klatschen"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 1219,
+   "titel": {
+    "de": "Alle Freunde sind da",
+    "pt": "Todos os amigos estão aqui"
+   },
+   "text": {
+    "de": "Milo führt Luan in den großen Eingangsraum. Dort warten seine Freunde: Mimi, die fröhliche Maus im violetten Kleid, Dodo, der lustige Enterich, und Daisy, die schlaue Entendame. Gino ist ein großer, schlaksiger Hund. Neben ihm springt der kleine Pino vergnügt hin und her. Jeder sagt auf seine Weise Hallo. Luan winkt zurück und merkt sofort: Hier darf jeder genauso sein, wie er ist.",
+    "pt": "O Milo leva o Luan até o grande salão de entrada. Lá esperam os amigos dele: a Mimi, a rata alegre de vestido violeta, o Dodo, o pato brincalhão, e a Daisy, a patinha esperta. O Gino é um cachorro grande e desengonçado. Ao lado dele, o pequeno Pino pula de um lado para o outro, todo animado. Cada um diz olá à sua maneira. O Luan acena de volta e logo percebe: aqui cada um pode ser exatamente como é."
+   },
+   "mitmachen": {
+    "de": "Wie viele Tierfreunde kannst du zählen?",
+    "pt": "Quantos amigos animais você consegue contar?"
+   },
+   "punkte": [
+    {
+     "ton": "maus",
+     "x": 20,
+     "y": 52,
+     "r": 10,
+     "wort": {
+      "de": "Milo",
+      "pt": "Milo"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 67,
+     "y": 43,
+     "r": 9,
+     "wort": {
+      "de": "Daisy",
+      "pt": "Daisy"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 93,
+     "y": 30,
+     "r": 10,
+     "wort": {
+      "de": "Gino",
+      "pt": "Gino"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 82,
+     "y": 73,
+     "r": 10,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 45,
+     "y": 33,
+     "r": 10,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Zähle die Tiere!",
+     "pt": "Conte os animais!"
+    },
+    "ziele": [
+     [
+      20,
+      52
+     ],
+     [
+      67,
+      45
+     ],
+     [
+      93,
+      30
+     ],
+     [
+      82,
+      75
+     ]
+    ],
+    "r": 12
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 1271,
+   "titel": {
+    "de": "Das Wunderhaus tanzt",
+    "pt": "A Casa das Maravilhas dança"
+   },
+   "text": {
+    "de": "Plötzlich beginnt das ganze Wunderhaus zu summen. Bunte Lichter hüpfen an den Wänden entlang, und eine fröhliche Melodie erklingt. Dodo wackelt mit seinen Flügeln, Mimi dreht sich im Kreis und Gino versucht einen Purzelbaum. Dabei landet er weich auf einem Kissen. Alle lachen. Milo klatscht den Takt. Luan tanzt mitten zwischen seinen neuen Freunden. Sogar die Bilder an der Wand scheinen mitzuwippen!",
+    "pt": "De repente, a casa toda começa a zumbir. Luzes coloridas pulam pelas paredes e uma melodia alegre começa a tocar. O Dodo balança as asas, a Mimi gira em círculos e o Gino tenta dar uma cambalhota. Ele cai macio em cima de uma almofada. Todos riem. O Milo marca o ritmo com palmas. O Luan dança bem no meio dos seus novos amigos. Até os quadros na parede parecem balançar junto!"
+   },
+   "mitmachen": {
+    "de": "Magst du auch einmal im Kreis tanzen?",
+    "pt": "Você também quer dançar em círculos?"
+   },
+   "stimmung": "noten",
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 52,
+     "y": 47,
+     "r": 11,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "maus",
+     "x": 19,
+     "y": 48,
+     "r": 10,
+     "wort": {
+      "de": "Mimi",
+      "pt": "Mimi"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 78,
+     "y": 56,
+     "r": 10,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 94,
+     "y": 12,
+     "r": 6,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Tanz mit Luan! Tippe fünfmal.",
+     "pt": "Dance com o Luan! Toque cinco vezes."
+    },
+    "anzahl": 5,
+    "x": 52,
+    "y": 55,
+    "r": 18,
+    "ton": "xylophon"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 1360,
+   "titel": {
+    "de": "Der Stern ist verschwunden",
+    "pt": "A estrela sumiu"
+   },
+   "text": {
+    "de": "Mit einem Mal wird die Musik ganz leise. Hoch oben an der Decke ist ein leerer Platz zu sehen: Der magische Stern des Wunderhauses fehlt! Ohne ihn werden die Lichter bald nicht mehr leuchten. Daisy entdeckt ein paar goldene Funken am Fenster. „Vielleicht ist der Stern nach draußen geflogen“, überlegt sie. „Dann suchen wir ihn zusammen!“, ruft Luan. Die Freunde nicken mutig. Das Abenteuer beginnt.",
+    "pt": "De repente, a música fica bem baixinha. Lá no alto, no teto, há um lugar vazio: a estrela mágica da Casa das Maravilhas está faltando! Sem ela, as luzes logo vão se apagar. A Daisy descobre algumas faíscas douradas na janela. “Talvez a estrela tenha voado para fora”, pensa ela. “Então vamos procurá-la juntos!”, grita o Luan. Os amigos concordam, corajosos. A aventura começa."
+   },
+   "mitmachen": {
+    "de": "Wo würdest du nach einem Stern suchen?",
+    "pt": "Onde você procuraria uma estrela?"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "ente",
+     "x": 57,
+     "y": 65,
+     "r": 10,
+     "wort": {
+      "de": "Daisy",
+      "pt": "Daisy"
+     }
+    },
+    {
+     "ton": "maus",
+     "x": 85,
+     "y": 75,
+     "r": 10,
+     "wort": {
+      "de": "Mimi",
+      "pt": "Mimi"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 29,
+     "y": 60,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 63,
+     "y": 27,
+     "r": 11,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Oh, wie dunkel! Wische und such den Stern.",
+     "pt": "Nossa, que escuro! Passe o dedo e procure a estrela."
+    },
+    "decke": "dunkel",
+    "ton": "zauber"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 1432,
+   "titel": {
+    "de": "Der Zauberrucksack",
+    "pt": "A mochila mágica"
+   },
+   "text": {
+    "de": "Bevor sie losgehen, schenkt Milo Luan einen kleinen blauen Rucksack. Darin liegen eine Taschenlampe, ein weiches Seil, eine Lupe und eine Flasche Wasser. „Ein guter Entdecker denkt auch an seine Freunde“, erklärt Milo. Luan prüft, ob alles eingepackt ist. Pino schnuppert neugierig an der Tasche. Dann schließt Luan vorsichtig den Reißverschluss. „Fertig!“, sagt er stolz. „Jetzt sind wir bereit, den Stern zu finden!“",
+    "pt": "Antes de partir, o Milo dá ao Luan uma pequena mochila azul. Dentro dela há uma lanterna, uma corda macia, uma lupa e uma garrafa de água. “Um bom explorador também pensa nos seus amigos”, explica o Milo. O Luan confere se está tudo guardado. O Pino fareja a mochila, curioso. Então o Luan fecha o zíper com cuidado. “Pronto!”, diz ele, orgulhoso. “Agora estamos prontos para encontrar a estrela!”"
+   },
+   "mitmachen": {
+    "de": "Was würdest du in deinen Zauberrucksack packen?",
+    "pt": "O que você colocaria na sua mochila mágica?"
+   },
+   "punkte": [
+    {
+     "ton": "papier",
+     "x": 66,
+     "y": 80,
+     "r": 12,
+     "wort": {
+      "de": "der Rucksack",
+      "pt": "a mochila"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 82,
+     "y": 58,
+     "r": 9,
+     "wort": {
+      "de": "die Taschenlampe",
+      "pt": "a lanterna"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 17,
+     "y": 78,
+     "r": 10,
+     "wort": {
+      "de": "der lila Rucksack",
+      "pt": "a mochila roxa"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 50,
+     "y": 42,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Pack die Taschenlampe ein!",
+     "pt": "Guarde a lanterna na mochila!"
+    },
+    "ding": "🔦",
+    "x": 66,
+    "y": 78,
+    "r": 17,
+    "ton": "papier"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 954,
+   "titel": {
+    "de": "Der erste Hinweis",
+    "pt": "A primeira pista"
+   },
+   "text": {
+    "de": "Im Spielzimmer stapeln sich bunte Bauklötze, Kuscheltiere und Rätsel. Pino läuft schnüffelnd unter einen Tisch und bellt aufgeregt. Dort liegt eine kleine Karte mit einem Regenbogen und einer Lokomotive. „Das ist bestimmt unser Hinweis!“, ruft Milo. Daisy liest die winzigen Buchstaben vor: „Wer den Stern finden will, folgt den Farben.“ Luan betrachtet die Karte ganz genau. Gemeinsam beschließen sie, zuerst die anderen Zimmer zu durchsuchen.",
+    "pt": "Na sala de brinquedos, estão empilhados blocos coloridos, bichinhos de pelúcia e quebra-cabeças. O Pino sai farejando para debaixo de uma mesa e late, animado. Ali está um cartãozinho com um arco-íris e uma locomotiva. “Essa deve ser a nossa pista!”, grita o Milo. A Daisy lê as letrinhas minúsculas: “Quem quer encontrar a estrela, siga as cores.” O Luan observa o cartão com muita atenção. Juntos, eles decidem procurar primeiro nos outros cômodos."
+   },
+   "mitmachen": {
+    "de": "Wo hat Pino den Hinweis gefunden?",
+    "pt": "Onde o Pino encontrou a pista?"
+   },
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 32,
+     "y": 72,
+     "r": 13,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 56,
+     "y": 87,
+     "r": 8,
+     "wort": {
+      "de": "die Karte",
+      "pt": "o cartão"
+     }
+    },
+    {
+     "ton": "glocke",
+     "x": 37,
+     "y": 26,
+     "r": 9,
+     "wort": {
+      "de": "die Blumen",
+      "pt": "as flores"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 80,
+     "y": 45,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist die kleine Karte?",
+     "pt": "Onde está o cartãozinho?"
+    },
+    "x": 56,
+    "y": 87,
+    "r": 12
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 993,
+   "titel": {
+    "de": "Dodos Küchenabenteuer",
+    "pt": "A aventura do Dodo na cozinha"
+   },
+   "text": {
+    "de": "In der Küche möchte Dodo schnell noch Pfannkuchen für alle backen. Doch als er das Mehl holen will, stolpert er über seine eigenen Füße. Pffff! Eine weiße Wolke steigt auf und landet mitten auf seinem Schnabel. Dodo sieht plötzlich aus wie ein Schneemann. Alle müssen lachen, und Dodo lacht am lautesten. Luan holt ein Tuch. Gemeinsam wischen sie den Tisch sauber. Danach schmecken die Pfannkuchen besonders gut.",
+    "pt": "Na cozinha, o Dodo quer fazer rapidinho panquecas para todos. Mas, quando vai buscar a farinha, ele tropeça nos próprios pés. Puf! Uma nuvem branca sobe e cai bem em cima do seu bico. De repente, o Dodo parece um boneco de neve. Todos caem na risada, e o Dodo ri mais alto que todos. O Luan pega um pano. Juntos, eles limpam a mesa. Depois disso, as panquecas ficam especialmente gostosas."
+   },
+   "mitmachen": {
+    "de": "Kannst du Dodos lustiges Gesicht nachmachen?",
+    "pt": "Você consegue imitar a carinha engraçada do Dodo?"
+   },
+   "punkte": [
+    {
+     "ton": "ente",
+     "x": 47,
+     "y": 45,
+     "r": 14,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "glocke",
+     "x": 42,
+     "y": 12,
+     "r": 10,
+     "wort": {
+      "de": "der Topf",
+      "pt": "a panela"
+     }
+    },
+    {
+     "ton": "pusten",
+     "x": 72,
+     "y": 82,
+     "r": 9,
+     "wort": {
+      "de": "das Mehl",
+      "pt": "a farinha"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Wisch das Mehl weg!",
+     "pt": "Limpe a farinha!"
+    },
+    "decke": "mehl",
+    "ton": "pusten"
+   }
+  },
+  {
+   "bild": "10.jpg",
+   "breite": 1600,
+   "hoehe": 1055,
+   "titel": {
+    "de": "Mimis Formenrätsel",
+    "pt": "O enigma das formas da Mimi"
+   },
+   "text": {
+    "de": "Mimi zeigt Luan drei bunte Schachteln. Auf einer ist ein Kreis, auf der zweiten ein Dreieck und auf der dritten ein Quadrat. „Ich brauche deine Hilfe“, sagt sie. Viele Bausteine liegen durcheinander. Luan nimmt sich Zeit und schaut jeden Stein genau an. Runde Steine kommen zum Kreis, spitze zum Dreieck und eckige zum Quadrat. Mimi lächelt. „Toll! Zusammen schaffen wir das viel schneller.“ Hinter den Schachteln erscheint eine neue Spur.",
+    "pt": "A Mimi mostra ao Luan três caixas coloridas. Numa há um círculo, na segunda, um triângulo e, na terceira, um quadrado. “Preciso da sua ajuda”, diz ela. Muitos blocos estão espalhados. O Luan tem calma e olha cada pecinha com atenção. As redondas vão para o círculo, as pontudas para o triângulo e as quadradas para o quadrado. A Mimi sorri. “Demais! Juntos, a gente consegue muito mais rápido.” Atrás das caixas, aparece um novo rastro."
+   },
+   "mitmachen": {
+    "de": "Welche Form hat drei Ecken?",
+    "pt": "Que forma tem três cantos?"
+   },
+   "punkte": [
+    {
+     "ton": "klopfen",
+     "x": 50,
+     "y": 92,
+     "r": 9,
+     "wort": {
+      "de": "das grüne Dreieck",
+      "pt": "o triângulo verde"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 73,
+     "y": 92,
+     "r": 8,
+     "wort": {
+      "de": "das rote Dreieck",
+      "pt": "o triângulo vermelho"
+     }
+    },
+    {
+     "ton": "maus",
+     "x": 83,
+     "y": 48,
+     "r": 12,
+     "wort": {
+      "de": "Mimi",
+      "pt": "Mimi"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 44,
+     "y": 42,
+     "r": 13,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das grüne Dreieck?",
+     "pt": "Onde está o triângulo verde?"
+    },
+    "x": 50,
+    "y": 90,
+    "r": 13
+   }
+  },
+  {
+   "bild": "11.jpg",
+   "breite": 1600,
+   "hoehe": 1119,
+   "titel": {
+    "de": "Der Regenbogenzug",
+    "pt": "O trem do arco-íris"
+   },
+   "text": {
+    "de": "Draußen wartet ein winziger Zug mit einer goldenen Glocke. Er steht auf Schienen, die wie ein Regenbogen durch die Luft führen. Alle steigen ein. „Tut, tut!“, ruft Dodo und winkt aus dem Fenster. Der Zug saust durch weiche Wolken und vorbei an funkelnden Sternchen. Luan hält seinen Rucksack fest und staunt über die bunten Farben. Pino sitzt sicher an seiner Seite. Vor ihnen taucht ein wunderschöner Garten auf.",
+    "pt": "Lá fora, espera um trenzinho com um sino dourado. Ele está sobre trilhos que cruzam o ar como um arco-íris. Todos embarcam. “Piuí, piuí!”, grita o Dodo, acenando pela janela. O trem voa por nuvens macias e passa por estrelinhas cintilantes. O Luan segura firme a sua mochila e se encanta com as cores. O Pino está sentado em segurança ao lado dele. À frente deles, surge um jardim lindíssimo."
+   },
+   "mitmachen": {
+    "de": "Kannst du Rot, Gelb und Blau im Regenbogen finden?",
+    "pt": "Você consegue achar o vermelho, o amarelo e o azul no arco-íris?"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "zug",
+     "x": 25,
+     "y": 70,
+     "r": 14,
+     "wort": {
+      "de": "der Zug",
+      "pt": "o trem"
+     }
+    },
+    {
+     "ton": "zauber",
+     "x": 65,
+     "y": 12,
+     "r": 12,
+     "wort": {
+      "de": "der Regenbogen",
+      "pt": "o arco-íris"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 93,
+     "y": 52,
+     "r": 7,
+     "wort": {
+      "de": "Gino",
+      "pt": "Gino"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 55,
+     "y": 48,
+     "r": 7,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Tut, tut! Tippe dreimal auf den Zug.",
+     "pt": "Piuí, piuí! Toque três vezes no trem."
+    },
+    "anzahl": 3,
+    "x": 25,
+    "y": 68,
+    "r": 20,
+    "ton": "zug"
+   }
+  },
+  {
+   "bild": "12.jpg",
+   "breite": 1600,
+   "hoehe": 950,
+   "titel": {
+    "de": "Die sprechenden Blumen",
+    "pt": "As flores que falam"
+   },
+   "text": {
+    "de": "Im Zaubergarten beugen sich riesige, bunte Blumen freundlich zu den Besuchern hinunter. „Hallo, Luan!“, flüstert eine rote Rose. „Wir wissen, wohin der Stern geflogen ist“, summt eine gelbe Sonnenblume. „Doch zuerst müssen wir sehen, ob ihr gut zuhört.“ Die blaue Blume erklärt: „Hinter der kleinen Brücke beginnt der Weg zur Wolkenhöhle.“ Luan bedankt sich höflich. Er hört ganz genau zu und zeigt den anderen die richtige Richtung.",
+    "pt": "No Jardim Encantado, flores enormes e coloridas se inclinam com simpatia sobre os visitantes. “Olá, Luan!”, sussurra uma rosa vermelha. “Nós sabemos para onde a estrela voou”, zumbe um girassol amarelo. “Mas primeiro precisamos ver se vocês sabem escutar direitinho.” A flor azul explica: “Depois da pontezinha começa o caminho para a Caverna das Nuvens.” O Luan agradece com educação. Ele escuta com toda a atenção e mostra aos outros a direção certa."
+   },
+   "mitmachen": {
+    "de": "Welche Farbe hat die Sonnenblume?",
+    "pt": "Que cor tem o girassol?"
+   },
+   "stimmung": "blaetter",
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 37,
+     "y": 30,
+     "r": 11,
+     "wort": {
+      "de": "die rote Blume",
+      "pt": "a flor vermelha"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 66,
+     "y": 30,
+     "r": 11,
+     "wort": {
+      "de": "die gelbe Blume",
+      "pt": "a flor amarela"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 92,
+     "y": 30,
+     "r": 10,
+     "wort": {
+      "de": "die blaue Blume",
+      "pt": "a flor azul"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 15,
+     "y": 50,
+     "r": 10,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 47,
+     "y": 80,
+     "r": 10,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Welche Blume ist gelb?",
+     "pt": "Qual flor é amarela?"
+    },
+    "x": 66,
+    "y": 30,
+    "r": 13,
+    "ton": "glocke"
+   }
+  },
+  {
+   "bild": "13.jpg",
+   "breite": 1600,
+   "hoehe": 994,
+   "titel": {
+    "de": "Fünf leuchtende Sterne",
+    "pt": "Cinco estrelas brilhantes"
+   },
+   "text": {
+    "de": "Als es langsam dämmert, blinken am Himmel viele kleine Lichter. Pino springt aufgeregt umher und stupst Luans Hand an. Über einem Hügel leuchten fünf besonders helle Sterne. „Lass uns zählen“, schlägt Luan vor. Mit seinem Finger zeigt er auf jeden Stern: „Eins, zwei, drei, vier, fünf!“ Pino bellt nach jeder Zahl einmal. Die anderen klatschen begeistert. Jetzt wissen sie, dass sie dem richtigen Weg folgen.",
+    "pt": "Quando o dia vai escurecendo, muitas luzinhas piscam no céu. O Pino pula de um lado para o outro, animado, e cutuca a mão do Luan. Sobre uma colina, brilham cinco estrelas especialmente claras. “Vamos contar”, sugere o Luan. Com o dedo, ele aponta para cada estrela: “Um, dois, três, quatro, cinco!” O Pino late uma vez depois de cada número. Os outros batem palmas, entusiasmados. Agora eles sabem que estão no caminho certo."
+   },
+   "mitmachen": {
+    "de": "Zählst du mit Luan von eins bis fünf?",
+    "pt": "Você conta com o Luan de um até cinco?"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 70,
+     "y": 65,
+     "r": 12,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 37,
+     "y": 52,
+     "r": 12,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 31,
+     "y": 11,
+     "r": 6,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Zähle mit Luan fünf Sterne!",
+     "pt": "Conte cinco estrelas com o Luan!"
+    },
+    "ziele": [
+     [
+      15,
+      24
+     ],
+     [
+      31,
+      11
+     ],
+     [
+      47,
+      21
+     ],
+     [
+      63,
+      18
+     ],
+     [
+      79,
+      9
+     ],
+     [
+      95,
+      27
+     ],
+     [
+      85,
+      41
+     ]
+    ],
+    "r": 8,
+    "anzahl": 5,
+    "ton": "stern"
+   }
+  },
+  {
+   "bild": "14.jpg",
+   "breite": 1600,
+   "hoehe": 1063,
+   "titel": {
+    "de": "Mut auf der kleinen Brücke",
+    "pt": "Coragem na pontezinha"
+   },
+   "text": {
+    "de": "Vor ihnen liegt eine schmale Holzbrücke über einem plätschernden Bach. Gino bleibt stehen. Seine langen Beine zittern ein wenig. „Ich habe Angst“, flüstert er. Luan schaut ihn freundlich an. „Du musst nicht allein gehen.“ Er nimmt das Ende von Ginos Schal, während Milo auf der anderen Seite Mut macht. Schritt für Schritt laufen sie gemeinsam hinüber. Als Gino es geschafft hat, wedelt er glücklich mit dem Schwanz.",
+    "pt": "À frente deles há uma ponte estreita de madeira sobre um riacho borbulhante. O Gino para. Suas pernas compridas tremem um pouquinho. “Estou com medo”, sussurra ele. O Luan olha para ele com carinho. “Você não precisa ir sozinho.” Ele segura a ponta do cachecol do Gino, enquanto o Milo dá coragem do outro lado. Passo a passo, eles atravessam juntos. Quando o Gino consegue, ele abana o rabo, feliz."
+   },
+   "mitmachen": {
+    "de": "Was würdest du einem ängstlichen Freund sagen?",
+    "pt": "O que você diria a um amigo com medo?"
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 48,
+     "y": 27,
+     "r": 14,
+     "wort": {
+      "de": "Gino",
+      "pt": "Gino"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 32,
+     "y": 45,
+     "r": 11,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 75,
+     "y": 58,
+     "r": 9,
+     "wort": {
+      "de": "die Brücke",
+      "pt": "a ponte"
+     }
+    },
+    {
+     "ton": "spieluhr",
+     "x": 85,
+     "y": 26,
+     "r": 9,
+     "wort": {
+      "de": "das Schloss",
+      "pt": "o castelo"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Mach Gino Mut! Streichle ihn dreimal.",
+     "pt": "Dê coragem ao Gino! Faça três carinhos."
+    },
+    "anzahl": 3,
+    "x": 48,
+    "y": 30,
+    "r": 18,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "15.jpg",
+   "breite": 1600,
+   "hoehe": 1124,
+   "titel": {
+    "de": "Das Rätsel der Farben",
+    "pt": "O enigma das cores"
+   },
+   "text": {
+    "de": "Hinter der Brücke stehen drei kleine Laternen: rot, gelb und blau. Nur die richtige Reihenfolge öffnet den Weg zur Wolkenhöhle. Daisy entdeckt einen Zettel: „Erst die Rose, dann die Sonne, zuletzt der Himmel.“ Luan denkt nach. Die Rose ist rot, die Sonne gelb und der Himmel blau! Er berührt die Laternen in dieser Reihenfolge. Pling, pling, pling! Eine geheime Tür öffnet sich. Die Freunde jubeln über Luans gute Idee.",
+    "pt": "Depois da ponte, há três lanternas pequenas: vermelha, amarela e azul. Só a ordem certa abre o caminho para a Caverna das Nuvens. A Daisy encontra um bilhete: “Primeiro a rosa, depois o sol e, por último, o céu.” O Luan pensa. A rosa é vermelha, o sol é amarelo e o céu é azul! Ele toca as lanternas nessa ordem. Plim, plim, plim! Uma porta secreta se abre. Os amigos comemoram a boa ideia do Luan."
+   },
+   "mitmachen": {
+    "de": "Welche Farbe kommt nach Rot?",
+    "pt": "Que cor vem depois do vermelho?"
+   },
+   "punkte": [
+    {
+     "ton": "hm",
+     "x": 72,
+     "y": 48,
+     "r": 14,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 8,
+     "y": 17,
+     "r": 8,
+     "wort": {
+      "de": "der Luftballon",
+      "pt": "o balão"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 23,
+     "y": 50,
+     "r": 10,
+     "wort": {
+      "de": "der Hund",
+      "pt": "o cachorro"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "reihenfolge",
+    "frage": {
+     "de": "Erst Rot, dann Gelb, dann Blau!",
+     "pt": "Primeiro o vermelho, depois o amarelo, depois o azul!"
+    },
+    "ziele": [
+     [
+      51,
+      92
+     ],
+     [
+      75,
+      92
+     ],
+     [
+      95,
+      92
+     ]
+    ],
+    "r": 11,
+    "ton": "glocke"
+   }
+  },
+  {
+   "bild": "16.jpg",
+   "breite": 1600,
+   "hoehe": 789,
+   "titel": {
+    "de": "Der Stern in der Wolkenhöhle",
+    "pt": "A estrela na Caverna das Nuvens"
+   },
+   "text": {
+    "de": "Hinter der Tür liegt eine geheimnisvolle Höhle aus weichen, silbernen Wolken. Tief drinnen funkelt der vermisste Stern. „Da ist er!“, ruft Luan. Doch der Stern sitzt auf einem hohen Felsen und leuchtet nur noch schwach. Er ist traurig und hat seinen Heimweg vergessen. Pino schnuppert vorsichtig am Stein. Luan geht näher und spricht sanft: „Keine Sorge. Wir bringen dich wieder nach Hause.“ Der Stern beginnt etwas heller zu leuchten.",
+    "pt": "Atrás da porta, há uma caverna misteriosa feita de nuvens macias e prateadas. Lá no fundo, cintila a estrela desaparecida. “Ali está ela!”, grita o Luan. Mas a estrela está sobre uma rocha alta e brilha só um pouquinho. Ela está triste e esqueceu o caminho de casa. O Pino cheira a pedra com cuidado. O Luan se aproxima e fala baixinho: “Fique tranquila. Vamos levar você de volta para casa.” A estrela começa a brilhar um pouco mais forte."
+   },
+   "mitmachen": {
+    "de": "Kannst du den Stern ganz vorsichtig anlächeln?",
+    "pt": "Você consegue sorrir para a estrela bem de levinho?"
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "stern",
+     "x": 74,
+     "y": 26,
+     "r": 13,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 14,
+     "y": 75,
+     "r": 11,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 46,
+     "y": 47,
+     "r": 11,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 65,
+     "y": 85,
+     "r": 9,
+     "wort": {
+      "de": "die Steine",
+      "pt": "as pedras"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Wische die Wolken weg! Wo ist der Stern?",
+     "pt": "Afaste as nuvens! Onde está a estrela?"
+    },
+    "decke": "nebel",
+    "ton": "wind"
+   }
+  },
+  {
+   "bild": "17.jpg",
+   "breite": 1600,
+   "hoehe": 830,
+   "titel": {
+    "de": "Das letzte Geheimnis",
+    "pt": "O último segredo"
+   },
+   "text": {
+    "de": "Neben dem Stern liegt eine Kiste mit einem Herz, einem Kreis und einer Hand darauf. Eine leise Stimme fragt: „Was macht ein Wunder wirklich stark?“ Milo denkt an Wissen, Mimi an Ordnung und Gino an Mut. Luan schaut seine Freunde an. „Wenn wir einander helfen und zusammenhalten!“ Die Kiste öffnet sich wie von Zauberhand. Darin liegt ein weiches Sternenkissen. Alle heben den Stern behutsam darauf.",
+    "pt": "Ao lado da estrela, há uma caixa com um coração, um círculo e uma mão desenhados. Uma voz baixinha pergunta: “O que torna uma maravilha realmente forte?” O Milo pensa no saber, a Mimi na ordem e o Gino na coragem. O Luan olha para os seus amigos. “Quando a gente se ajuda e fica junto!” A caixa se abre como por mágica. Dentro dela há uma almofada macia de estrelas. Todos colocam a estrela sobre ela, com todo o cuidado."
+   },
+   "mitmachen": {
+    "de": "Wem hast du heute schon einmal geholfen?",
+    "pt": "Quem você já ajudou hoje?"
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "herz",
+     "x": 50,
+     "y": 30,
+     "r": 8,
+     "wort": {
+      "de": "das Herz",
+      "pt": "o coração"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 31,
+     "y": 86,
+     "r": 9,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 46,
+     "y": 66,
+     "r": 8,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "maus",
+     "x": 69,
+     "y": 66,
+     "r": 8,
+     "wort": {
+      "de": "Mimi",
+      "pt": "Mimi"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 86,
+     "y": 45,
+     "r": 10,
+     "wort": {
+      "de": "Gino",
+      "pt": "Gino"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Leg den Stern ins Herz!",
+     "pt": "Coloque a estrela no coração!"
+    },
+    "ding": "⭐",
+    "x": 58,
+    "y": 30,
+    "r": 15,
+    "ton": "zauber"
+   }
+  },
+  {
+   "bild": "18.jpg",
+   "breite": 1600,
+   "hoehe": 896,
+   "titel": {
+    "de": "Der Stern kehrt zurück",
+    "pt": "A estrela volta"
+   },
+   "text": {
+    "de": "Vorsichtig reisen alle mit dem Stern zurück zum Wunderhaus. Luan trägt das Kissen, Milo hält den Rucksack und Pino läuft ganz nah neben ihnen. Im großen Saal wartet an der Decke noch immer der leere Platz. Gemeinsam zählen sie bis drei. Dann steigt der Stern langsam nach oben. Plötzlich leuchten die Fenster, Lampen und Wände wieder warm und golden. „Geschafft!“, ruft Daisy. Das Wunderhaus ist gerettet.",
+    "pt": "Com cuidado, todos viajam de volta com a estrela até a Casa das Maravilhas. O Luan carrega a almofada, o Milo segura a mochila e o Pino corre bem pertinho deles. No grande salão, o lugar vazio ainda os espera no teto. Juntos, eles contam até três. Então a estrela sobe devagar. De repente, as janelas, as lâmpadas e as paredes voltam a brilhar, quentes e douradas. “Conseguimos!”, grita a Daisy. A Casa das Maravilhas está salva."
+   },
+   "mitmachen": {
+    "de": "Kannst du gemeinsam bis drei zählen?",
+    "pt": "Você consegue contar até três junto com eles?"
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "tada",
+     "x": 60,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "das Wunderhaus",
+      "pt": "a Casa das Maravilhas"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 24,
+     "y": 63,
+     "r": 7,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 58,
+     "y": 62,
+     "r": 11,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Zähle bis drei! Tippe auf das Haus.",
+     "pt": "Conte até três! Toque na casa."
+    },
+    "anzahl": 3,
+    "x": 60,
+    "y": 30,
+    "r": 24,
+    "ton": "stern"
+   }
+  },
+  {
+   "bild": "19.jpg",
+   "breite": 1600,
+   "hoehe": 932,
+   "titel": {
+    "de": "Das große Wunderfest",
+    "pt": "A grande Festa das Maravilhas"
+   },
+   "text": {
+    "de": "Das Wunderhaus bedankt sich mit einer großen Feier. Bunte Luftballons schweben durch den Saal, lustige Musik erklingt und überall riecht es nach frischen Pfannkuchen. Mimi tanzt mit Daisy, Dodo dreht fröhliche Kreise und Gino zeigt seinen allerbesten Hundetanz. Pino springt vergnügt neben Luan auf und ab. Milo hebt ein Glas Apfelsaft. „Auf unsere Freundschaft!“ Alle jubeln. Luan strahlt vor Freude. Es war ein wunderbarer Tag.",
+    "pt": "A Casa das Maravilhas agradece com uma grande festa. Balões coloridos flutuam pelo salão, uma música divertida toca e há cheiro de panqueca fresquinha por toda parte. A Mimi dança com a Daisy, o Dodo faz giros alegres e o Gino mostra a sua melhor dança de cachorro. O Pino pula feliz ao lado do Luan. O Milo levanta um copo de suco de maçã. “À nossa amizade!” Todos comemoram. O Luan brilha de alegria. Foi um dia maravilhoso."
+   },
+   "mitmachen": {
+    "de": "Welchen Tanz würdest du auf der Feier tanzen?",
+    "pt": "Que dança você dançaria na festa?"
+   },
+   "stimmung": "konfetti",
+   "punkte": [
+    {
+     "ton": "ente",
+     "x": 28,
+     "y": 55,
+     "r": 11,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "maus",
+     "x": 47,
+     "y": 58,
+     "r": 9,
+     "wort": {
+      "de": "Mimi",
+      "pt": "Mimi"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 70,
+     "y": 45,
+     "r": 11,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 96,
+     "y": 62,
+     "r": 7,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Lass fünf Luftballons platzen!",
+     "pt": "Estoure cinco balões!"
+    },
+    "ziele": [
+     [
+      22,
+      9
+     ],
+     [
+      57,
+      8
+     ],
+     [
+      86,
+      18
+     ],
+     [
+      7,
+      33
+     ],
+     [
+      54,
+      31
+     ],
+     [
+      95,
+      35
+     ],
+     [
+      84,
+      5
+     ],
+     [
+      46,
+      6
+     ]
+    ],
+    "r": 9,
+    "anzahl": 5,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "20.jpg",
+   "breite": 1600,
+   "hoehe": 517,
+   "titel": {
+    "de": "Auf Wiedersehen, Wunderhaus!",
+    "pt": "Até logo, Casa das Maravilhas!"
+   },
+   "text": {
+    "de": "Langsam wird es Zeit, nach Hause zu gehen. Alle Freunde begleiten Luan zur bunten Tür. Milo drückt ihm zum Abschied einen kleinen Sternenaufkleber in die Hand. Mimi umarmt ihn, Daisy winkt und Dodo macht noch einen lustigen Knicks. Gino und Pino geben ihm ein sanftes Pfötchen. „Komm bald wieder!“, rufen alle. Luan lächelt. Mit dem goldenen Schlüssel öffnet er die Tür und geht glücklich in seinen Garten zurück.",
+    "pt": "Aos poucos, chega a hora de voltar para casa. Todos os amigos acompanham o Luan até a porta colorida. O Milo põe na mão dele um pequeno adesivo de estrela, de despedida. A Mimi o abraça, a Daisy acena e o Dodo ainda faz uma reverência engraçada. O Gino e o Pino lhe dão uma patinha carinhosa. “Volte logo!”, gritam todos. O Luan sorri. Com a chave dourada, ele abre a porta e volta feliz para o seu jardim."
+   },
+   "mitmachen": {
+    "de": "Wem würdest du zum Abschied winken?",
+    "pt": "Para quem você acenaria na despedida?"
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "maus",
+     "x": 26,
+     "y": 66,
+     "r": 8,
+     "wort": {
+      "de": "Milo",
+      "pt": "Milo"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 68,
+     "y": 58,
+     "r": 7,
+     "wort": {
+      "de": "Dodo",
+      "pt": "Dodo"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 84,
+     "y": 30,
+     "r": 9,
+     "wort": {
+      "de": "Gino",
+      "pt": "Gino"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 80,
+     "y": 85,
+     "r": 7,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 39,
+     "y": 38,
+     "r": 9,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Winke allen Freunden! Tippe sie an.",
+     "pt": "Dê tchau para todos! Toque neles."
+    },
+    "ziele": [
+     [
+      26,
+      66
+     ],
+     [
+      68,
+      58
+     ],
+     [
+      85,
+      28
+     ],
+     [
+      80,
+      88
+     ]
+    ],
+    "r": 9
+   }
+  },
+  {
+   "bild": "21.jpg",
+   "breite": 1600,
+   "hoehe": 1339,
+   "titel": {
+    "de": "Ende",
+    "pt": "Fim"
+   },
+   "text": {
+    "de": "An diesem Abend kuschelt sich Luan glücklich in sein Bett. In seinen Träumen leuchtet ein kleiner goldener Stern. Er erinnert ihn daran: Mut macht stark. Helfen macht glücklich. Und echte Freunde halten zusammen. Gute Nacht, kleiner Luan!",
+    "pt": "Naquela noite, o Luan se aconchega feliz na sua cama. Em seus sonhos, brilha uma pequena estrela dourada. Ela o lembra: coragem fortalece. Ajudar deixa a gente feliz. E amigos de verdade ficam juntos. Boa noite, pequeno Luan!"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "klick",
+     "x": 82,
+     "y": 22,
+     "r": 12,
+     "wort": {
+      "de": "die Lampe",
+      "pt": "o abajur"
+     }
+    },
+    {
+     "ton": "schnarchen",
+     "x": 45,
+     "y": 50,
+     "r": 15,
+     "wort": {
+      "de": "Luan",
+      "pt": "Luan"
+     }
+    },
+    {
+     "ton": "hund",
+     "x": 77,
+     "y": 60,
+     "r": 12,
+     "wort": {
+      "de": "Pino",
+      "pt": "Pino"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Gute Nacht! Tippe auf die Lampe.",
+     "pt": "Boa noite! Toque no abajur."
+    },
+    "x": 82,
+    "y": 22,
+    "r": 16,
+    "ton": "spieluhr"
+   }
+  }
+ ]
+}

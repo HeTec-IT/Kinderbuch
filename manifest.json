@@ -1,19 +1,37 @@
 {
-  "name": "Unsere Bücher",
-  "short_name": "Bücher",
-  "description": "Unsere digitale Kinderbuch-Bibliothek",
+  "name": "Unsere Bücherwelt",
+  "short_name": "Bücherwelt",
+  "description": "Ein Erlebnisbuch zum Antippen, Zuhören und Mitmachen",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
   "id": "./",
   "display": "fullscreen",
-  "display_override": ["fullscreen", "standalone"],
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
   "orientation": "any",
-  "background_color": "#d6eaf3",
-  "theme_color": "#d6eaf3",
+  "background_color": "#6EC3E8",
+  "theme_color": "#6EC3E8",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

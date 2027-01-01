@@ -1,38 +1,72 @@
-/* Service Worker – nur die App selbst (HTML, CSS, JS, Schriften, Icons, Bibliotheken).
-   Bücher liegen in IndexedDB und werden NICHT hier gespeichert (keine doppelte Speicherung).
-   Updates löschen niemals Bücher: dieser Worker fasst IndexedDB nicht an. */
-
-const VERSION = "2.0.16";                 // bei jeder neuen App-Version erhöhen
-const SHELL_CACHE = "kb-shell-" + VERSION;
-
-const SHELL_FILES = [
+/* Service Worker: hält die App selbst offline bereit. Die Bücher liegen in der Datenbank des Geräts
+   (IndexedDB) und werden hier weder gespeichert noch gelöscht.
+   Bei jeder Änderung an der App: VERSION erhöhen. Neue Dateien unten eintragen. */
+const VERSION = "3.0.0";
+const LAGER = "buecherwelt-" + VERSION;
+const APP = [
   "./",
   "index.html",
   "manifest.json",
-  "css/style.css",
+  "css/app.css",
   "js/app.js",
-  "js/config.js",
-  "js/util.js",
-  "js/db.js",
-  "js/storage.js",
-  "js/reader.js",
-  "js/swipe-flip.js",
+  "js/auftrag.js",
+  "js/daten.js",
+  "js/eltern.js",
+  "js/hilfe.js",
+  "js/import.js",
+  "js/klang.js",
+  "js/leser.js",
   "js/pdf-tools.js",
-  "js/admin.js",
-  "js/importer.js",
-  "js/backup.js",
-  "js/pdf-export.js",
+  "js/spiele.js",
+  "js/stimme.js",
+  "js/teilchen.js",
+  "js/welt.js",
   "js/zip.js",
-  "js/pin.js",
-  "js/library-sync.js",
-  "vendor/page-flip/page-flip.browser.js",
-  "vendor/pdfjs/pdf.min.js",
-  "vendor/pdfjs/pdf.worker.min.js",
-  "fonts/fraunces-latin-400-normal.woff2",
-  "fonts/fraunces-latin-600-normal.woff2",
+  "fonts/andika-latin-400-normal.woff2",
+  "fonts/andika-latin-700-normal.woff2",
+  "fonts/grandstander-latin-700-normal.woff2",
+  "fonts/grandstander-latin-800-normal.woff2",
+  "img/ei-0.webp",
+  "img/ei-1.webp",
+  "img/ei-2.webp",
+  "img/ei-3.webp",
+  "img/ei-oben.webp",
+  "img/ei-unten.webp",
+  "img/land-berge.webp",
+  "img/land-gras.webp",
+  "img/land-huegel.webp",
+  "img/land-wiese.webp",
+  "img/mond.webp",
+  "img/ort-ballon.webp",
+  "img/ort-baum.webp",
+  "img/ort-haus.webp",
+  "img/ort-pilz.webp",
+  "img/ort-rakete.webp",
+  "img/schnecke.webp",
+  "img/sonne.webp",
+  "img/tier-dino.webp",
+  "img/tier-elefant.webp",
+  "img/tier-ente.webp",
+  "img/tier-eule.webp",
+  "img/tier-frosch.webp",
+  "img/tier-fuchs.webp",
+  "img/tier-hase.webp",
+  "img/tier-igel.webp",
+  "img/tier-katze.webp",
+  "img/tier-kuh.webp",
+  "img/tier-schaf.webp",
+  "img/tier-schwein.webp",
+  "img/wolke-1.webp",
+  "img/wolke-2.webp",
+  "icons/apple-touch-icon.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
-  "icons/apple-touch-icon.png",
+  "icons/icon-maskable-512.png"
+];
+/* nur für den PDF-Import, darf beim ersten Start fehlen */
+const SPAETER = [
+  "vendor/pdfjs/pdf.min.js",
+  "vendor/pdfjs/pdf.worker.min.js",
   "vendor/pdfjs/standard_fonts/FoxitDingbats.pfb",
   "vendor/pdfjs/standard_fonts/FoxitFixed.pfb",
   "vendor/pdfjs/standard_fonts/FoxitFixedBold.pfb",
@@ -51,50 +85,29 @@ const SHELL_FILES = [
   "vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf"
 ];
 
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches.open(SHELL_CACHE)
-      .then((cache) => cache.addAll(SHELL_FILES.map((u) => new Request(u, { cache: "reload" }))))
-      .then(() => self.skipWaiting())
-  );
+self.addEventListener("install", (e) => {
+  e.waitUntil((async () => {
+    const c = await caches.open(LAGER);
+    await c.addAll(APP.map((u) => new Request(u, { cache: "reload" })));
+    await Promise.allSettled(SPAETER.map((u) => c.add(new Request(u, { cache: "reload" }))));
+    await self.skipWaiting();
+  })());
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys()
-      // alle alten Caches entfernen (auch Reste der früheren Cloud-Version)
-      .then((keys) => Promise.all(keys.filter((k) => k !== SHELL_CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+self.addEventListener("activate", (e) => {
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (k !== LAGER) await caches.delete(k);
+    await self.clients.claim();
+  })());
 });
 
-self.addEventListener("fetch", (event) => {
-  const req = event.request;
-  if (req.method !== "GET" || req.headers.has("range")) return;
-  const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;   // nur eigene Dateien
-  if (url.pathname.includes("/library/")) return;    // Bücher-Bilder nicht doppelt cachen (liegen in der Datenbank)
-  event.respondWith(staleWhileRevalidate(req, event));
+self.addEventListener("fetch", (e) => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== "GET" || u.origin !== location.origin || u.pathname.includes("/buecher/") || u.pathname.includes("/library/")) return;
+  e.respondWith((async () => {
+    const c = await caches.open(LAGER);
+    const da = await c.match(r, { ignoreSearch: true });
+    if (da) return da;
+    try { return await fetch(r); } catch (_) { return (r.mode === "navigate" && (await c.match("index.html"))) || Response.error(); }
+  })());
 });
-
-async function staleWhileRevalidate(req, event) {
-  const cache = await caches.open(SHELL_CACHE);
-  const cached = await cache.match(req, { ignoreSearch: true });
-  const network = fetch(req)
-    .then((res) => {
-      if (res && res.ok && res.type === "basic") cache.put(req, res.clone());
-      return res;
-    })
-    .catch(() => null);
-  if (cached) {
-    event.waitUntil(network);
-    return cached;
-  }
-  const res = await network;
-  if (res) return res;
-  if (req.mode === "navigate") {
-    const fallback = await cache.match("index.html");
-    if (fallback) return fallback;
-  }
-  return Response.error();
-}

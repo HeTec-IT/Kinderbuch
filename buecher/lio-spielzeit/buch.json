@@ -1,0 +1,675 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio und die große Spielzeit",
+  "pt": "Lio e a Grande Hora de Brincar"
+ },
+ "untertitel": {
+  "de": "Wenn der Fernseher ausgeht, geht der Spaß an",
+  "pt": "Quando a TV desliga, a diversão começa"
+ },
+ "ort": "rakete",
+ "farbe": "#E0812C",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1600,
+  "fokus": [
+   50,
+   48
+  ],
+  "punkte": [
+   {
+    "ton": "hund",
+    "x": 11,
+    "y": 39,
+    "r": 11,
+    "wort": {
+     "de": "der Hund",
+     "pt": "o cachorro"
+    }
+   },
+   {
+    "ton": "hupe",
+    "x": 76,
+    "y": 86,
+    "r": 8,
+    "wort": {
+     "de": "das Auto",
+     "pt": "o carrinho"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 46,
+    "y": 46,
+    "r": 14,
+    "wort": {
+     "de": "Lio",
+     "pt": "Lio"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Das ist Lio. Heute sitzt er vor dem Fernseher und schaut seine Lieblingssendung. Bunte Bilder flackern über den Bildschirm, und Lio findet alles spannend. Am liebsten würde er noch ganz lange weiterschauen. Doch Mama sieht auf die Uhr und lächelt sanft zu ihm.",
+    "pt": "Este é o Lio. Hoje ele está sentado em frente à TV, assistindo ao seu programa favorito. Imagens coloridas piscam na tela, e o Lio acha tudo muito emocionante. O que ele mais queria era continuar assistindo por bastante tempo. Mas a mamãe olha para o relógio e sorri com carinho para ele."
+   },
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 11,
+     "y": 39,
+     "r": 11,
+     "wort": {
+      "de": "der Hund",
+      "pt": "o cachorro"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 76,
+     "y": 86,
+     "r": 8,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 92,
+     "y": 63,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 93,
+     "y": 91,
+     "r": 9,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das rote Auto?",
+     "pt": "Onde está o carrinho vermelho?"
+    },
+    "x": 76,
+    "y": 86,
+    "r": 11
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "„Jetzt ist die Fernseher-Zeit vorbei“, sagt Mama freundlich. Lio schaut erst überrascht und dann ein bisschen traurig. „Och nee, bitte noch ein bisschen!“, ruft er.\nMama nickt verständnisvoll. „Ich weiß, dass es Spaß macht. Aber zu viel Fernsehen ist nicht gut. Deine Augen und dein Kopf brauchen auch Pausen.“",
+    "pt": "“Acabou a hora da TV”, diz a mamãe com gentileza. O Lio fica surpreso e, depois, um pouquinho triste. “Ah, não, só mais um pouquinho!”, pede ele.\nA mamãe faz que sim, compreensiva. “Eu sei que é divertido. Mas ver TV demais não faz bem. Seus olhos e a sua cabeça também precisam de descanso.”"
+   },
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 11,
+     "y": 37,
+     "r": 11,
+     "wort": {
+      "de": "der Hund",
+      "pt": "o cachorro"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 77,
+     "y": 94,
+     "r": 8,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 79,
+     "y": 28,
+     "r": 13,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 42,
+     "y": 48,
+     "r": 13,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Sag Tschüss zum Fernseher! Tippe ihn an.",
+     "pt": "Diga tchau para a TV! Toque nela."
+    },
+    "x": 12,
+    "y": 36,
+    "r": 17,
+    "ton": "klick"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio seufzt leise. Papa setzt sich zu ihm auf den Teppich. „Weißt du was?“, fragt er. „Wenn der Fernseher ausgeht, geht die Spielzeit an!“ Lio blinzelt. „Spielzeit?“ Papa grinst. „Ja! Dann können wir zusammen etwas Tolles machen – bauen, malen, hüpfen oder draußen Abenteuer erleben.“",
+    "pt": "O Lio suspira baixinho. O papai se senta ao lado dele, no tapete. “Sabe de uma coisa?”, pergunta ele. “Quando a TV é desligada, começa a hora de brincar!” O Lio arregala os olhos. “Hora de brincar?” O papai abre um sorriso. “Isso! Aí a gente pode fazer algo legal juntos: construir, desenhar, pular ou viver aventuras lá fora.”"
+   },
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 12,
+     "y": 73,
+     "r": 10,
+     "wort": {
+      "de": "der Dino",
+      "pt": "o dinossauro"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 9,
+     "y": 92,
+     "r": 9,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 92,
+     "y": 89,
+     "r": 8,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 34,
+     "y": 28,
+     "r": 13,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der grüne Dino?",
+     "pt": "Onde está o dinossauro verde?"
+    },
+    "x": 12,
+    "y": 73,
+    "r": 13
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Mama drückt den Fernseher aus. Der Raum wird plötzlich ruhiger. Für einen Moment weiß Lio nicht so recht, was er machen soll. Dann holt Papa eine Kiste mit Bauklötzen, Autos und einem Ball. „Schau mal“, sagt er. „So viele Sachen warten schon auf dich!“ Lios Augen beginnen zu leuchten.",
+    "pt": "A mamãe desliga a TV. De repente, o quarto fica mais tranquilo. Por um momento, o Lio não sabe direito o que fazer. Então o papai traz uma caixa com blocos de montar, carrinhos e uma bola. “Olha só!”, diz ele. “Tem tanta coisa esperando por você!” Os olhos do Lio começam a brilhar."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 68,
+     "y": 66,
+     "r": 14,
+     "wort": {
+      "de": "die Spielkiste",
+      "pt": "a caixa de brinquedos"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 85,
+     "y": 65,
+     "r": 6,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 19,
+     "y": 89,
+     "r": 7,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 8,
+     "y": 18,
+     "r": 9,
+     "wort": {
+      "de": "der Fernseher",
+      "pt": "a TV"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Wirf den Ball in die Kiste!",
+     "pt": "Jogue a bola na caixa!"
+    },
+    "ding": "⚽",
+    "x": 68,
+    "y": 64,
+    "r": 17,
+    "ton": "boing"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio darf aussuchen. Erst hält er den Ball in der Hand. Dann entdeckt er seine bunten Bauklötze und ein kleines Feuerwehrauto. „Ich will bauen!“, ruft er fröhlich. Mama setzt sich dazu, und Papa macht auf dem Teppich Platz. Gemeinsam überlegen sie, was sie bauen könnten.",
+    "pt": "O Lio pode escolher. Primeiro, ele segura a bola. Depois, descobre seus blocos coloridos e um pequeno carrinho de bombeiro. “Eu quero construir!”, grita ele, animado. A mamãe se senta com eles, e o papai abre espaço no tapete. Juntos, eles pensam no que poderiam construir."
+   },
+   "punkte": [
+    {
+     "ton": "boing",
+     "x": 32,
+     "y": 57,
+     "r": 9,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 75,
+     "y": 71,
+     "r": 9,
+     "wort": {
+      "de": "der Turm",
+      "pt": "a torre"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 88,
+     "y": 80,
+     "r": 10,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 4,
+     "y": 82,
+     "r": 7,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das kleine Feuerwehrauto?",
+     "pt": "Onde está o pequeno carro de bombeiros?"
+    },
+    "x": 88,
+    "y": 80,
+    "r": 13
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Bald entsteht ein riesiger Turm. Unten ist eine Garage für das Feuerwehrauto, oben eine Brücke für kleine Figuren. Lio stapelt vorsichtig Stein auf Stein. „Wow!“, staunt Papa. Mama klatscht in die Hände. Lio lacht laut. Gerade eben wollte er noch fernsehen – jetzt hat er das schon fast vergessen.",
+    "pt": "Logo surge uma torre enorme. Embaixo fica uma garagem para o carrinho de bombeiro; em cima, uma ponte para os bonequinhos. O Lio empilha bloco sobre bloco com cuidado. “Uau!”, admira-se o papai. A mamãe bate palmas. O Lio dá uma gargalhada. Há pouco, ele ainda queria ver TV — agora já quase se esqueceu disso."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 37,
+     "y": 42,
+     "r": 11,
+     "wort": {
+      "de": "der Turm",
+      "pt": "a torre"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 45,
+     "y": 79,
+     "r": 8,
+     "wort": {
+      "de": "die Garage",
+      "pt": "a garagem"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 86,
+     "y": 45,
+     "r": 10,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 60,
+     "y": 35,
+     "r": 12,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Baue den Turm höher! Tippe fünfmal.",
+     "pt": "Faça a torre crescer! Toque cinco vezes."
+    },
+    "anzahl": 5,
+    "x": 38,
+    "y": 45,
+    "r": 17,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Nach dem Bauen geht es weiter. Papa öffnet die Terrassentür, und frische Luft kommt herein. „Draußen ist auch Spielzeit“, sagt er. Lio rennt mit seinem Ball in den Garten. Er wirft, hüpft, sammelt Blätter und schaut einem Flugzeug am Himmel nach. Das macht ihm richtig viel Spaß.",
+    "pt": "Depois de construir, a diversão continua. O papai abre a porta do terraço, e o ar fresco entra. “Lá fora também é hora de brincar”, diz ele. O Lio sai correndo com a bola para o jardim. Ele joga, pula, junta folhinhas e acompanha um avião no céu. Ele se diverte muito."
+   },
+   "stimmung": "blaetter",
+   "punkte": [
+    {
+     "ton": "hund",
+     "x": 25,
+     "y": 68,
+     "r": 13,
+     "wort": {
+      "de": "der Hund",
+      "pt": "o cachorro"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 53,
+     "y": 58,
+     "r": 8,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    },
+    {
+     "ton": "flugzeug",
+     "x": 85,
+     "y": 11,
+     "r": 9,
+     "wort": {
+      "de": "das Flugzeug",
+      "pt": "o avião"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 95,
+     "y": 73,
+     "r": 5,
+     "wort": {
+      "de": "der Fußball",
+      "pt": "a bola de futebol"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das Flugzeug?",
+     "pt": "Onde está o avião?"
+    },
+    "x": 85,
+    "y": 11,
+    "r": 12
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Als Lio wieder hereinkommt, ist er ganz fröhlich und seine Wangen sind rot vom Spielen. „Mama, Papa, das war toll!“, ruft er. Mama lächelt. „Siehst du? Wenn der Fernseher aus ist, ist das nicht schlimm.“ Lio nickt. „Dann beginnt einfach etwas anderes Schönes!“",
+    "pt": "Quando o Lio volta para dentro, ele está muito alegre, com as bochechas vermelhas de tanto brincar. “Mamãe, papai, foi demais!”, grita ele. A mamãe sorri. “Viu só? Quando a TV está desligada, não tem problema nenhum.” O Lio faz que sim. “Então é só começar outra coisa legal!”"
+   },
+   "punkte": [
+    {
+     "ton": "quietsch",
+     "x": 6,
+     "y": 79,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 71,
+     "y": 95,
+     "r": 8,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 54,
+     "y": 38,
+     "r": 13,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 24,
+     "y": 38,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist Teddy?",
+     "pt": "Onde está o ursinho?"
+    },
+    "x": 6,
+    "y": 79,
+    "r": 12
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Später kuschelt Lio sich mit seinem Teddy auf das Sofa. Diesmal fragt er gar nicht nach dem Fernseher. Er denkt an den Turm, an den Ball und an das Feuerwehrauto. „Morgen können wir wieder spielen“, sagt Papa. „Und vielleicht auch malen“, ergänzt Mama. Lio findet die Idee wunderbar.",
+    "pt": "Mais tarde, o Lio se aconchega no sofá com o seu ursinho. Desta vez, ele nem pergunta pela TV. Ele pensa na torre, na bola e no carrinho de bombeiro. “Amanhã podemos brincar de novo”, diz o papai. “E talvez também desenhar”, acrescenta a mamãe. O Lio acha a ideia maravilhosa."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 9,
+     "y": 66,
+     "r": 9,
+     "wort": {
+      "de": "der Turm",
+      "pt": "a torre"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 62,
+     "y": 86,
+     "r": 9,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 67,
+     "y": 53,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 52,
+     "y": 42,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo steht das Feuerwehrauto?",
+     "pt": "Onde está o carro de bombeiros?"
+    },
+    "x": 62,
+    "y": 86,
+    "r": 12
+   }
+  },
+  {
+   "bild": "10.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Bevor Lio schlafen geht, sagt er stolz: „Wenn Mama oder Papa den Fernseher ausmachen, ist das okay. Dann ist Spielzeit!“ Mama gibt ihm einen Kuss auf die Stirn, und Papa drückt ihn liebevoll. Lio lächelt. Er weiß jetzt: Weniger Fernsehen kann ganz schön viele Abenteuer bringen.",
+    "pt": "Antes de ir dormir, o Lio diz, cheio de orgulho: “Quando a mamãe ou o papai desligam a TV, tudo bem. Aí é hora de brincar!” A mamãe dá um beijo na testa dele, e o papai o abraça com carinho. O Lio sorri. Agora ele sabe: ver menos TV pode trazer muitas aventuras."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "quietsch",
+     "x": 57,
+     "y": 70,
+     "r": 10,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 42,
+     "y": 33,
+     "r": 10,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 4,
+     "y": 72,
+     "r": 8,
+     "wort": {
+      "de": "die Lampe",
+      "pt": "o abajur"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 50,
+     "y": 50,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Gib Lio drei Küsse!",
+     "pt": "Dê três beijos no Lio!"
+    },
+    "anzahl": 3,
+    "x": 50,
+    "y": 48,
+    "r": 15,
+    "ton": "kuss"
+   }
+  }
+ ]
+}

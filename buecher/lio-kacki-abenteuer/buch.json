@@ -1,0 +1,1517 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio und das große Kacki-Abenteuer",
+  "pt": "Lio e a Grande Aventura do Cocô"
+ },
+ "untertitel": {
+  "de": "Ein lustiges Mitmachbuch über den Popo, die Toilette und saubere Hände",
+  "pt": "Um livro divertido para brincar junto sobre o bumbum, o banheiro e as mãos limpinhas"
+ },
+ "ort": "baum",
+ "farbe": "#3FA34D",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1512,
+  "hoehe": 1600,
+  "fokus": [
+   40,
+   40
+  ],
+  "punkte": [
+   {
+    "ton": "pups",
+    "x": 74,
+    "y": 83,
+    "r": 10,
+    "wort": {
+     "de": "das Kacki",
+     "pt": "o cocô"
+    }
+   },
+   {
+    "ton": "ente",
+    "x": 9,
+    "y": 89,
+    "r": 9,
+    "wort": {
+     "de": "die Ente",
+     "pt": "o patinho"
+    }
+   },
+   {
+    "ton": "spuelung",
+    "x": 10,
+    "y": 46,
+    "r": 12,
+    "wort": {
+     "de": "die Toilette",
+     "pt": "a privada"
+    }
+   },
+   {
+    "ton": "plumps",
+    "x": 54,
+    "y": 75,
+    "r": 11,
+    "wort": {
+     "de": "das Töpfchen",
+     "pt": "o peniquinho"
+    }
+   },
+   {
+    "ton": "quietsch",
+    "x": 93,
+    "y": 77,
+    "r": 8,
+    "wort": {
+     "de": "der Teddy",
+     "pt": "o ursinho"
+    }
+   },
+   {
+    "ton": "hurra",
+    "x": 35,
+    "y": 37,
+    "r": 13,
+    "wort": {
+     "de": "Lio",
+     "pt": "Lio"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Ein Kribbeln am Popo",
+    "pt": "Uma coceirinha no bumbum"
+   },
+   "text": {
+    "de": "Lio baut einen riesigen Turm aus Bauklötzen. Plötzlich bleibt er stehen. „Huch, was kitzelt denn da?“, fragt er. Sein Popo meldet sich! Lio möchte mit der Hand nachfühlen. Doch Mama lächelt: „Wenn dein Popo drückt, gehen wir lieber zur Toilette.“",
+    "pt": "O Lio está construindo uma torre enorme de blocos. De repente, ele para. “Opa, o que está fazendo cócegas aí?”, pergunta. O bumbum dele está avisando! O Lio quer conferir com a mão. Mas a mamãe sorri: “Quando o seu bumbum apertar, é melhor irmos ao banheiro.”"
+   },
+   "mitmachen": {
+    "de": "Zeig auf Lios Popo. Was könnte er gerade spüren?",
+    "pt": "Aponte para o bumbum do Lio. O que será que ele está sentindo?"
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 27,
+     "y": 68,
+     "r": 12,
+     "wort": {
+      "de": "der Turm",
+      "pt": "a torre"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 94,
+     "y": 72,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 42,
+     "y": 38,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 73,
+     "y": 20,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Baue den Turm höher! Tippe viermal.",
+     "pt": "Faça a torre crescer! Toque quatro vezes."
+    },
+    "anzahl": 4,
+    "x": 27,
+    "y": 68,
+    "r": 14,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Ein wichtiges Geheimnis",
+    "pt": "Um segredo importante"
+   },
+   "text": {
+    "de": "„Kacki ist ganz normal“, erklärt Mama. „Jeder Mensch macht Kacki – auch große Leute!“ Lio muss lachen. „Sogar du?“ „Natürlich!“, sagt Mama. „Aber die Finger bleiben weg vom schmutzigen Popo. Danach machen wir alles wieder sauber.“",
+    "pt": "“Fazer cocô é totalmente normal”, explica a mamãe. “Todo mundo faz cocô — até gente grande!” O Lio dá risada. “Até você?” “Claro!”, diz a mamãe. “Mas os dedos ficam longe do bumbum sujinho. Depois, a gente limpa tudo de novo.”"
+   },
+   "mitmachen": {
+    "de": "Sag laut: Kacki gehört ins Klo!",
+    "pt": "Diga bem alto: cocô é lá na privada!"
+   },
+   "punkte": [
+    {
+     "ton": "spuelung",
+     "x": 42,
+     "y": 37,
+     "r": 9,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 42,
+     "y": 62,
+     "r": 8,
+     "wort": {
+      "de": "Hände waschen",
+      "pt": "lavar as mãos"
+     }
+    },
+    {
+     "ton": "pups",
+     "x": 44,
+     "y": 83,
+     "r": 9,
+     "wort": {
+      "de": "das Kacki",
+      "pt": "o cocô"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 93,
+     "y": 70,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Kacki gehört ins Klo! Bring es hin.",
+     "pt": "Cocô é na privada! Leve ele até lá."
+    },
+    "ding": "💩",
+    "x": 42,
+    "y": 37,
+    "r": 13,
+    "ton": "plumps"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Der Weg ins Bad",
+    "pt": "O caminho até o banheiro"
+   },
+   "text": {
+    "de": "Mama nimmt Lio an die Hand. Gemeinsam gehen sie ins helle Badezimmer. Dort warten ein kleines Töpfchen und die große Toilette. „Du darfst aussuchen“, sagt Mama. Lio zeigt auf sein grünes Töpfchen. „Das ist genau richtig für mich!“",
+    "pt": "A mamãe pega o Lio pela mão. Juntos, eles vão até o banheiro claro. Lá esperam um peniquinho pequeno e a privada grande. “Você pode escolher”, diz a mamãe. O Lio aponta para o seu peniquinho verde. “Esse é o ideal para mim!”"
+   },
+   "mitmachen": {
+    "de": "Fahre mit dem Finger den Weg zum Töpfchen nach.",
+    "pt": "Siga com o dedo o caminho até o peniquinho."
+   },
+   "punkte": [
+    {
+     "ton": "tuer",
+     "x": 6,
+     "y": 30,
+     "r": 9,
+     "wort": {
+      "de": "die Tür",
+      "pt": "a porta"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 67,
+     "y": 74,
+     "r": 11,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 86,
+     "y": 45,
+     "r": 11,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    },
+    {
+     "ton": "schritte",
+     "x": 42,
+     "y": 50,
+     "r": 10,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das grüne Töpfchen?",
+     "pt": "Onde está o peniquinho verde?"
+    },
+    "x": 67,
+    "y": 74,
+    "r": 14
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Erst die Hose",
+    "pt": "Primeiro, a calça"
+   },
+   "text": {
+    "de": "„Vor dem Hinsetzen kommt die Hose herunter“, erklärt Mama. Lio hält den Bund mit beiden Händen fest. Ein kleines Stück nach unten, dann noch eins. „Geschafft!“, ruft er stolz. Mama klatscht leise. „Das hast du prima gemacht!“",
+    "pt": "“Antes de sentar, a calça desce”, explica a mamãe. O Lio segura o elástico com as duas mãos. Um pouquinho para baixo, depois mais um pouquinho. “Consegui!”, grita ele, orgulhoso. A mamãe bate palmas baixinho. “Você fez isso muito bem!”"
+   },
+   "punkte": [
+    {
+     "ton": "huiii",
+     "x": 77,
+     "y": 53,
+     "r": 11,
+     "wort": {
+      "de": "die Hose",
+      "pt": "a calça"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 51,
+     "y": 78,
+     "r": 11,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 7,
+     "y": 45,
+     "r": 8,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Hose runter! Tippe dreimal auf die Hose.",
+     "pt": "Calça para baixo! Toque três vezes na calça."
+    },
+    "anzahl": 3,
+    "x": 77,
+    "y": 53,
+    "r": 14,
+    "ton": "huiii"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Bequem sitzen",
+    "pt": "Sentar com conforto"
+   },
+   "text": {
+    "de": "Lio setzt sich vorsichtig hin. Seine Füße stehen sicher auf dem Boden. „So ist es gemütlich“, sagt er. Mama bleibt in der Nähe. Niemand muss sich beeilen. Lio darf in Ruhe warten und atmen.",
+    "pt": "O Lio se senta com cuidado. Seus pés estão firmes no chão. “Assim fica confortável”, diz ele. A mamãe fica por perto. Ninguém precisa ter pressa. O Lio pode esperar e respirar com calma."
+   },
+   "mitmachen": {
+    "de": "Setz dich auf einen Stuhl und atme dreimal ruhig.",
+    "pt": "Sente-se numa cadeira e respire fundo, bem devagar, três vezes."
+   },
+   "punkte": [
+    {
+     "ton": "ente",
+     "x": 10,
+     "y": 91,
+     "r": 7,
+     "wort": {
+      "de": "die Ente",
+      "pt": "o patinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 94,
+     "y": 82,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 41,
+     "y": 88,
+     "r": 9,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 13,
+     "y": 50,
+     "r": 9,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Atme dreimal ganz ruhig. Tippe bei jedem Atemzug auf Lio.",
+     "pt": "Respire três vezes com calma. Toque no Lio a cada respiração."
+    },
+    "anzahl": 3,
+    "x": 42,
+    "y": 40,
+    "r": 15,
+    "ton": "pusten"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Der Bauch erzählt",
+    "pt": "A barriga conta"
+   },
+   "text": {
+    "de": "„Mein Bauch macht blubb-blubb“, flüstert Lio. Mama nickt. „Dein Körper sagt dir, was er braucht.“ Lio legt seine Hände auf den Bauch. Er pustet langsam aus, wie ein kleiner Drache. Dann wartet er noch einen Moment.",
+    "pt": "“Minha barriga faz blub-blub”, sussurra o Lio. A mamãe faz que sim. “O seu corpo diz o que ele precisa.” O Lio põe as mãos na barriga. Ele solta o ar devagar, como um pequeno dragão. Depois espera mais um momentinho."
+   },
+   "mitmachen": {
+    "de": "Puste eine imaginäre Feder ganz sanft weg.",
+    "pt": "Sopre bem de levinho uma pena imaginária."
+   },
+   "stimmung": "wind",
+   "punkte": [
+    {
+     "ton": "pusten",
+     "x": 50,
+     "y": 30,
+     "r": 8,
+     "wort": {
+      "de": "die Feder",
+      "pt": "a pena"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 31,
+     "y": 62,
+     "r": 10,
+     "wort": {
+      "de": "der Bauch",
+      "pt": "a barriga"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 7,
+     "y": 93,
+     "r": 7,
+     "wort": {
+      "de": "die Ente",
+      "pt": "o patinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 95,
+     "y": 86,
+     "r": 7,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Puste die Feder weg! Tippe dreimal.",
+     "pt": "Sopre a pena! Toque três vezes."
+    },
+    "anzahl": 3,
+    "x": 50,
+    "y": 30,
+    "r": 12,
+    "ton": "pusten"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Plumps!",
+    "pt": "Plof!"
+   },
+   "text": {
+    "de": "Auf einmal hört Lio ein leises „PLUMPS!“ Er schaut überrascht zu Mama. „War das mein Kacki?“ Mama nickt fröhlich. „Ja, dein Kacki ist im Töpfchen gelandet!“ Lio strahlt. „Da gehört es hin!“",
+    "pt": "De repente, o Lio ouve um baixinho “PLOF!” Ele olha surpreso para a mamãe. “Foi o meu cocô?” A mamãe faz que sim, toda alegre. “Foi! O seu cocô foi parar no peniquinho!” O Lio sorri de orelha a orelha. “É lá que ele tem que ficar!”"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "pups",
+     "x": 30,
+     "y": 27,
+     "r": 11,
+     "wort": {
+      "de": "das Kacki",
+      "pt": "o cocô"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 30,
+     "y": 82,
+     "r": 13,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 62,
+     "y": 45,
+     "r": 13,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 80,
+     "y": 25,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Lass das Kacki ins Klo plumpsen!",
+     "pt": "Faça o cocô cair na privada!"
+    },
+    "ding": "💩",
+    "x": 25,
+    "y": 62,
+    "r": 15,
+    "ton": "plumps"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Jeder Versuch zählt",
+    "pt": "Cada tentativa conta"
+   },
+   "text": {
+    "de": "„Heute hat es geklappt!“, jubelt Lio. Mama gibt ihm ein High-five. „Und wenn es einmal nicht klappt, ist das auch okay.“ Lio denkt kurz nach. „Dann probiere ich es später wieder.“ „Genau“, sagt Mama. „Dein Körper lernt in seinem Tempo.“",
+    "pt": "“Hoje deu certo!”, comemora o Lio. A mamãe dá um toca-aqui nele. “E, se um dia não der certo, tudo bem também.” O Lio pensa um pouquinho. “Então eu tento de novo mais tarde.” “Isso mesmo”, diz a mamãe. “O seu corpo aprende no ritmo dele.”"
+   },
+   "mitmachen": {
+    "de": "Gib Mama oder Papa ein High-five.",
+    "pt": "Dê um toca-aqui na mamãe ou no papai."
+   },
+   "punkte": [
+    {
+     "ton": "klatschen",
+     "x": 47,
+     "y": 26,
+     "r": 9,
+     "wort": {
+      "de": "High-five!",
+      "pt": "Toca aqui!"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 13,
+     "y": 82,
+     "r": 10,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 95,
+     "y": 82,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 9,
+     "y": 45,
+     "r": 8,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Gib ein High-five!",
+     "pt": "Dê um toca-aqui!"
+    },
+    "x": 47,
+    "y": 26,
+    "r": 12,
+    "ton": "klatschen"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Jetzt wird sauber gemacht",
+    "pt": "Agora é hora de limpar"
+   },
+   "text": {
+    "de": "„Nach dem Kacki machen wir den Popo sauber“, sagt Mama. Sie hilft Lio vorsichtig mit Toilettenpapier. „Von vorne nach hinten und ganz sanft.“ Lio schaut zu. „Das kann ich auch lernen!“ Mama lächelt: „Schritt für Schritt.“",
+    "pt": "“Depois do cocô, a gente limpa o bumbum”, diz a mamãe. Ela ajuda o Lio com cuidado, com papel higiênico. “Da frente para trás e bem de levinho.” O Lio observa. “Isso eu também posso aprender!” A mamãe sorri: “Passo a passo.”"
+   },
+   "mitmachen": {
+    "de": "Zeig auf die Toilettenpapierrolle.",
+    "pt": "Aponte para o rolo de papel higiênico."
+   },
+   "punkte": [
+    {
+     "ton": "papier",
+     "x": 52,
+     "y": 58,
+     "r": 9,
+     "wort": {
+      "de": "das Klopapier",
+      "pt": "o papel higiênico"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 10,
+     "y": 80,
+     "r": 10,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 33,
+     "y": 50,
+     "r": 12,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 94,
+     "y": 11,
+     "r": 5,
+     "wort": {
+      "de": "die Ente",
+      "pt": "o patinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das Klopapier?",
+     "pt": "Onde está o papel higiênico?"
+    },
+    "x": 52,
+    "y": 58,
+    "r": 11
+   }
+  },
+  {
+   "bild": "10.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Wusch, weg!",
+    "pt": "Descarga, tchau!"
+   },
+   "text": {
+    "de": "Mama leert das Töpfchen in die Toilette und macht es sauber. Lio darf die Spülung drücken. „WUUUSCH!“, rauscht das Wasser. „Tschüss, Kacki!“, ruft Lio und winkt. Das Kacki ist verschwunden. Jetzt ist die Toilette wieder bereit.",
+    "pt": "A mamãe esvazia o peniquinho na privada e o limpa. O Lio pode apertar a descarga. “VUUUSH!”, faz a água. “Tchau, cocô!”, grita o Lio, acenando. O cocô sumiu. Agora a privada está pronta de novo."
+   },
+   "punkte": [
+    {
+     "ton": "spuelung",
+     "x": 52,
+     "y": 28,
+     "r": 6,
+     "wort": {
+      "de": "die Spülung",
+      "pt": "a descarga"
+     }
+    },
+    {
+     "ton": "pups",
+     "x": 48,
+     "y": 87,
+     "r": 9,
+     "wort": {
+      "de": "das Kacki",
+      "pt": "o cocô"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 27,
+     "y": 60,
+     "r": 10,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 53,
+     "y": 52,
+     "r": 10,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Drück die Spülung!",
+     "pt": "Aperte a descarga!"
+    },
+    "x": 52,
+    "y": 28,
+    "r": 9,
+    "ton": "spuelung"
+   }
+  },
+  {
+   "bild": "11.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Seifenblasen-Party",
+    "pt": "Festa de bolhas de sabão"
+   },
+   "text": {
+    "de": "„Eine Sache fehlt noch“, sagt Mama. Lio schaut auf seine Hände. „Seife!“ Er macht den Wasserhahn an. Dann reibt er Handflächen, Finger und Daumen mit Seife ein. Kleine Blasen tanzen über seine Hände. „Das kitzelt!“, lacht Lio.",
+    "pt": "“Falta só uma coisa”, diz a mamãe. O Lio olha para as mãos. “Sabão!” Ele abre a torneira. Depois, esfrega com sabão as palmas, os dedos e os polegares. Bolinhas dançam sobre as mãos dele. “Faz cócegas!”, ri o Lio."
+   },
+   "mitmachen": {
+    "de": "Tu so, als würdest du 20 Sekunden Hände waschen.",
+    "pt": "Finja que está lavando as mãos por 20 segundos."
+   },
+   "stimmung": "blasen",
+   "punkte": [
+    {
+     "ton": "blasen",
+     "x": 11,
+     "y": 63,
+     "r": 8,
+     "wort": {
+      "de": "die Seife",
+      "pt": "o sabonete"
+     }
+    },
+    {
+     "ton": "wasser",
+     "x": 23,
+     "y": 42,
+     "r": 9,
+     "wort": {
+      "de": "das Wasser",
+      "pt": "a água"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 39,
+     "y": 68,
+     "r": 10,
+     "wort": {
+      "de": "die Hände",
+      "pt": "as mãos"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 57,
+     "y": 36,
+     "r": 13,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Wasch den Schaum weg! Wische mit dem Finger.",
+     "pt": "Lave a espuma! Passe o dedo."
+    },
+    "decke": "schaum",
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "12.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Das Handtuch wartet",
+    "pt": "A toalha está esperando"
+   },
+   "text": {
+    "de": "Lio spült die Seife gründlich ab. Seine Hände sind jetzt sauber. Mit einem weichen Handtuch trocknet er sie ab. „Riechen meine Finger jetzt gut?“, fragt er. Mama schnuppert und lacht. „Ja, wunderbar frisch!“",
+    "pt": "O Lio enxágua bem o sabão. Agora as mãos dele estão limpinhas. Ele as seca com uma toalha macia. “Meus dedos estão cheirosos?”, pergunta ele. A mamãe cheira e ri. “Estão, com um cheirinho maravilhoso de fresquinho!”"
+   },
+   "mitmachen": {
+    "de": "Finde im Bild das Handtuch.",
+    "pt": "Encontre a toalha na imagem."
+   },
+   "punkte": [
+    {
+     "ton": "papier",
+     "x": 44,
+     "y": 75,
+     "r": 12,
+     "wort": {
+      "de": "das Handtuch",
+      "pt": "a toalha"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 32,
+     "y": 42,
+     "r": 14,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 62,
+     "y": 27,
+     "r": 13,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 92,
+     "y": 12,
+     "r": 5,
+     "wort": {
+      "de": "die Ente",
+      "pt": "o patinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das Handtuch?",
+     "pt": "Onde está a toalha?"
+    },
+    "x": 44,
+    "y": 75,
+    "r": 15
+   }
+  },
+  {
+   "bild": "13.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Das Popo-Signal",
+    "pt": "O sinal do bumbum"
+   },
+   "text": {
+    "de": "Später spielt Lio wieder im Wohnzimmer. Da spürt er das bekannte Drücken. Diesmal weiß er sofort Bescheid. „Mama, ich muss Kacki!“, ruft er. Seine Hand bleibt draußen an der Hose. Gemeinsam gehen sie ins Bad.",
+    "pt": "Mais tarde, o Lio brinca de novo na sala. Aí ele sente aquela pressão conhecida. Desta vez, ele já sabe na hora o que fazer. “Mamãe, eu preciso fazer cocô!”, grita ele. Ele deixa a mão do lado de fora da calça. Juntos, eles vão ao banheiro."
+   },
+   "mitmachen": {
+    "de": "Ruf mit Lio: Mama, ich muss aufs Klo!",
+    "pt": "Grite junto com o Lio: Mamãe, eu preciso ir ao banheiro!"
+   },
+   "punkte": [
+    {
+     "ton": "quietsch",
+     "x": 6,
+     "y": 75,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "pups",
+     "x": 32,
+     "y": 62,
+     "r": 10,
+     "wort": {
+      "de": "der Bauch",
+      "pt": "a barriga"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 64,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "„Mama, ich muss aufs Klo!“ Wo ist Mama?",
+     "pt": "“Mamãe, preciso ir ao banheiro!” Onde está a mamãe?"
+    },
+    "x": 66,
+    "y": 30,
+    "r": 17
+   }
+  },
+  {
+   "bild": "14.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Ein kleiner Unfall",
+    "pt": "Um pequeno acidente"
+   },
+   "text": {
+    "de": "Manchmal kommt das Kacki schneller als gedacht. Eines Tages passiert Lio ein kleines Missgeschick. Er schaut traurig. Doch Mama sagt ruhig: „Das ist nicht schlimm. Wir machen dich sauber und ziehen frische Sachen an.“ Lio atmet erleichtert auf.",
+    "pt": "Às vezes, o cocô vem mais rápido do que se pensa. Um dia, acontece um pequeno acidente com o Lio. Ele fica com cara de triste. Mas a mamãe diz com calma: “Não tem problema. Vamos limpar você e vestir roupas limpinhas.” O Lio respira aliviado."
+   },
+   "mitmachen": {
+    "de": "Sag zu Lio: Morgen kannst du es wieder probieren.",
+    "pt": "Diga ao Lio: amanhã você pode tentar de novo."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "plumps",
+     "x": 18,
+     "y": 75,
+     "r": 11,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 92,
+     "y": 82,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 67,
+     "y": 66,
+     "r": 9,
+     "wort": {
+      "de": "frische Sachen",
+      "pt": "roupas limpinhas"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 55,
+     "y": 25,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Tröste Lio! Streichle ihn dreimal.",
+     "pt": "Console o Lio! Faça três carinhos nele."
+    },
+    "anzahl": 3,
+    "x": 42,
+    "y": 45,
+    "r": 14,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "15.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Lios Kacki-Regel",
+    "pt": "A regra do cocô do Lio"
+   },
+   "text": {
+    "de": "Lio hat sich etwas Wichtiges gemerkt: „Wenn mein Popo drückt, sage ich Bescheid!“ Mama ergänzt: „Und schmutzige Finger kommen nicht an Mund oder Essen.“ Lio nickt. „Erst aufs Klo, dann sauber machen, spülen und Hände waschen!“",
+    "pt": "O Lio guardou uma coisa importante: “Quando o meu bumbum apertar, eu aviso!” A mamãe completa: “E dedos sujos não vão à boca nem à comida.” O Lio faz que sim. “Primeiro o banheiro, depois limpar, dar descarga e lavar as mãos!”"
+   },
+   "mitmachen": {
+    "de": "Zähle die vier Schritte an deinen Fingern.",
+    "pt": "Conte os quatro passos nos dedos."
+   },
+   "punkte": [
+    {
+     "ton": "plumps",
+     "x": 17,
+     "y": 78,
+     "r": 9,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 38,
+     "y": 78,
+     "r": 9,
+     "wort": {
+      "de": "das Klopapier",
+      "pt": "o papel higiênico"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 60,
+     "y": 78,
+     "r": 9,
+     "wort": {
+      "de": "die Spülung",
+      "pt": "a descarga"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 82,
+     "y": 78,
+     "r": 9,
+     "wort": {
+      "de": "Hände waschen",
+      "pt": "lavar as mãos"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "reihenfolge",
+    "frage": {
+     "de": "Tippe die vier Schritte der Reihe nach!",
+     "pt": "Toque nos quatro passos na ordem!"
+    },
+    "ziele": [
+     [
+      17,
+      78
+     ],
+     [
+      38,
+      78
+     ],
+     [
+      60,
+      78
+     ],
+     [
+      82,
+      78
+     ]
+    ],
+    "r": 11
+   }
+  },
+  {
+   "bild": "16.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Das lustige Kacki-Lied",
+    "pt": "A canção divertida do cocô"
+   },
+   "text": {
+    "de": "Lio erfindet ein Lied: „Drückt mein Bauch, dann weiß ich schon: Kacki will zur Klo-Station! Hose runter, ruhig sein, plumps – ins Töpfchen fällt es rein! Spülen, waschen, eins, zwei, drei – saubere Hände, juchhei!“ Mama singt lachend mit.",
+    "pt": "O Lio inventa uma canção: “Quando a barriga aperta, eu já sei: o cocô quer ir ao banheiro, eu vou! Calça para baixo, calma e paz, plof, no peniquinho ele cai! Descarga, lavar, um, dois, três — mãos limpinhas outra vez!” A mamãe canta junto, rindo."
+   },
+   "mitmachen": {
+    "de": "Sing das Lied und klatsche im Takt.",
+    "pt": "Cante a canção e bata palmas no ritmo."
+   },
+   "stimmung": "noten",
+   "punkte": [
+    {
+     "ton": "xylophon",
+     "x": 15,
+     "y": 9,
+     "r": 7,
+     "wort": {
+      "de": "die Noten",
+      "pt": "as notas"
+     }
+    },
+    {
+     "ton": "plumps",
+     "x": 54,
+     "y": 82,
+     "r": 9,
+     "wort": {
+      "de": "das Töpfchen",
+      "pt": "o peniquinho"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 7,
+     "y": 82,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 41,
+     "y": 33,
+     "r": 8,
+     "wort": {
+      "de": "klatschen",
+      "pt": "bater palmas"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Spiel das Lied! Tippe auf alle Noten.",
+     "pt": "Toque a música! Toque em todas as notas."
+    },
+    "ziele": [
+     [
+      15,
+      9
+     ],
+     [
+      42,
+      9
+     ],
+     [
+      51,
+      19
+     ],
+     [
+      93,
+      21
+     ],
+     [
+      48,
+      46
+     ]
+    ],
+    "r": 8,
+    "ton": "xylophon"
+   }
+  },
+  {
+   "bild": "17.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Lio hilft Teddy",
+    "pt": "O Lio ajuda o ursinho"
+   },
+   "text": {
+    "de": "Auch Lios Teddybär möchte etwas lernen. Lio setzt ihn vor das Spielzeugtöpfchen. „Erst Hose runter“, erklärt er ernst. „Dann warten. Und danach Hände waschen!“ Mama schaut zu und ist ganz stolz. „Du bist ja schon ein toller Lehrer!“",
+    "pt": "O ursinho do Lio também quer aprender. O Lio senta o ursinho em frente ao peniquinho de brinquedo. “Primeiro, a calça desce”, explica ele, muito sério. “Depois, esperar. E depois, lavar as mãos!” A mamãe observa e fica orgulhosa. “Você já é um ótimo professor!”"
+   },
+   "mitmachen": {
+    "de": "Zeige Teddy, wie man die Hände wäscht.",
+    "pt": "Mostre ao ursinho como se lavam as mãos."
+   },
+   "punkte": [
+    {
+     "ton": "quietsch",
+     "x": 56,
+     "y": 66,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "ente",
+     "x": 13,
+     "y": 73,
+     "r": 8,
+     "wort": {
+      "de": "die Ente",
+      "pt": "o patinho"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 13,
+     "y": 48,
+     "r": 9,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    },
+    {
+     "ton": "plapper",
+     "x": 41,
+     "y": 38,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo sitzt Teddy?",
+     "pt": "Onde está sentado o ursinho?"
+    },
+    "x": 57,
+    "y": 68,
+    "r": 13
+   }
+  },
+  {
+   "bild": "18.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Ich kann das lernen",
+    "pt": "Eu consigo aprender"
+   },
+   "text": {
+    "de": "Am Abend kuschelt sich Lio an Mama. „Weißt du noch, wie mein Popo gekribbelt hat?“ Mama nickt. „Jetzt weiß ich, was ich tun kann“, sagt Lio. „Ich sage Bescheid und gehe zur Toilette.“ Mama umarmt ihn. „Du lernst jeden Tag etwas Neues.“",
+    "pt": "À noite, o Lio se aconchega na mamãe. “Você se lembra de como o meu bumbum fez cosquinhas?” A mamãe faz que sim. “Agora eu sei o que posso fazer”, diz o Lio. “Eu aviso e vou ao banheiro.” A mamãe o abraça. “Você aprende uma coisa nova todos os dias.”"
+   },
+   "mitmachen": {
+    "de": "Umarme deinen Lieblingsmenschen.",
+    "pt": "Abrace a pessoa de quem você mais gosta."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "klick",
+     "x": 24,
+     "y": 24,
+     "r": 10,
+     "wort": {
+      "de": "die Lampe",
+      "pt": "o abajur"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 80,
+     "y": 80,
+     "r": 10,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 41,
+     "y": 52,
+     "r": 12,
+     "wort": {
+      "de": "kuscheln",
+      "pt": "aconchego"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 53,
+     "y": 30,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Mach die Lampe an und aus!",
+     "pt": "Acenda e apague o abajur!"
+    },
+    "x": 24,
+    "y": 24,
+    "r": 13,
+    "ton": "klick"
+   }
+  },
+  {
+   "bild": "19.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Ein großer kleiner Held",
+    "pt": "Um grande pequeno herói"
+   },
+   "text": {
+    "de": "Lio hüpft vor Freude durch das Zimmer. Nicht weil immer alles klappt, sondern weil er es versucht. Er kennt das Signal seines Bauches. Er weiß, wohin Kacki gehört. Und er weiß, wie wichtig saubere Hände sind. „Das kann ich!“, ruft er.",
+    "pt": "O Lio pula de alegria pelo quarto. Não porque tudo sempre dá certo, mas porque ele tenta. Ele conhece o sinal da sua barriga. Ele sabe onde o cocô deve ficar. E sabe como é importante ter as mãos limpas. “Eu consigo!”, grita ele."
+   },
+   "mitmachen": {
+    "de": "Male einen Stern für Lios Mut.",
+    "pt": "Desenhe uma estrela para a coragem do Lio."
+   },
+   "stimmung": "konfetti",
+   "punkte": [
+    {
+     "ton": "stern",
+     "x": 63,
+     "y": 8,
+     "r": 6,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 47,
+     "y": 22,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "spuelung",
+     "x": 13,
+     "y": 50,
+     "r": 11,
+     "wort": {
+      "de": "die Toilette",
+      "pt": "a privada"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 80,
+     "y": 42,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Zähle die Sterne!",
+     "pt": "Conte as estrelas!"
+    },
+    "ziele": [
+     [
+      32,
+      7
+     ],
+     [
+      63,
+      8
+     ],
+     [
+      34,
+      50
+     ],
+     [
+      51,
+      41
+     ],
+     [
+      59,
+      52
+     ]
+    ],
+    "r": 8,
+    "ton": "stern"
+   }
+  },
+  {
+   "bild": "20.jpg",
+   "breite": 1600,
+   "hoehe": 958,
+   "titel": {
+    "de": "Gute Nacht, Lio!",
+    "pt": "Boa noite, Lio!"
+   },
+   "text": {
+    "de": "Mama deckt Lio gemütlich zu. Teddy liegt dicht neben ihm. „Morgen üben wir weiter“, flüstert Mama. „Und wenn du Hilfe brauchst, bin ich da.“ Lio lächelt schläfrig. „Gute Nacht, Mama.“ Bald träumt er von Seifenblasen, Sternen und einem fröhlichen Töpfchen.",
+    "pt": "A mamãe cobre o Lio com carinho. O ursinho está deitado bem pertinho dele. “Amanhã a gente continua treinando”, sussurra a mamãe. “E, se você precisar de ajuda, eu estou aqui.” O Lio sorri, sonolento. “Boa noite, mamãe.” Logo ele sonha com bolhas de sabão, estrelas e um peniquinho alegre."
+   },
+   "mitmachen": {
+    "de": "Flüstere: Gute Nacht, Lio!",
+    "pt": "Sussurre: Boa noite, Lio!"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "spieluhr",
+     "x": 96,
+     "y": 10,
+     "r": 7,
+     "wort": {
+      "de": "der Mond",
+      "pt": "a lua"
+     }
+    },
+    {
+     "ton": "zauber",
+     "x": 10,
+     "y": 80,
+     "r": 8,
+     "wort": {
+      "de": "das Nachtlicht",
+      "pt": "a luz noturna"
+     }
+    },
+    {
+     "ton": "schnarchen",
+     "x": 42,
+     "y": 76,
+     "r": 10,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "blasen",
+     "x": 12,
+     "y": 25,
+     "r": 9,
+     "wort": {
+      "de": "der Traum",
+      "pt": "o sonho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Mach das Nachtlicht an!",
+     "pt": "Acenda a luz noturna!"
+    },
+    "x": 10,
+    "y": 80,
+    "r": 11,
+    "ton": "zauber"
+   }
+  }
+ ]
+}

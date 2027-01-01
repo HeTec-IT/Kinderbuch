@@ -1,0 +1,587 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lios Feuerwehrhubschrauber – Mitmachbuch"
+ },
+ "untertitel": {
+  "de": "Ein Mitmachbuch ab 3 Jahren"
+ },
+ "ort": "ballon",
+ "farbe": "#1F6FA8",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1377,
+  "fokus": [
+   45,
+   70
+  ],
+  "punkte": [
+   {
+    "ton": "hubschrauber",
+    "x": 80,
+    "y": 15,
+    "r": 15,
+    "wort": {
+     "de": "Flori"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 28,
+    "y": 48,
+    "r": 15,
+    "wort": {
+     "de": "Lio"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 65,
+    "y": 62,
+    "r": 15,
+    "wort": {
+     "de": "Luan"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Ein besonderer Hubschrauber"
+   },
+   "text": {
+    "de": "Lio hat einen roten Feuerwehrhubschrauber. Er heißt Flori und kann sogar lächeln! Heute kommt Lios bester Freund Luan zu Besuch. Luan ist drei Jahre alt. „Komm, wir fliegen!“, ruft Lio. „Jaaa!“, jubelt Luan. Flori macht: Wupp, wupp, wupp!"
+   },
+   "mitmachen": {
+    "de": "Mach mit Flori: Wupp, wupp, wupp!"
+   },
+   "punkte": [
+    {
+     "ton": "hubschrauber",
+     "x": 82,
+     "y": 25,
+     "r": 13,
+     "wort": {
+      "de": "Flori"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 24,
+     "y": 47,
+     "r": 14,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 58,
+     "y": 74,
+     "r": 13,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Mach mit Flori: Wupp, wupp, wupp!"
+    },
+    "anzahl": 3,
+    "x": 80,
+    "y": 32,
+    "r": 22,
+    "ton": "hubschrauber"
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Hoch über den Wolken"
+   },
+   "text": {
+    "de": "Die Rotoren drehen sich. Wupp, wupp! Lio und Luan fliegen über grüne Wiesen und einen großen Wald. Unter ihnen glitzert ein See. „Schau mal, wie schön!“, ruft Luan. Da sieht er etwas Merkwürdiges in der Ferne. „Lio, was ist denn das?“"
+   },
+   "mitmachen": {
+    "de": "Zeig auf die Bäume. Welche Farbe haben sie?"
+   },
+   "stimmung": "wind",
+   "punkte": [
+    {
+     "ton": "wasser",
+     "x": 83,
+     "y": 27,
+     "r": 9,
+     "wort": {
+      "de": "der See"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 66,
+     "y": 16,
+     "r": 8,
+     "wort": {
+      "de": "die Bäume"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 20,
+     "y": 50,
+     "r": 13,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 62,
+     "y": 72,
+     "r": 12,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo glitzert der See?"
+    },
+    "x": 83,
+    "y": 27,
+    "r": 13,
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Rauch über dem Wald"
+   },
+   "text": {
+    "de": "Aus dem Wald steigt dunkler Rauch. „Oh nein, da brennt es!“, ruft Lio. Schnell sagt er der Feuerwehr Bescheid. Die Tiere im Wald brauchen Hilfe. „Flori kann Wasser bringen!“, sagt Luan. Die beiden sind bereit. Der Rettungseinsatz beginnt!"
+   },
+   "mitmachen": {
+    "de": "Wenn du Feuer siehst, sag einem Erwachsenen Bescheid!"
+   },
+   "stimmung": "rauch",
+   "punkte": [
+    {
+     "ton": "feuer",
+     "x": 73,
+     "y": 52,
+     "r": 14,
+     "wort": {
+      "de": "das Feuer"
+     }
+    },
+    {
+     "ton": "wind",
+     "x": 55,
+     "y": 18,
+     "r": 11,
+     "wort": {
+      "de": "der Rauch"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 17,
+     "y": 85,
+     "r": 13,
+     "wort": {
+      "de": "der rote Helm"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 30,
+     "y": 32,
+     "r": 7,
+     "wort": {
+      "de": "der Baum"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo brennt es?"
+    },
+    "x": 73,
+    "y": 52,
+    "r": 22,
+    "ton": "feuer"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Helme auf!"
+   },
+   "text": {
+    "de": "Lio setzt seinen roten Helm auf. Luan bekommt einen blauen Helm. Klick! Beide sind gut angeschnallt. Flori fliegt zum großen See und füllt seinen Wasserbehälter. „Bist du bereit, Luan?“, fragt Lio. „Ja!“, ruft Luan. „Eins, zwei, drei – los!“"
+   },
+   "mitmachen": {
+    "de": "Tu so, als würdest du einen Helm aufsetzen."
+   },
+   "punkte": [
+    {
+     "ton": "klopfen",
+     "x": 88,
+     "y": 22,
+     "r": 11,
+     "wort": {
+      "de": "der blaue Helm"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 10,
+     "y": 30,
+     "r": 10,
+     "wort": {
+      "de": "der rote Helm"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 42,
+     "y": 45,
+     "r": 14,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 88,
+     "y": 72,
+     "r": 11,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der blaue Helm?"
+    },
+    "x": 88,
+    "y": 24,
+    "r": 16
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Schwuuusch, das Wasser kommt!"
+   },
+   "text": {
+    "de": "Flori schwebt über den brennenden Bäumen. „Jetzt!“, ruft Lio. Schwuuusch! Ein großer Wasserregen fällt auf die Flammen. Pffff! Das Feuer wird kleiner. „Prima, Flori!“, jubelt Luan. Doch ein paar Flammen sind noch zu sehen. Die Freunde helfen weiter."
+   },
+   "mitmachen": {
+    "de": "Mach das Wassergeräusch: Schwuuusch!"
+   },
+   "stimmung": "tropfen",
+   "punkte": [
+    {
+     "ton": "platsch",
+     "x": 54,
+     "y": 46,
+     "r": 12,
+     "wort": {
+      "de": "der Wassereimer"
+     }
+    },
+    {
+     "ton": "wasser",
+     "x": 46,
+     "y": 80,
+     "r": 13,
+     "wort": {
+      "de": "das Wasser"
+     }
+    },
+    {
+     "ton": "hubschrauber",
+     "x": 62,
+     "y": 9,
+     "r": 14,
+     "wort": {
+      "de": "Flori"
+     }
+    },
+    {
+     "ton": "feuer",
+     "x": 82,
+     "y": 93,
+     "r": 7,
+     "wort": {
+      "de": "das Feuer"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Lass das Wasser los! Tippe dreimal."
+    },
+    "anzahl": 3,
+    "x": 52,
+    "y": 52,
+    "r": 22,
+    "ton": "platsch"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Noch ein großer Wasserschwall"
+   },
+   "text": {
+    "de": "Flori fliegt noch einmal zum See. Er holt frisches Wasser und saust zurück. Platsch, platsch, platsch! Wieder fällt Wasser auf den Wald. Die letzten Flammen verschwinden. Nur ein bisschen Dampf steigt auf. „Juhu!“ rufen Lio und Luan. Das Feuer ist aus!"
+   },
+   "mitmachen": {
+    "de": "Zähle drei Wassertropfen: eins, zwei, drei!"
+   },
+   "stimmung": "tropfen",
+   "punkte": [
+    {
+     "ton": "wasser",
+     "x": 43,
+     "y": 30,
+     "r": 10,
+     "wort": {
+      "de": "das Wasser"
+     }
+    },
+    {
+     "ton": "feuer",
+     "x": 58,
+     "y": 90,
+     "r": 9,
+     "wort": {
+      "de": "das Feuer"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 25,
+     "y": 62,
+     "r": 12,
+     "wort": {
+      "de": "die Tanne"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Wische den Rauch weg!"
+    },
+    "decke": "rauch",
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Ein tolles Team"
+   },
+   "text": {
+    "de": "Ganz vorsichtig landet Flori auf einer Wiese. Lio und Luan steigen aus. Sie schauen sich an und lachen. Klatsch! Sie geben sich ein großes High-five. „Wir haben es geschafft!“, sagt Lio. „Zusammen!“ ruft Luan. Flori lächelt stolz. Was für ein tolles Team!"
+   },
+   "mitmachen": {
+    "de": "Gib jemandem ein fröhliches High-five!"
+   },
+   "stimmung": "konfetti",
+   "punkte": [
+    {
+     "ton": "klatschen",
+     "x": 62,
+     "y": 57,
+     "r": 9,
+     "wort": {
+      "de": "High-five!"
+     }
+    },
+    {
+     "ton": "hubschrauber",
+     "x": 50,
+     "y": 22,
+     "r": 14,
+     "wort": {
+      "de": "Flori"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 40,
+     "y": 52,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 82,
+     "y": 68,
+     "r": 11,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Gib ein High-five!"
+    },
+    "x": 62,
+    "y": 57,
+    "r": 13,
+    "ton": "klatschen"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Danke, liebe Freunde!"
+   },
+   "text": {
+    "de": "Da raschelt es im Gebüsch. Ein kleines Reh schaut heraus. Ein Hase hüpft herbei. Auch ein Eichhörnchen kommt näher. Alle Tiere sind wieder sicher. „Ihr könnt nach Hause gehen“, sagt Lio. Luan winkt fröhlich. Die Tiere hüpfen davon. Wie schön, dass alle wohlauf sind!"
+   },
+   "mitmachen": {
+    "de": "Findest du den Hasen und das Reh im Bild?"
+   },
+   "stimmung": "blaetter",
+   "punkte": [
+    {
+     "ton": "reh",
+     "x": 58,
+     "y": 50,
+     "r": 15,
+     "wort": {
+      "de": "das Reh"
+     }
+    },
+    {
+     "ton": "hase",
+     "x": 84,
+     "y": 86,
+     "r": 10,
+     "wort": {
+      "de": "der Hase"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 10,
+     "y": 20,
+     "r": 9,
+     "wort": {
+      "de": "der Wald"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Findest du das Reh und den Hasen?"
+    },
+    "ziele": [
+     [
+      57,
+      50
+     ],
+     [
+      84,
+      86
+     ]
+    ],
+    "r": 15
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1402,
+   "hoehe": 877,
+   "titel": {
+    "de": "Gute Nacht, Flori!"
+   },
+   "text": {
+    "de": "Langsam geht die Sonne unter. Der Himmel leuchtet orange. Flori fliegt mit den beiden Freunden nach Hause. „Das war aufregend“, flüstert Luan. „Und wir waren mutig“, sagt Lio. Die beiden kuscheln sich aneinander. „Gute Nacht, Flori!“ Wupp, wupp – morgen gibt es neue Abenteuer."
+   },
+   "mitmachen": {
+    "de": "Winke Flori zu und sag: Gute Nacht!"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "hubschrauber",
+     "x": 24,
+     "y": 45,
+     "r": 15,
+     "wort": {
+      "de": "Flori"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 51,
+     "y": 35,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 79,
+     "y": 58,
+     "r": 10,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Winke Flori! Tippe dreimal: Gute Nacht!"
+    },
+    "anzahl": 3,
+    "x": 24,
+    "y": 48,
+    "r": 20,
+    "ton": "hubschrauber"
+   }
+  }
+ ]
+}

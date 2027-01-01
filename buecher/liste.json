@@ -1,0 +1,95 @@
+{
+ "format": "erlebnisbuch-liste-1",
+ "entfernt": [
+  "repo-lio-spielzeit-pt",
+  "repo-lio-gemuese-abenteuer-pt",
+  "repo-lio-papa-ist-auch-da-pt",
+  "repo-superheld-lio-und-papa-pt",
+  "repo-lio-donner-bauch-pt",
+  "repo-lio-kacki-abenteuer-pt",
+  "repo-luan-wunderhaus-pt",
+  "repo-lio-feuerwehrhubschrauber"
+ ],
+ "buecher": [
+  {
+   "id": "repo-lio-donner-bauch",
+   "ordner": "lio-donner-bauch",
+   "stand": 1,
+   "reihe": 1,
+   "titel": "Lio und der kleine Donner-Bauch",
+   "szenen": 9
+  },
+  {
+   "id": "repo-lio-wunderhaus-feuerwehrauto",
+   "ordner": "lio-wunderhaus-feuerwehrauto",
+   "stand": 1,
+   "reihe": 2,
+   "titel": "Lio und das Feuerwehrauto Fips",
+   "szenen": 9
+  },
+  {
+   "id": "repo-lio-kacki-abenteuer",
+   "ordner": "lio-kacki-abenteuer",
+   "stand": 1,
+   "reihe": 3,
+   "titel": "Lio und das große Kacki-Abenteuer",
+   "szenen": 20
+  },
+  {
+   "id": "repo-luan-wunderhaus",
+   "ordner": "luan-wunderhaus",
+   "stand": 1,
+   "reihe": 4,
+   "titel": "Luan und das magische Wunderhaus",
+   "szenen": 21
+  },
+  {
+   "id": "repo-lio-spielzeit",
+   "ordner": "lio-spielzeit",
+   "stand": 1,
+   "reihe": 5,
+   "titel": "Lio und die große Spielzeit",
+   "szenen": 10
+  },
+  {
+   "id": "repo-superheld-lio-und-papa",
+   "ordner": "superheld-lio-und-papa",
+   "stand": 1,
+   "reihe": 6,
+   "titel": "Superheld Lio und Papa",
+   "szenen": 9
+  },
+  {
+   "id": "repo-lio-gemuese-abenteuer",
+   "ordner": "lio-gemuese-abenteuer",
+   "stand": 1,
+   "reihe": 7,
+   "titel": "Lio und das Gemüse-Abenteuer",
+   "szenen": 10
+  },
+  {
+   "id": "repo-lio-feuerwehrhubschrauber-mitmachbuch",
+   "ordner": "lio-feuerwehrhubschrauber-mitmachbuch",
+   "stand": 1,
+   "reihe": 8,
+   "titel": "Lios Feuerwehrhubschrauber – Mitmachbuch",
+   "szenen": 9
+  },
+  {
+   "id": "repo-lio-papa-ist-auch-da",
+   "ordner": "lio-papa-ist-auch-da",
+   "stand": 1,
+   "reihe": 9,
+   "titel": "Lio – Papa ist auch da",
+   "szenen": 9
+  },
+  {
+   "id": "repo-adriano-mut-kuss",
+   "ordner": "adriano-mut-kuss",
+   "stand": 1,
+   "reihe": 10,
+   "titel": "Adriano und der Mut-Kuss in der Tasche",
+   "szenen": 15
+  }
+ ]
+}

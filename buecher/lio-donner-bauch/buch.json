@@ -1,0 +1,545 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio und der kleine Donner-Bauch",
+  "pt": "Lio e a Barriguinha de Trovão"
+ },
+ "untertitel": {
+  "de": "Eine Geschichte über Wut im Bauch",
+  "pt": "Uma história sobre a raiva na barriga"
+ },
+ "ort": "pilz",
+ "farbe": "#2F6FB5",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1280,
+  "hoehe": 1600,
+  "fokus": [
+   30,
+   45
+  ],
+  "punkte": [
+   {
+    "ton": "sirene",
+    "x": 52,
+    "y": 86,
+    "r": 20,
+    "wort": {
+     "de": "das Feuerwehrauto",
+     "pt": "o carro de bombeiros"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 20,
+    "y": 45,
+    "r": 16,
+    "wort": {
+     "de": "Lio",
+     "pt": "Lio"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 78,
+    "y": 50,
+    "r": 15,
+    "wort": {
+     "de": "Mica",
+     "pt": "Mica"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Das ist Lio. Lio spielt am liebsten mit seinem großen, roten Feuerwehrauto. Tatütata! Lio ist heute richtig fröhlich und flitzt mit seinem Auto durch das ganze Zimmer.",
+    "pt": "Este é o Lio. O Lio gosta de brincar principalmente com o seu grande carro de bombeiro vermelho. Uiu-uiu-uiu! Hoje o Lio está muito alegre e voa com o carro por toda a sala."
+   },
+   "punkte": [
+    {
+     "ton": "sirene",
+     "x": 33,
+     "y": 71,
+     "r": 22,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 62,
+     "y": 40,
+     "r": 16,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 40,
+     "y": 23,
+     "r": 9,
+     "wort": {
+      "de": "die Spielsachen",
+      "pt": "os brinquedos"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das rote Feuerwehrauto?",
+     "pt": "Onde está o carro de bombeiros vermelho?"
+    },
+    "x": 33,
+    "y": 71,
+    "r": 26
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Da kommt seine kleine Schwester Mica dazu. Sie möchte auch mit dem Auto spielen und schnappt es sich ganz schnell. Plötzlich spürt Lio ein komisches Gefühl in seinem Bauch. Es grummelt und rumst wie ein kleiner Donner. Lio wird richtig wütend!",
+    "pt": "Aí vem a sua irmãzinha Mica. Ela também quer brincar com o carro e o pega bem depressa. De repente, o Lio sente uma coisa estranha na barriga. Ela ronca e ribomba como um trovãozinho. O Lio fica com muita raiva!"
+   },
+   "stimmung": "gewitter",
+   "punkte": [
+    {
+     "ton": "donner",
+     "x": 36,
+     "y": 56,
+     "r": 16,
+     "wort": {
+      "de": "der Donner-Bauch",
+      "pt": "a barriga de trovão"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 82,
+     "y": 47,
+     "r": 15,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 80,
+     "y": 31,
+     "r": 12,
+     "wort": {
+      "de": "Mica",
+      "pt": "Mica"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Wie macht der Donner-Bauch? Tippe dreimal!",
+     "pt": "Como faz a barriga de trovão? Toque três vezes!"
+    },
+    "anzahl": 3,
+    "x": 36,
+    "y": 56,
+    "r": 18,
+    "ton": "donner"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Mica läuft zur Treppe, um nach oben zu gehen. Lio rennt hinterher. Sein Donner-Bauch wird immer lauter. Er möchte Mica am liebsten schubsen, damit sie das Auto loslässt. Er hebt schon seine Hand.",
+    "pt": "A Mica corre até a escada para subir. O Lio corre atrás dela. A sua barriga de trovão fica cada vez mais alta. Ele quer empurrar a Mica para ela soltar o carro. Ele já levanta a mão."
+   },
+   "stimmung": "gewitter",
+   "punkte": [
+    {
+     "ton": "donner",
+     "x": 75,
+     "y": 27,
+     "r": 15,
+     "wort": {
+      "de": "Lio ist wütend",
+      "pt": "O Lio está bravo"
+     }
+    },
+    {
+     "ton": "schritte",
+     "x": 37,
+     "y": 45,
+     "r": 15,
+     "wort": {
+      "de": "Mica",
+      "pt": "Mica"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 50,
+     "y": 68,
+     "r": 10,
+     "wort": {
+      "de": "die Treppe",
+      "pt": "a escada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wer hat den Donner im Bauch?",
+     "pt": "Quem está com o trovão na barriga?"
+    },
+    "x": 75,
+    "y": 30,
+    "r": 20
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "„Stopp, Lio!“, sagt eine sanfte Stimme in seinem Kopf. „Hände sind zum Helfen da, nicht zum Schubsen.“ Wenn man schubst, kann der andere hinfallen und sich wehtun. Aua! Das macht Mica sehr traurig und tut ihrem Rücken und ihren Knien weh.",
+    "pt": "“Pare, Lio!”, diz uma voz suave na sua cabeça. “As mãos servem para ajudar, não para empurrar.” Quando a gente empurra, o outro pode cair e se machucar. Ai! Isso deixa a Mica muito triste e machuca as costas e os joelhos dela."
+   },
+   "punkte": [
+    {
+     "ton": "oh",
+     "x": 62,
+     "y": 36,
+     "r": 15,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 31,
+     "y": 54,
+     "r": 11,
+     "wort": {
+      "de": "die Hand",
+      "pt": "a mão"
+     }
+    },
+    {
+     "ton": "schritte",
+     "x": 84,
+     "y": 72,
+     "r": 13,
+     "wort": {
+      "de": "die Treppe",
+      "pt": "a escada"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Hände sind zum Helfen da. Wo ist Lios Hand?",
+     "pt": "As mãos servem para ajudar. Onde está a mão do Lio?"
+    },
+    "x": 31,
+    "y": 54,
+    "r": 14
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio sieht, wie Mica sich am Geländer festhält. Sie ist viel kleiner als er. Wenn er jetzt schubst, würde sie die Stufen hinunterpurzeln. Lio möchte nicht, dass Mica weint oder Pflaster braucht.",
+    "pt": "O Lio vê que a Mica está se segurando no corrimão. Ela é bem menor que ele. Se ele empurrasse agora, ela rolaria escada abaixo. O Lio não quer que a Mica chore ou precise de curativo."
+   },
+   "punkte": [
+    {
+     "ton": "oh",
+     "x": 71,
+     "y": 32,
+     "r": 14,
+     "wort": {
+      "de": "Mica",
+      "pt": "Mica"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 21,
+     "y": 50,
+     "r": 16,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 40,
+     "y": 40,
+     "r": 9,
+     "wort": {
+      "de": "das Geländer",
+      "pt": "o corrimão"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo hält sich Mica fest?",
+     "pt": "Onde a Mica se segura?"
+    },
+    "x": 55,
+    "y": 38,
+    "r": 15
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio kennt einen Zaubertrick gegen den Donner-Bauch. Er bleibt stehen, schließt die Augen und atmet ganz tief ein – wie ein großer Luftballon. Dann pustet er die Wut ganz fest aus seinem Mund heraus. „Puuuuust!“ Der Donner im Bauch wird leise.",
+    "pt": "O Lio conhece um truque de mágica contra a barriga de trovão. Ele para, fecha os olhos e respira bem fundo — como um grande balão. Depois, sopra a raiva para fora pela boca, com toda a força. “Fuuuuuu!” O trovão na barriga fica baixinho."
+   },
+   "stimmung": "wind",
+   "punkte": [
+    {
+     "ton": "pusten",
+     "x": 68,
+     "y": 37,
+     "r": 13,
+     "wort": {
+      "de": "pusten",
+      "pt": "soprar"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 27,
+     "y": 55,
+     "r": 11,
+     "wort": {
+      "de": "das Geländer",
+      "pt": "o corrimão"
+     }
+    },
+    {
+     "ton": "donner",
+     "x": 52,
+     "y": 51,
+     "r": 11,
+     "wort": {
+      "de": "der Bauch",
+      "pt": "a barriga"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Puste die Wut weg! Wische mit dem Finger.",
+     "pt": "Sopre a raiva para longe! Passe o dedo."
+    },
+    "decke": "gewitter",
+    "ton": "pusten"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Jetzt kann Lio seine Worte benutzen. Er sagt laut und deutlich: „Mica, ich bin gerade richtig wütend, weil du mein Auto weggenommen hast! Ich möchte es wiederhaben.“ Mit Worten zu sagen, was man fühlt, ist viel besser als zu schubsen.",
+    "pt": "Agora o Lio pode usar as suas palavras. Ele diz bem alto e claro: “Mica, eu estou com muita raiva agora porque você pegou o meu carro! Eu quero ele de volta.” Dizer com palavras o que a gente sente é muito melhor do que empurrar."
+   },
+   "punkte": [
+    {
+     "ton": "plapper",
+     "x": 42,
+     "y": 29,
+     "r": 14,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 77,
+     "y": 45,
+     "r": 14,
+     "wort": {
+      "de": "Mica",
+      "pt": "Mica"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 20,
+     "y": 10,
+     "r": 10,
+     "wort": {
+      "de": "das Bild",
+      "pt": "o quadro"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Bring Lio sein Auto zurück!",
+     "pt": "Leve o carrinho de volta para o Lio!"
+    },
+    "ding": "🚒",
+    "x": 40,
+    "y": 46,
+    "r": 20,
+    "ton": "sirene"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Auf der Treppe ist Lio jetzt besonders vorsichtig. Er weiß: Hier gehen wir langsam und halten uns immer am Geländer fest. Füße gehen Schritt für Schritt, und die Hände bleiben am Griff oder bei uns selbst. So bleiben alle sicher.",
+    "pt": "Na escada, o Lio agora tem um cuidado especial. Ele sabe: aqui a gente anda devagar e sempre se segura no corrimão. Os pés vão passo a passo, e as mãos ficam no corrimão ou com a gente mesmo. Assim, todo mundo fica seguro."
+   },
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 57,
+     "y": 32,
+     "r": 15,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 87,
+     "y": 49,
+     "r": 11,
+     "wort": {
+      "de": "festhalten",
+      "pt": "segurar"
+     }
+    },
+    {
+     "ton": "schritte",
+     "x": 61,
+     "y": 75,
+     "r": 11,
+     "wort": {
+      "de": "die Füße",
+      "pt": "os pés"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Zähle drei Stufen!",
+     "pt": "Conte três degraus!"
+    },
+    "ziele": [
+     [
+      26,
+      88
+     ],
+     [
+      30,
+      73
+     ],
+     [
+      40,
+      62
+     ]
+    ],
+    "r": 13,
+    "ton": "schritte"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 990,
+   "hoehe": 1600,
+   "text": {
+    "de": "Zusammen spielen macht viel mehr Spaß als Streiten. Lio und Mica lassen das Auto nun gemeinsam über den Boden flitzen. In Lios Bauch scheint jetzt die Sonne, weil er weiß: Sanfte Hände und liebe Worte machen alle glücklich.",
+    "pt": "Brincar junto é muito mais divertido do que brigar. O Lio e a Mica agora fazem o carro correr juntos pelo chão. Na barriga do Lio agora brilha o sol, porque ele sabe: mãos gentis e palavras carinhosas deixam todo mundo feliz."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "zauber",
+     "x": 29,
+     "y": 54,
+     "r": 13,
+     "wort": {
+      "de": "die Sonne",
+      "pt": "o sol"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 53,
+     "y": 71,
+     "r": 20,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 78,
+     "y": 42,
+     "r": 14,
+     "wort": {
+      "de": "Mica",
+      "pt": "Mica"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 47,
+     "y": 29,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo scheint die Sonne?",
+     "pt": "Onde brilha o sol?"
+    },
+    "x": 29,
+    "y": 54,
+    "r": 15
+   }
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Superheld Lio und Papa",
+  "pt": "Superherói Lio e o Papai"
+ },
+ "untertitel": {
+  "de": "Die roten Umhänge und die Rettung der kleinen Katze",
+  "pt": "As capas vermelhas e o resgate da gatinha"
+ },
+ "ort": "haus",
+ "farbe": "#D8342B",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1600,
+  "fokus": [
+   45,
+   35
+  ],
+  "punkte": [
+   {
+    "ton": "huiii",
+    "x": 37,
+    "y": 40,
+    "r": 13,
+    "wort": {
+     "de": "Super-Lio",
+     "pt": "Super-Lio"
+    }
+   },
+   {
+    "ton": "tada",
+    "x": 66,
+    "y": 22,
+    "r": 12,
+    "wort": {
+     "de": "Super-Papa",
+     "pt": "Super-Papai"
+    }
+   },
+   {
+    "ton": "glocke",
+    "x": 96,
+    "y": 78,
+    "r": 7,
+    "wort": {
+     "de": "der Turm",
+     "pt": "a torre"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio findet zwei rote Umhänge im Schrank. Einer ist groß und einer ist klein.\n„Papa, schau! Wir sind Superhelden!“\nPapa zieht seinen Umhang an. „Dann brauchen wir einen wichtigen Auftrag!“",
+    "pt": "O Lio encontra duas capas vermelhas no armário. Uma é grande e a outra é pequena. “Papai, olha! Somos super-heróis!”\nO papai veste a sua capa. “Então precisamos de uma missão importante!”"
+   },
+   "punkte": [
+    {
+     "ton": "wind",
+     "x": 14,
+     "y": 60,
+     "r": 13,
+     "wort": {
+      "de": "der große Umhang",
+      "pt": "a capa grande"
+     }
+    },
+    {
+     "ton": "rakete",
+     "x": 28,
+     "y": 7,
+     "r": 7,
+     "wort": {
+      "de": "die Rakete",
+      "pt": "o foguete"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 18,
+     "y": 5,
+     "r": 6,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "tada",
+     "x": 70,
+     "y": 21,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 97,
+     "y": 81,
+     "r": 5,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist die kleine Rakete?",
+     "pt": "Onde está o pequeno foguete?"
+    },
+    "x": 28,
+    "y": 7,
+    "r": 11,
+    "ton": "rakete"
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Vor ihrem Abenteuer essen die beiden zu Mittag.\nEs gibt buntes Gemüse, Kartoffeln und Fleisch. „Gutes Essen gibt uns Kraft“, sagt Papa.\nLio nickt und fühlt sich stark.",
+    "pt": "Antes da aventura, os dois almoçam. Tem legumes coloridos, batatas e carne. “Comida boa nos dá força”, diz o papai.\nO Lio faz que sim e se sente forte."
+   },
+   "punkte": [
+    {
+     "ton": "schmatzen",
+     "x": 37,
+     "y": 52,
+     "r": 6,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 62,
+     "y": 82,
+     "r": 11,
+     "wort": {
+      "de": "die Kartoffeln",
+      "pt": "as batatas"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 72,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 31,
+     "y": 40,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Gib Super-Lio Kraft! Füttere ihn.",
+     "pt": "Dê força ao Super-Lio! Dê comida a ele."
+    },
+    "ding": "🥦",
+    "x": 31,
+    "y": 47,
+    "r": 14,
+    "ton": "schmatzen"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "In Lios Fantasie funkeln goldene Sterne um die beiden. Ihre roten Umhänge wehen im Wind.\n„Bereit, Super-Papa?“\n„Bereit, Super-Lio!“\nGemeinsam sausen sie durch einen Himmel aus weichen Wolken.",
+    "pt": "Na fantasia do Lio, estrelas douradas brilham ao redor dos dois. As capas vermelhas ondulam ao vento. “Pronto, Super-Papai?”\n“Pronto, Super-Lio!”\nJuntos, eles voam por um céu de nuvens macias."
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "huiii",
+     "x": 37,
+     "y": 40,
+     "r": 13,
+     "wort": {
+      "de": "Super-Lio",
+      "pt": "Super-Lio"
+     }
+    },
+    {
+     "ton": "tada",
+     "x": 67,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "Super-Papa",
+      "pt": "Super-Papai"
+     }
+    },
+    {
+     "ton": "spieluhr",
+     "x": 74,
+     "y": 75,
+     "r": 10,
+     "wort": {
+      "de": "das Schloss",
+      "pt": "o castelo"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Fang die Sterne!",
+     "pt": "Pegue as estrelas!"
+    },
+    "ziele": [
+     [
+      14,
+      4
+     ],
+     [
+      93,
+      21
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      54,
+      67
+     ],
+     [
+      63,
+      62
+     ]
+    ],
+    "r": 9,
+    "ton": "stern"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Plötzlich hören sie ein leises „Miau!“\nEine kleine Katze sitzt auf einem hohen Ast und traut sich nicht herunter.\n„Keine Angst!“, ruft Lio. „Super-Lio und Papa sind da!“",
+    "pt": "De repente, eles ouvem um miado baixinho: “Miau!”\nUma gatinha está sentada num galho alto e não se atreve a descer.\n“Não tenha medo!” grita o Lio. “O Super-Lio e o papai chegaram!”"
+   },
+   "punkte": [
+    {
+     "ton": "katze",
+     "x": 82,
+     "y": 13,
+     "r": 11,
+     "wort": {
+      "de": "die Katze",
+      "pt": "a gatinha"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 42,
+     "y": 57,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 24,
+     "y": 36,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 30,
+     "y": 8,
+     "r": 9,
+     "wort": {
+      "de": "der Baum",
+      "pt": "a árvore"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Miau! Wo ist die kleine Katze?",
+     "pt": "Miau! Onde está a gatinha?"
+    },
+    "x": 82,
+    "y": 13,
+    "r": 14,
+    "ton": "katze"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio möchte sofort hochklettern. Doch Papa hält ihn freundlich zurück.\n„Superhelden passen zuerst auf die Sicherheit auf. Wir klettern nicht einfach auf hohe Bäume. Wir holen Hilfe!“\nBald kommt eine freundliche Feuerwehrfrau mit ihrer sicheren Leiter.",
+    "pt": "O Lio quer subir logo. Mas o papai o segura com carinho. “Super-heróis pensam primeiro na segurança. A gente não sobe em árvores altas assim, sem mais nem menos. A gente chama ajuda!”\nLogo chega uma simpática bombeira com a sua escada segura."
+   },
+   "punkte": [
+    {
+     "ton": "katze",
+     "x": 86,
+     "y": 10,
+     "r": 8,
+     "wort": {
+      "de": "die Katze",
+      "pt": "a gatinha"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 29,
+     "y": 66,
+     "r": 9,
+     "wort": {
+      "de": "die Leiter",
+      "pt": "a escada"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 9,
+     "y": 45,
+     "r": 9,
+     "wort": {
+      "de": "das Feuerwehrauto",
+      "pt": "o carro de bombeiros"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 21,
+     "y": 46,
+     "r": 7,
+     "wort": {
+      "de": "die Feuerwehrfrau",
+      "pt": "a bombeira"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist die Leiter?",
+     "pt": "Onde está a escada?"
+    },
+    "x": 29,
+    "y": 65,
+    "r": 14
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Die kleine Katze ist wieder sicher am Boden. Sie schmiegt sich an ihre Besitzerin.\n„Danke!“, sagt die Frau.\nLio strahlt. „Teamarbeit ist auch eine Superkraft!“\nPapa gibt ihm ein großes High-five.",
+    "pt": "A gatinha está de novo em segurança no chão. Ela se aconchega na sua dona.\n“Obrigada!”, diz a mulher.\nO Lio abre um sorriso. “Trabalho em equipe também é um superpoder!”\nO papai faz com ele um grande “toca aqui”."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "schnurren",
+     "x": 30,
+     "y": 74,
+     "r": 12,
+     "wort": {
+      "de": "die Katze",
+      "pt": "a gatinha"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 61,
+     "y": 32,
+     "r": 9,
+     "wort": {
+      "de": "High-five!",
+      "pt": "Toca aqui!"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 77,
+     "y": 45,
+     "r": 10,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "tada",
+     "x": 43,
+     "y": 28,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Streichle die Katze! Tippe dreimal.",
+     "pt": "Faça carinho na gatinha! Toque três vezes."
+    },
+    "anzahl": 3,
+    "x": 30,
+    "y": 74,
+    "r": 16,
+    "ton": "schnurren"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Auf dem Heimweg trägt eine Nachbarin zwei volle Einkaufstaschen. „Dürfen wir helfen?“, fragt Papa.\nDie Nachbarin nickt.\nLio übernimmt die leichte Tasche mit den Brötchen.\n„Superhilfe kommt!“, ruft er.",
+    "pt": "No caminho de volta, uma vizinha carrega duas sacolas de compras cheias. “Podemos ajudar?”, pergunta o papai. A vizinha faz que sim.\nO Lio pega a sacola leve, com os pãezinhos.\n“Superajuda a caminho!” grita ele."
+   },
+   "punkte": [
+    {
+     "ton": "papier",
+     "x": 10,
+     "y": 62,
+     "r": 10,
+     "wort": {
+      "de": "die Einkaufstasche",
+      "pt": "a sacola"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 67,
+     "y": 27,
+     "r": 10,
+     "wort": {
+      "de": "die Nachbarin",
+      "pt": "a vizinha"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 88,
+     "y": 64,
+     "r": 7,
+     "wort": {
+      "de": "die Brötchen",
+      "pt": "os pãezinhos"
+     }
+    },
+    {
+     "ton": "glocke",
+     "x": 84,
+     "y": 10,
+     "r": 7,
+     "wort": {
+      "de": "die Kirche",
+      "pt": "a igreja"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Gib Lio die Brötchen!",
+     "pt": "Entregue os pãezinhos ao Lio!"
+    },
+    "ding": "🥐",
+    "x": 88,
+    "y": 68,
+    "r": 14,
+    "ton": "papier"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Auf dem Spielplatz liegt Papier neben dem Mülleimer. Papa zieht Handschuhe an und sammelt es auf. Lio zeigt ihm, wo noch etwas liegt.\nDanach findet Lio noch einen verlorenen Teddy hinter einer Bank und bringt ihn zurück.",
+    "pt": "No parquinho, há papel no chão, ao lado da lixeira. O papai calça luvas e recolhe tudo. O Lio mostra onde ainda há mais alguma coisa.\nDepois, o Lio ainda encontra um ursinho perdido atrás de um banco e o devolve."
+   },
+   "stimmung": "blaetter",
+   "punkte": [
+    {
+     "ton": "klopfen",
+     "x": 5,
+     "y": 60,
+     "r": 9,
+     "wort": {
+      "de": "der Mülleimer",
+      "pt": "a lixeira"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 84,
+     "y": 57,
+     "r": 7,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 41,
+     "y": 78,
+     "r": 6,
+     "wort": {
+      "de": "das Papier",
+      "pt": "o papel"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 23,
+     "y": 38,
+     "r": 10,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Räum das Papier auf! Tippe alles an.",
+     "pt": "Recolha o papel! Toque em tudo."
+    },
+    "ziele": [
+     [
+      22,
+      77
+     ],
+     [
+      41,
+      78
+     ],
+     [
+      20,
+      91
+     ],
+     [
+      51,
+      90
+     ]
+    ],
+    "r": 9,
+    "ton": "papier"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Am Abend hängen Lio und Papa ihre roten Umhänge an die Garderobe. Mama wartet mit einer Umarmung. „Habt ihr die Welt gerettet?“\n„Ein kleines Stückchen“, sagt Lio. „Wir haben geholfen!“\nPapa lächelt. Lio schläft später mit einem breiten Lächeln ein.",
+    "pt": "À noite, o Lio e o papai penduram as capas vermelhas no cabideiro. A mamãe espera com um abraço. “Vocês salvaram o mundo?”\n“Um pedacinho”, diz o Lio. “Nós ajudamos!”\nO papai sorri. Mais tarde, o Lio adormece com um sorriso largo."
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "stern",
+     "x": 92,
+     "y": 73,
+     "r": 7,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "schnarchen",
+     "x": 54,
+     "y": 78,
+     "r": 11,
+     "wort": {
+      "de": "Lio schläft",
+      "pt": "O Lio dorme"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 41,
+     "y": 88,
+     "r": 8,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 62,
+     "y": 20,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "wind",
+     "x": 13,
+     "y": 40,
+     "r": 9,
+     "wort": {
+      "de": "die Umhänge",
+      "pt": "as capas"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Mach das Sternenlicht an!",
+     "pt": "Acenda a luz de estrela!"
+    },
+    "x": 92,
+    "y": 73,
+    "r": 11,
+    "ton": "zauber"
+   }
+  }
+ ]
+}

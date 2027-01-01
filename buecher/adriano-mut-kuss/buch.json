@@ -1,0 +1,872 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Adriano und der Mut-Kuss in der Tasche"
+ },
+ "untertitel": {
+  "de": "Eine Geschichte über Liebe, Abschied und Mut – von Diego Da Silva"
+ },
+ "ort": "haus",
+ "farbe": "#3E8E6E",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1104,
+  "hoehe": 1145,
+  "fokus": [
+   50,
+   40
+  ],
+  "punkte": [
+   {
+    "ton": "drache",
+    "x": 73,
+    "y": 45,
+    "r": 13,
+    "wort": {
+     "de": "Klex"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 42,
+    "y": 33,
+    "r": 15,
+    "wort": {
+     "de": "Adriano"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 932,
+   "hoehe": 952,
+   "titel": {
+    "de": "Der kleine Wirbelwind"
+   },
+   "text": {
+    "de": "Noch ist es früh am Morgen, aber Adriano ist schon hellwach! In seinem bunten Schlafanzug hüpft er über den weichen Teppich. Sein Stoffdrache Klex fliegt durch die Luft und landet mit einem lustigen „PLOPP!“ auf dem Bett. „Noch einmal!“, ruft Adriano und lacht. Für ihn könnte dieser Morgen ewig so weitergehen."
+   },
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 21,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 57,
+     "y": 28,
+     "r": 12,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 22,
+     "y": 86,
+     "r": 12,
+     "wort": {
+      "de": "das Kissen"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Lass Klex fliegen! Tippe dreimal."
+    },
+    "anzahl": 3,
+    "x": 21,
+    "y": 28,
+    "r": 16,
+    "ton": "huiii"
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 908,
+   "hoehe": 952,
+   "titel": {
+    "de": "Das Kribbeln im Bauch"
+   },
+   "text": {
+    "de": "„Adriano, mein Schatz, wir machen uns fertig für den Kindergarten“, ruft Papa freundlich. Plötzlich wird Adriano ganz still. Das Lachen verschwindet ein bisschen aus seinem Gesicht. In seinem Bauch flattert etwas, als würden dort winzige Schmetterlinge herumfliegen. „Papa, ich möchte lieber bei dir bleiben“, flüstert er. Papa kniet sich zu ihm und hört ganz genau zu."
+   },
+   "stimmung": "schmetterlinge",
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 31,
+     "y": 73,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 38,
+     "y": 44,
+     "r": 13,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 72,
+     "y": 28,
+     "r": 13,
+     "wort": {
+      "de": "Papa"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist Papa?"
+    },
+    "x": 72,
+    "y": 30,
+    "r": 18
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 930,
+   "hoehe": 952,
+   "titel": {
+    "de": "Auch Drachen brauchen Mut"
+   },
+   "text": {
+    "de": "Adriano sitzt auf der Flurbank und hält Klex ganz fest an sein Herz. „Manchmal fühlt sich Abschiednehmen schwer an“, sagt Papa. „Sogar mutige Drachen bekommen dabei Herzklopfen.“ Adriano schaut seinen Stoffdrachen erstaunt an. „Auch Klex?“ Papa nickt. „Na klar. Mutig sein heißt nicht, dass man nie Angst hat. Mutig sein heißt, dass man etwas versucht, obwohl der Bauch noch kribbelt.“"
+   },
+   "punkte": [
+    {
+     "ton": "herz",
+     "x": 46,
+     "y": 66,
+     "r": 10,
+     "wort": {
+      "de": "das Herzklopfen"
+     }
+    },
+    {
+     "ton": "oh",
+     "x": 34,
+     "y": 46,
+     "r": 13,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 74,
+     "y": 28,
+     "r": 13,
+     "wort": {
+      "de": "Papa"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Fühlst du das Herzklopfen? Tippe dreimal auf Klex."
+    },
+    "anzahl": 3,
+    "x": 46,
+    "y": 67,
+    "r": 15,
+    "ton": "herz"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 921,
+   "hoehe": 952,
+   "titel": {
+    "de": "Der geheimnisvolle Mut-Kuss"
+   },
+   "text": {
+    "de": "Da hat Papa eine wunderbare Idee. Er nimmt Adrianos kleine Jackentasche vorsichtig zwischen zwei Finger. Dann gibt er einen besonders warmen Kuss hinein: „Mmmuah!“ „Was war das?“, fragt Adriano neugierig. „Ein Mut-Kuss“, erklärt Papa. „Den kannst du nicht sehen, aber er ist immer bei dir. Wenn du mich vermisst, drück einfach auf deine Tasche und denk daran, wie lieb ich dich habe.“ Adriano legt sofort seine Hand darauf."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "kuss",
+     "x": 65,
+     "y": 59,
+     "r": 8,
+     "wort": {
+      "de": "der Mut-Kuss"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 22,
+     "y": 84,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 42,
+     "y": 48,
+     "r": 13,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 66,
+     "y": 30,
+     "r": 11,
+     "wort": {
+      "de": "Papa"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Steck den Mut-Kuss in die Jackentasche!"
+    },
+    "ding": "💗",
+    "x": 60,
+    "y": 86,
+    "r": 17,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 936,
+   "hoehe": 882,
+   "titel": {
+    "de": "Ein mutiger Blick in den Spiegel"
+   },
+   "text": {
+    "de": "Bevor sie losgehen, schaut Adriano in den Flurspiegel. „Ich sehe gar nicht mutig aus“, murmelt er. Papa stellt sich neben ihn. „Mut kann ganz leise sein“, sagt er. „Manchmal ist Mut nur ein kleiner Schritt.“ Adriano richtet seine Jacke und streichelt Klex über die Flügel. „Dann machen wir heute einen kleinen Schritt“, beschließt er."
+   },
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 17,
+     "y": 83,
+     "r": 10,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 70,
+     "y": 15,
+     "r": 12,
+     "wort": {
+      "de": "Papa"
+     }
+    },
+    {
+     "ton": "herz",
+     "x": 54,
+     "y": 76,
+     "r": 8,
+     "wort": {
+      "de": "Hand in Hand"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 12,
+     "y": 14,
+     "r": 10,
+     "wort": {
+      "de": "der Baum"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Halte Papas Hand!"
+    },
+    "x": 54,
+    "y": 76,
+    "r": 13,
+    "ton": "herz"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 883,
+   "hoehe": 882,
+   "titel": {
+    "de": "Schritt für Schritt"
+   },
+   "text": {
+    "de": "Mit Klex unter dem Arm und dem Mut-Kuss in der Jackentasche geht Adriano mit Papa los. Die Schuhe machen „klack, klack“ auf dem Gehweg. Ein Vogel singt im Baum, und die Blätter rascheln leise. Adriano hält Papas Hand noch ein bisschen fester. „Ist der Kuss wirklich noch da?“, fragt er. „Ganz bestimmt“, sagt Papa. Adriano drückt seine Tasche und spürt, wie das Kribbeln ein kleines bisschen leiser wird."
+   },
+   "stimmung": "schmetterlinge",
+   "punkte": [
+    {
+     "ton": "klopfen",
+     "x": 72,
+     "y": 45,
+     "r": 11,
+     "wort": {
+      "de": "die Kindergartentür"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 15,
+     "y": 80,
+     "r": 11,
+     "wort": {
+      "de": "der Rucksack"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 38,
+     "y": 92,
+     "r": 9,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "zauber",
+     "x": 96,
+     "y": 47,
+     "r": 6,
+     "wort": {
+      "de": "die Sonne"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Klopf, klopf, klopf! Tippe dreimal an die Tür."
+    },
+    "anzahl": 3,
+    "x": 72,
+    "y": 50,
+    "r": 17,
+    "ton": "klopfen"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 870,
+   "hoehe": 877,
+   "titel": {
+    "de": "Vor der großen Kindergartentür"
+   },
+   "text": {
+    "de": "Vor der bunten Eingangstür bleibt Adriano stehen. Sein Bauch macht noch einmal „flatter, flatter“. Papa geht in die Hocke, sodass ihre Augen auf gleicher Höhe sind. „Du darfst mich vermissen“, sagt er. „Und du darfst trotzdem einen schönen Tag haben.“ Adriano drückt den Mut-Kuss in seiner Tasche, atmet tief ein und langsam wieder aus. Dann gibt er Papa eine feste Umarmung. „Bis später, Papa!“"
+   },
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 30,
+     "y": 94,
+     "r": 9,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "papier",
+     "x": 10,
+     "y": 84,
+     "r": 9,
+     "wort": {
+      "de": "der Rucksack"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 58,
+     "y": 28,
+     "r": 13,
+     "wort": {
+      "de": "die Erzieherin"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 32,
+     "y": 50,
+     "r": 12,
+     "wort": {
+      "de": "Adriano"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo versteckt sich Klex?"
+    },
+    "x": 30,
+    "y": 93,
+    "r": 13,
+    "ton": "drache"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 876,
+   "hoehe": 879,
+   "titel": {
+    "de": "Ein freundliches Willkommen"
+   },
+   "text": {
+    "de": "An der Garderobe begrüßt ihn eine Erzieherin mit einem warmen Lächeln. „Schön, dass du da bist, Adriano!“ Sie zeigt ihm seinen Haken und wartet geduldig. Adriano hängt seine Jacke auf. Seine Finger finden noch einmal die Tasche mit dem Mut-Kuss. Dann nimmt er Klex in den Arm und geht langsam zu den anderen Kindern."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 78,
+     "y": 62,
+     "r": 11,
+     "wort": {
+      "de": "der Turm"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 30,
+     "y": 66,
+     "r": 12,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 48,
+     "y": 32,
+     "r": 13,
+     "wort": {
+      "de": "Adriano"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Baue den Turm höher! Tippe fünfmal."
+    },
+    "anzahl": 5,
+    "x": 78,
+    "y": 60,
+    "r": 16,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 867,
+   "hoehe": 879,
+   "titel": {
+    "de": "Ein Turm bis zu den Wolken"
+   },
+   "text": {
+    "de": "Drinnen entdeckt Adriano eine ganze Kiste voller bunter Bausteine. Ein anderes Kind winkt ihm zu. „Magst du mitbauen?“ Adriano nickt vorsichtig und setzt den ersten roten Stein auf den zweiten. Bald wächst ein Turm, höher und höher! „Klex, pass auf, der ist riesig!“, flüstert er seinem Drachen zu. Als der Turm schließlich umfällt, lachen alle zusammen. Das Kribbeln ist fast verschwunden."
+   },
+   "punkte": [
+    {
+     "ton": "hupe",
+     "x": 27,
+     "y": 90,
+     "r": 12,
+     "wort": {
+      "de": "das rote Auto"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 77,
+     "y": 78,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 50,
+     "y": 44,
+     "r": 11,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 24,
+     "y": 44,
+     "r": 11,
+     "wort": {
+      "de": "der neue Freund"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 77,
+     "y": 46,
+     "r": 11,
+     "wort": {
+      "de": "die neue Freundin"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das rote Auto?"
+    },
+    "x": 27,
+    "y": 90,
+    "r": 15,
+    "ton": "hupe"
+   }
+  },
+  {
+   "bild": "10.jpg",
+   "breite": 1352,
+   "hoehe": 950,
+   "titel": {
+    "de": "Die Rakete hebt ab"
+   },
+   "text": {
+    "de": "Aus den bunten Steinen wird jetzt eine Rakete. „Drei, zwei, eins – Start!“, ruft Adriano. Die anderen Kinder machen ein lautes „WUSCH!“ und strecken ihre Arme in die Luft. Klex darf als Drachen-Pilot mitfliegen. Adriano lacht so sehr, dass er fast vergisst, wie schwer der Abschied am Morgen gewesen ist."
+   },
+   "stimmung": "konfetti",
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 78,
+     "y": 45,
+     "r": 12,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 57,
+     "y": 22,
+     "r": 12,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "huiii",
+     "x": 10,
+     "y": 75,
+     "r": 11,
+     "wort": {
+      "de": "die Rutsche"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Drei, zwei, eins – Start! Tippe dreimal."
+    },
+    "anzahl": 3,
+    "x": 62,
+    "y": 45,
+    "r": 30,
+    "ton": "rakete"
+   }
+  },
+  {
+   "bild": "11.jpg",
+   "breite": 1365,
+   "hoehe": 950,
+   "titel": {
+    "de": "Ein Tag voller Abenteuer"
+   },
+   "text": {
+    "de": "Der Vormittag vergeht wie im Flug. Adriano baut eine Rakete, malt einen grünen Drachen und flitzt draußen über die Wiese. Zwischendurch denkt er an Papa. Dann legt er kurz die Hand auf seine Jackentasche. Der unsichtbare Mut-Kuss ist noch da, genau wie versprochen. Adriano lächelt und spielt weiter. Er merkt: Auch wenn Papa gerade nicht neben ihm ist, bleibt Papas Liebe bei ihm."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 53,
+     "y": 68,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 38,
+     "y": 38,
+     "r": 14,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "herz",
+     "x": 78,
+     "y": 12,
+     "r": 11,
+     "wort": {
+      "de": "Papa"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 95,
+     "y": 88,
+     "r": 6,
+     "wort": {
+      "de": "der Baustein"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "An wen denkt Adriano?"
+    },
+    "x": 78,
+    "y": 13,
+    "r": 17,
+    "ton": "herz"
+   }
+  },
+  {
+   "bild": "12.jpg",
+   "breite": 1300,
+   "hoehe": 946,
+   "titel": {
+    "de": "Ein kleiner Moment zum Vermissen"
+   },
+   "text": {
+    "de": "Nach dem Spielen wird es beim Aufräumen kurz still. Adriano denkt an Papa und spürt wieder ein kleines Ziehen im Bauch. Er hält inne und drückt sanft seine Jackentasche. „Ich vermisse Papa gerade“, sagt er leise zur Erzieherin. „Das darfst du“, antwortet sie. „Möchtest du mir zeigen, was du gebaut hast?“ Adriano nickt. Gemeinsam gehen sie zu seiner Rakete."
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "rakete",
+     "x": 80,
+     "y": 55,
+     "r": 13,
+     "wort": {
+      "de": "die Rakete"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 67,
+     "y": 34,
+     "r": 7,
+     "wort": {
+      "de": "der Stern"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 45,
+     "y": 25,
+     "r": 13,
+     "wort": {
+      "de": "Adriano"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Lass die Rakete starten! Tippe dreimal."
+    },
+    "anzahl": 3,
+    "x": 79,
+    "y": 58,
+    "r": 19,
+    "ton": "rakete"
+   }
+  },
+  {
+   "bild": "13.jpg",
+   "breite": 1325,
+   "hoehe": 946,
+   "titel": {
+    "de": "Da ist Mama!"
+   },
+   "text": {
+    "de": "Am Nachmittag öffnet sich die Tür. „Adriano!“, ruft eine vertraute Stimme. Mama ist da! Adriano strahlt, lässt seinen Baustein liegen und rennt mit weit geöffneten Armen zu ihr. Mama fängt ihn auf und wirbelt ihn ein kleines Stück herum. „Du hast mir gefehlt!“, sagt Adriano. „Du mir auch“, antwortet Mama und drückt ihn fest. „Erzählst du mir von deinem Tag?“"
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 81,
+     "y": 80,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 38,
+     "y": 32,
+     "r": 13,
+     "wort": {
+      "de": "Mama"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 62,
+     "y": 56,
+     "r": 11,
+     "wort": {
+      "de": "Adriano"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Drück Adriano ganz fest! Tippe dreimal."
+    },
+    "anzahl": 3,
+    "x": 55,
+    "y": 50,
+    "r": 22,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "14.jpg",
+   "breite": 1308,
+   "hoehe": 946,
+   "titel": {
+    "de": "Ein Kuss zum Weitergeben"
+   },
+   "text": {
+    "de": "Auf dem Heimweg bleibt Adriano kurz stehen. „Mama, weißt du, was ich heute gelernt habe?“ Mama schaut ihn neugierig an. „Dass ich Papa vermissen und trotzdem Spaß haben kann!“ Dann legt Adriano seine kleine Hand auf Mamas Jackentasche und pustet hinein. „Pfft! Ein Mut-Kuss für dich!“ Mama lacht und drückt ihn an sich. „Den hebe ich gut auf.“"
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "drache",
+     "x": 46,
+     "y": 82,
+     "r": 11,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 45,
+     "y": 38,
+     "r": 14,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 85,
+     "y": 15,
+     "r": 11,
+     "wort": {
+      "de": "Mama"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Schenk Mama auch einen Mut-Kuss!"
+    },
+    "ding": "💗",
+    "x": 87,
+    "y": 45,
+    "r": 17,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "15.jpg",
+   "breite": 1119,
+   "hoehe": 946,
+   "titel": {
+    "de": "Der Mut bleibt bei Adriano"
+   },
+   "text": {
+    "de": "Auf dem Heimweg erzählt Adriano ohne Pause: von der großen Rakete, dem lustigen Turm und den neuen Freunden. Klex schaut aus seinem Arm hervor, als würde er aufmerksam zuhören. „Mama, weißt du was? Papa hat mir einen Mut-Kuss in die Tasche gesteckt!“ Mama lächelt. „Und hat er geholfen?“ Adriano nickt stolz. „Ja! Und morgen nehme ich ihn wieder mit.“ Zu Hause wartet Papa schon auf ihn. Adriano läuft zu ihm, gibt ihm einen dicken Kuss und flüstert: „Jetzt bekommst du auch einen Mut-Kuss!“"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "schnarchen",
+     "x": 27,
+     "y": 42,
+     "r": 14,
+     "wort": {
+      "de": "Klex"
+     }
+    },
+    {
+     "ton": "schnarchen",
+     "x": 62,
+     "y": 42,
+     "r": 16,
+     "wort": {
+      "de": "Adriano"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 42,
+     "y": 90,
+     "r": 8,
+     "wort": {
+      "de": "die Sterne"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Sag Klex Gute Nacht!"
+    },
+    "x": 27,
+    "y": 43,
+    "r": 18,
+    "ton": "spieluhr"
+   }
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio und das Feuerwehrauto Fips"
+ },
+ "untertitel": {
+  "de": "Ein großes Wunderhaus-Abenteuer"
+ },
+ "ort": "haus",
+ "farbe": "#C62F26",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1512,
+  "hoehe": 1440,
+  "fokus": [
+   45,
+   55
+  ],
+  "punkte": [
+   {
+    "ton": "sirene",
+    "x": 25,
+    "y": 62,
+    "r": 18,
+    "wort": {
+     "de": "Fips"
+    }
+   },
+   {
+    "ton": "stern",
+    "x": 73,
+    "y": 8,
+    "r": 9,
+    "wort": {
+     "de": "der Stern"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 60,
+    "y": 66,
+    "r": 8,
+    "wort": {
+     "de": "Lio"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 78,
+    "y": 72,
+    "r": 8,
+    "wort": {
+     "de": "Luan"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Heute spielt Lio mit Luan. Da klingelt etwas: ding-dong! Ein buntes Wunderhaus steht da. Es hat eine blaue Tür und einen goldenen Stern.\n„Kommt herein!“, ruft das Haus. Lio und Luan staunen groß. Neugierig gehen sie hinein."
+   },
+   "stimmung": "funken",
+   "punkte": [
+    {
+     "ton": "stern",
+     "x": 75,
+     "y": 9,
+     "r": 12,
+     "wort": {
+      "de": "der goldene Stern"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 26,
+     "y": 41,
+     "r": 16,
+     "wort": {
+      "de": "Fips"
+     }
+    },
+    {
+     "ton": "tuer",
+     "x": 63,
+     "y": 47,
+     "r": 8,
+     "wort": {
+      "de": "die blaue Tür"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 24,
+     "y": 58,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 48,
+     "y": 64,
+     "r": 10,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist die blaue Tür?"
+    },
+    "x": 63,
+    "y": 47,
+    "r": 14,
+    "ton": "tuer"
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Im Wunderhaus leuchten Sterne. Drei Türen stehen bereit. Eine gelbe, eine grüne und eine rote Tür.\n„Welche Tür passt zur Feuerwehr?“, fragt das Wunderhaus.\n„Die rote!“, ruft Lio. Luan klatscht: „Rot! Rot!“"
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "klopfen",
+     "x": 32,
+     "y": 41,
+     "r": 9,
+     "wort": {
+      "de": "die gelbe Tür"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 57,
+     "y": 41,
+     "r": 9,
+     "wort": {
+      "de": "die grüne Tür"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 86,
+     "y": 41,
+     "r": 11,
+     "wort": {
+      "de": "die rote Tür"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 54,
+     "y": 5,
+     "r": 9,
+     "wort": {
+      "de": "der Stern"
+     }
+    },
+    {
+     "ton": "sirene",
+     "x": 16,
+     "y": 50,
+     "r": 13,
+     "wort": {
+      "de": "Fips"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Welche Tür passt zur Feuerwehr?"
+    },
+    "x": 86,
+    "y": 41,
+    "r": 15,
+    "ton": "tuer"
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Die rote Tür springt auf. Dahinter wartet eine Überraschung. Ein rotes Feuerwehrauto blinkt. „Tatü-tata! Ich bin Fips!“\nLio lacht ganz fröhlich. Luan winkt dem Auto zu. „Komm, wir fahren zusammen!“, sagt das nette Feuerwehrauto."
+   },
+   "punkte": [
+    {
+     "ton": "sirene",
+     "x": 60,
+     "y": 40,
+     "r": 18,
+     "wort": {
+      "de": "Fips"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 37,
+     "y": 19,
+     "r": 7,
+     "wort": {
+      "de": "die Laterne"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 90,
+     "y": 42,
+     "r": 10,
+     "wort": {
+      "de": "die rote Tür"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 17,
+     "y": 52,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Mach Tatü-tata! Tippe dreimal auf Fips."
+    },
+    "anzahl": 3,
+    "x": 60,
+    "y": 40,
+    "r": 22,
+    "ton": "sirene"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Pling! Ein Sternalarm leuchtet auf. Auf dem Bildschirm sieht man Rauch. Hinter dem Wunderhaus glimmt ein kleines Buschfeuer.\n„Wir helfen sofort!“, ruft Fips. Lio setzt seinen Helm auf. Luan bekommt auch einen Helm. Dann geht es los."
+   },
+   "punkte": [
+    {
+     "ton": "alarm",
+     "x": 62,
+     "y": 11,
+     "r": 12,
+     "wort": {
+      "de": "der Sternalarm"
+     }
+    },
+    {
+     "ton": "feuer",
+     "x": 72,
+     "y": 36,
+     "r": 9,
+     "wort": {
+      "de": "das Feuer"
+     }
+    },
+    {
+     "ton": "klopfen",
+     "x": 24,
+     "y": 52,
+     "r": 13,
+     "wort": {
+      "de": "der rote Helm"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 30,
+     "y": 37,
+     "r": 12,
+     "wort": {
+      "de": "Fips"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo brennt es?"
+    },
+    "x": 70,
+    "y": 35,
+    "r": 18,
+    "ton": "feuer"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Vor Fips liegen drei Sachen: ein Ball, ein Schlauch und ein Regenschirm.\n„Was brauchen wir fürs Löschen?“, fragt das Wunderhaus. Lio zeigt auf den Schlauch. Luan nickt schnell dazu. „Ja! Den Schlauch brauchen wir!“"
+   },
+   "punkte": [
+    {
+     "ton": "boing",
+     "x": 24,
+     "y": 82,
+     "r": 10,
+     "wort": {
+      "de": "der Ball"
+     }
+    },
+    {
+     "ton": "wasser",
+     "x": 53,
+     "y": 80,
+     "r": 14,
+     "wort": {
+      "de": "der Schlauch"
+     }
+    },
+    {
+     "ton": "regen",
+     "x": 84,
+     "y": 84,
+     "r": 11,
+     "wort": {
+      "de": "der Regenschirm"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 46,
+     "y": 36,
+     "r": 15,
+     "wort": {
+      "de": "Fips"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Was brauchen wir zum Löschen?"
+    },
+    "x": 53,
+    "y": 80,
+    "r": 17,
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Tatü-tata! Fips fährt los. Lio und Luan fahren mit. Sie holpern über den Weg am Wunderhaus vorbei. Schon sehen sie das Feuer. Es knistert ganz leise.\n„Keine Angst“, sagt Fips. „Wir schaffen das zusammen.“"
+   },
+   "stimmung": "wind",
+   "punkte": [
+    {
+     "ton": "sirene",
+     "x": 68,
+     "y": 74,
+     "r": 17,
+     "wort": {
+      "de": "Fips"
+     }
+    },
+    {
+     "ton": "feuer",
+     "x": 90,
+     "y": 28,
+     "r": 7,
+     "wort": {
+      "de": "das Feuer"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 40,
+     "y": 56,
+     "r": 9,
+     "wort": {
+      "de": "Luan"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 60,
+     "y": 55,
+     "r": 9,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 26,
+     "y": 11,
+     "r": 7,
+     "wort": {
+      "de": "der Stern"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Gib Gas! Tippe dreimal auf Fips."
+    },
+    "anzahl": 3,
+    "x": 62,
+    "y": 72,
+    "r": 26,
+    "ton": "auto"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Der Schlauch macht: plitsch-platsch! Wasser spritzt auf das Feuer. Einmal, zweimal, noch einmal. Das Feuer wird kleiner. Dann ist es aus. Hurra!\nNur ein wenig Dampf steigt auf. Lio strahlt vor Freude. Luan ruft: „Geschafft!“"
+   },
+   "stimmung": "tropfen",
+   "punkte": [
+    {
+     "ton": "wasser",
+     "x": 68,
+     "y": 62,
+     "r": 12,
+     "wort": {
+      "de": "das Wasser"
+     }
+    },
+    {
+     "ton": "feuer",
+     "x": 84,
+     "y": 77,
+     "r": 9,
+     "wort": {
+      "de": "das Feuer"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 40,
+     "y": 38,
+     "r": 15,
+     "wort": {
+      "de": "Fips"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 19,
+     "y": 60,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 44,
+     "y": 68,
+     "r": 10,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Lösche das Feuer! Wische mit dem Finger."
+    },
+    "decke": "rauch",
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Ein Igel schaut aus dem Gras. Auch ein Häschen kommt herbei. „Danke!“, scheinen sie zu sagen. Das Wunderhaus blinkt fröhlich. Fips hupt ganz leise.\nLio und Luan klatschen ab. Sie sind ein starkes Team. Alle freuen sich sehr."
+   },
+   "punkte": [
+    {
+     "ton": "igel",
+     "x": 19,
+     "y": 83,
+     "r": 12,
+     "wort": {
+      "de": "der Igel"
+     }
+    },
+    {
+     "ton": "hase",
+     "x": 86,
+     "y": 80,
+     "r": 11,
+     "wort": {
+      "de": "der Hase"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 71,
+     "y": 44,
+     "r": 9,
+     "wort": {
+      "de": "High-five!"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 28,
+     "y": 42,
+     "r": 14,
+     "wort": {
+      "de": "Fips"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der Igel?"
+    },
+    "x": 19,
+    "y": 83,
+    "r": 16,
+    "ton": "igel"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1044,
+   "hoehe": 1600,
+   "text": {
+    "de": "Zurück im Wunderhaus bekommen beide einen Stern. Einen roten für Lio, einen blauen für Luan.\nFips blinkt: „Bis bald!“ Das Haus sagt: „Gut gemacht!“ Lio winkt glücklich nach draußen. Bald gibt es ein neues Abenteuer."
+   },
+   "stimmung": "konfetti",
+   "punkte": [
+    {
+     "ton": "stern",
+     "x": 45,
+     "y": 66,
+     "r": 9,
+     "wort": {
+      "de": "der rote Stern"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 66,
+     "y": 67,
+     "r": 9,
+     "wort": {
+      "de": "der blaue Stern"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 37,
+     "y": 40,
+     "r": 16,
+     "wort": {
+      "de": "Fips"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 30,
+     "y": 59,
+     "r": 11,
+     "wort": {
+      "de": "Lio"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 80,
+     "y": 61,
+     "r": 11,
+     "wort": {
+      "de": "Luan"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der blaue Stern?"
+    },
+    "x": 66,
+    "y": 67,
+    "r": 12,
+    "ton": "stern"
+   }
+  }
+ ]
+}

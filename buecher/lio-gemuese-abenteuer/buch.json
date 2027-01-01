@@ -1,0 +1,704 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio und das Gemüse-Abenteuer",
+  "pt": "Lio e a Aventura dos Legumes"
+ },
+ "untertitel": {
+  "de": "Knack, knack – probier doch mal!",
+  "pt": "Crec, crec — que tal provar?"
+ },
+ "ort": "pilz",
+ "farbe": "#4E9F3D",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1600,
+  "fokus": [
+   45,
+   50
+  ],
+  "punkte": [
+   {
+    "ton": "knack",
+    "x": 41,
+    "y": 74,
+    "r": 7,
+    "wort": {
+     "de": "die Karotte",
+     "pt": "a cenoura"
+    }
+   },
+   {
+    "ton": "plopp",
+    "x": 63,
+    "y": 78,
+    "r": 5,
+    "wort": {
+     "de": "die Tomate",
+     "pt": "o tomate"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 34,
+    "y": 46,
+    "r": 13,
+    "wort": {
+     "de": "Lio",
+     "pt": "Lio"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Das ist Lio. Heute steht vor ihm ein bunter Teller mit Gemüse. Da sind Karotten, Gurken, Brokkoli und kleine Tomaten. Lio schaut ganz genau hin. „Hm“, denkt er. „Das sieht aber spannend aus.“ Mama lächelt ihn an. Heute beginnt für Lio ein leckeres Gemüse-Abenteuer.",
+    "pt": "Este é o Lio. Hoje, na frente dele, há um prato colorido de legumes. Tem cenoura, pepino, brócolis e tomatinhos. O Lio olha com muita atenção. “Hum”, pensa ele. “Isso parece interessante.” A mamãe sorri para ele. Hoje começa para o Lio uma deliciosa aventura de legumes."
+   },
+   "punkte": [
+    {
+     "ton": "knack",
+     "x": 41,
+     "y": 74,
+     "r": 7,
+     "wort": {
+      "de": "die Karotte",
+      "pt": "a cenoura"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 60,
+     "y": 70,
+     "r": 8,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 62,
+     "y": 79,
+     "r": 5,
+     "wort": {
+      "de": "die Tomate",
+      "pt": "o tomate"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 12,
+     "y": 80,
+     "r": 8,
+     "wort": {
+      "de": "das Dino-Glas",
+      "pt": "o copo de dinossauro"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der grüne Brokkoli?",
+     "pt": "Onde está o brócolis verde?"
+    },
+    "x": 60,
+    "y": 70,
+    "r": 11
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Mama zeigt auf den bunten Teller. „Gemüse ist toll“, sagt sie. „Es macht uns stark und hilft unserem Körper.“\nLio schaut auf die Karotten und auf den Brokkoli. „Und schmeckt das auch gut?“, fragt er.\nMama nickt. „Ja – und Probieren darf sogar Spaß machen.“",
+    "pt": "A mamãe aponta para o prato colorido. “Legumes são ótimos”, diz ela. “Eles nos deixam fortes e fazem bem ao nosso corpo.”\nO Lio olha para as cenouras e para o brócolis. “E é gostoso também?”, pergunta ele.\nA mamãe faz que sim. “É — e experimentar pode até ser divertido.”"
+   },
+   "punkte": [
+    {
+     "ton": "knack",
+     "x": 41,
+     "y": 74,
+     "r": 7,
+     "wort": {
+      "de": "die Karotte",
+      "pt": "a cenoura"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 59,
+     "y": 70,
+     "r": 8,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 47,
+     "y": 79,
+     "r": 6,
+     "wort": {
+      "de": "die Gurke",
+      "pt": "o pepino"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 76,
+     "y": 75,
+     "r": 7,
+     "wort": {
+      "de": "die Paprika",
+      "pt": "o pimentão"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo sind die orangen Karotten?",
+     "pt": "Onde estão as cenouras?"
+    },
+    "x": 41,
+    "y": 74,
+    "r": 10
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Lio schaut noch einmal genau hin. Plötzlich sehen die Brokkoli-Röschen aus wie kleine Bäumchen. Die Gurkenscheiben erinnern ihn an runde Trittsteine, und die Karotten sehen fast wie kleine Stäbe für Entdecker aus.\n„Das ist ja wie ein Abenteuer-Teller!“, ruft Lio.",
+    "pt": "O Lio olha mais uma vez com atenção. De repente, os floretes de brócolis parecem pequenas árvores. As rodelas de pepino o fazem lembrar pedras redondas para atravessar um riacho, e as cenouras parecem quase bastões de explorador. “Isso é um prato de aventura!”, grita o Lio."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 46,
+     "y": 67,
+     "r": 9,
+     "wort": {
+      "de": "das Brokkoli-Bäumchen",
+      "pt": "a arvorezinha de brócolis"
+     }
+    },
+    {
+     "ton": "schritte",
+     "x": 60,
+     "y": 76,
+     "r": 7,
+     "wort": {
+      "de": "die Trittsteine",
+      "pt": "as pedrinhas"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 55,
+     "y": 82,
+     "r": 5,
+     "wort": {
+      "de": "die Tomate",
+      "pt": "o tomate"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 37,
+     "y": 72,
+     "r": 6,
+     "wort": {
+      "de": "die Karotte",
+      "pt": "a cenoura"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "reihenfolge",
+    "frage": {
+     "de": "Hüpf über die Gurken-Steine!",
+     "pt": "Pule pelas pedrinhas de pepino!"
+    },
+    "ziele": [
+     [
+      54,
+      72
+     ],
+     [
+      58,
+      76
+     ],
+     [
+      62,
+      79
+     ],
+     [
+      66,
+      83
+     ]
+    ],
+    "r": 7,
+    "ton": "huepfen"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Da kommt Papa dazu. Gemeinsam legen Mama und Papa das Gemüse zu einem lustigen Gesicht. Die Gurkenscheiben werden Augen, die Tomate wird eine Nase, und die Karotte wird zum lachenden Mund. Lio klatscht in die Hände. „Mein Essen lacht ja!“, kichert er.",
+    "pt": "Então o papai chega. Juntos, a mamãe e o papai montam os legumes num rostinho engraçado. As rodelas de pepino viram olhos, o tomate vira nariz e a cenoura vira uma boca sorridente. O Lio bate palmas. “Minha comida está rindo!”, diz ele, dando risadinhas."
+   },
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 63,
+     "y": 74,
+     "r": 11,
+     "wort": {
+      "de": "das Gemüsegesicht",
+      "pt": "a carinha de legumes"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 16,
+     "y": 82,
+     "r": 9,
+     "wort": {
+      "de": "die Karotten",
+      "pt": "as cenouras"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 34,
+     "y": 73,
+     "r": 8,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "klatschen",
+     "x": 30,
+     "y": 60,
+     "r": 8,
+     "wort": {
+      "de": "Lio klatscht",
+      "pt": "O Lio bate palmas"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Kitzle das Gemüsegesicht! Tippe dreimal.",
+     "pt": "Faça cócegas na carinha! Toque três vezes."
+    },
+    "anzahl": 3,
+    "x": 63,
+    "y": 74,
+    "r": 14,
+    "ton": "lachen"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "„Ich probiere erst ganz klein“, sagt Lio mutig. Zuerst riecht er an einer Gurke. Dann nimmt er eine Karotte in die Hand.\n„Knack!“, macht die Karotte, als Lio hineinbeißt. Seine Augen werden groß.\n„Oh! Das klingt ja lustig!“, ruft er überrascht.",
+    "pt": "“Eu só vou provar um pedacinho”, diz o Lio, corajoso. Primeiro, ele cheira um pepino. Depois, pega uma cenoura na mão. “Crec!”, faz a cenoura quando o Lio dá uma mordida. Seus olhos se arregalam. “Oh! Que barulho engraçado!”, exclama ele, surpreso."
+   },
+   "punkte": [
+    {
+     "ton": "knack",
+     "x": 42,
+     "y": 54,
+     "r": 7,
+     "wort": {
+      "de": "die Gurke",
+      "pt": "o pepino"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 55,
+     "y": 65,
+     "r": 7,
+     "wort": {
+      "de": "die Karotte",
+      "pt": "a cenoura"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 62,
+     "y": 70,
+     "r": 7,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 12,
+     "y": 80,
+     "r": 8,
+     "wort": {
+      "de": "das Dino-Glas",
+      "pt": "o copo de dinossauro"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Beiß ab! Knack, knack, knack!",
+     "pt": "Morda! Crec, crec, crec!"
+    },
+    "anzahl": 3,
+    "x": 45,
+    "y": 57,
+    "r": 14,
+    "ton": "knack"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Mama stellt ein kleines Schälchen mit Dip auf den Tisch. Lio taucht Gurke, Paprika und Karotte hinein. Dann probiert er vorsichtig. „Mmmh“, sagt er. „Das schmeckt frisch und lecker!“\nPapa lächelt. „Siehst du, Gemüse kann richtig Spaß machen.“",
+    "pt": "A mamãe coloca uma tigelinha com molho na mesa. O Lio mergulha pepino, pimentão e cenoura nele. Depois, ele prova com cuidado. “Mmm!”, diz ele. “Está fresquinho e gostoso!” O papai sorri. “Viu só? Legumes podem ser muito divertidos.”"
+   },
+   "punkte": [
+    {
+     "ton": "platsch",
+     "x": 48,
+     "y": 73,
+     "r": 7,
+     "wort": {
+      "de": "der Dip",
+      "pt": "o molho"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 36,
+     "y": 59,
+     "r": 7,
+     "wort": {
+      "de": "die Gurke",
+      "pt": "o pepino"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 65,
+     "y": 80,
+     "r": 6,
+     "wort": {
+      "de": "die Tomate",
+      "pt": "o tomate"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 75,
+     "y": 25,
+     "r": 12,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Tauche die Karotte in den Dip!",
+     "pt": "Mergulhe a cenoura no molho!"
+    },
+    "ding": "🥕",
+    "x": 48,
+    "y": 73,
+    "r": 13,
+    "ton": "platsch"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Nach dem Probieren darf Lio sogar mithelfen. Zusammen mit Mama wäscht er Tomaten, Gurken und Brokkoli. Das Wasser glitzert, und Lio lacht. „Jetzt bereite ich mein Gemüse selbst mit vor!“, sagt er stolz. Mama nickt. „Das machst du richtig toll.“",
+    "pt": "Depois de provar, o Lio até pode ajudar. Junto com a mamãe, ele lava tomates, pepinos e brócolis. A água brilha, e o Lio ri. “Agora eu mesmo ajudo a preparar os meus legumes!”, diz ele, orgulhoso. A mamãe faz que sim. “Você está indo muito bem.”"
+   },
+   "stimmung": "tropfen",
+   "punkte": [
+    {
+     "ton": "wasser",
+     "x": 88,
+     "y": 60,
+     "r": 8,
+     "wort": {
+      "de": "das Wasser",
+      "pt": "a água"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 52,
+     "y": 63,
+     "r": 7,
+     "wort": {
+      "de": "die Tomate",
+      "pt": "o tomate"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 82,
+     "y": 65,
+     "r": 8,
+     "wort": {
+      "de": "der Brokkoli",
+      "pt": "o brócolis"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 34,
+     "y": 71,
+     "r": 7,
+     "wort": {
+      "de": "der Dino",
+      "pt": "o dinossauro"
+     }
+    },
+    {
+     "ton": "knack",
+     "x": 31,
+     "y": 88,
+     "r": 9,
+     "wort": {
+      "de": "die Karotten",
+      "pt": "as cenouras"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "wische",
+    "frage": {
+     "de": "Wasch das Gemüse sauber! Wische mit dem Finger.",
+     "pt": "Lave os legumes! Passe o dedo."
+    },
+    "decke": "matsch",
+    "ton": "wasser"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Als Lio so schön probiert hat, gibt es noch eine kleine Überraschung. Heute bekommt er ein kleines Stück Schokokuchen. „Lecker!“, ruft Lio. Mama lacht. „Erst Gemüse, dann manchmal etwas Süßes.“ Lio nickt zufrieden. Das findet er richtig prima.",
+    "pt": "Como o Lio provou tudo tão bem, ainda há uma pequena surpresa. Hoje ele ganha um pedacinho de bolo de chocolate. “Que delícia!”, grita o Lio. A mamãe ri. “Primeiro os legumes e, de vez em quando, um docinho.” O Lio faz que sim, satisfeito. Ele acha isso muito bom."
+   },
+   "punkte": [
+    {
+     "ton": "schmatzen",
+     "x": 53,
+     "y": 69,
+     "r": 8,
+     "wort": {
+      "de": "der Schokokuchen",
+      "pt": "o bolo de chocolate"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 46,
+     "y": 48,
+     "r": 12,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 12,
+     "y": 72,
+     "r": 7,
+     "wort": {
+      "de": "das Dino-Glas",
+      "pt": "o copo de dinossauro"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 76,
+     "y": 35,
+     "r": 12,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der Schokokuchen?",
+     "pt": "Onde está o bolo de chocolate?"
+    },
+    "x": 54,
+    "y": 66,
+    "r": 12
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Später spielt Lio draußen mit Papa. Er läuft über die Wiese, lacht und fühlt sich richtig fit. „Ich habe heute ganz viel Energie!“, ruft er. Papa rennt hinter ihm her und lacht. Lio merkt: Gesundes Essen macht nicht nur satt – es gibt auch Kraft zum Spielen.",
+    "pt": "Mais tarde, o Lio brinca lá fora com o papai. Ele corre pelo gramado, ri e se sente cheio de disposição. “Hoje eu tenho muita energia!”, grita ele. O papai corre atrás dele, rindo. O Lio percebe: comer de forma saudável não serve só para matar a fome — também dá força para brincar."
+   },
+   "stimmung": "blaetter",
+   "punkte": [
+    {
+     "ton": "boing",
+     "x": 68,
+     "y": 91,
+     "r": 11,
+     "wort": {
+      "de": "der Fußball",
+      "pt": "a bola de futebol"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 41,
+     "y": 37,
+     "r": 13,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 72,
+     "y": 14,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "vogel",
+     "x": 20,
+     "y": 8,
+     "r": 9,
+     "wort": {
+      "de": "der Baum",
+      "pt": "a árvore"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Schieß den Ball! Tippe dreimal.",
+     "pt": "Chute a bola! Toque três vezes."
+    },
+    "anzahl": 3,
+    "x": 68,
+    "y": 91,
+    "r": 14,
+    "ton": "boing"
+   }
+  },
+  {
+   "bild": "10.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "text": {
+    "de": "Am Abend kuschelt sich Lio zufrieden ins Bett. Neben ihm liegt sein Teddy. „Gemüse kann ja wirklich lecker sein“, murmelt er müde. Mama gibt ihm einen Kuss auf die Stirn. „Und morgen entdecken wir noch mehr“, sagt sie. Lio lächelt.\nEr freut sich schon auf sein nächstes Gemüse-Abenteuer.",
+    "pt": "À noite, o Lio se aconchega feliz na cama. Ao lado dele está o seu ursinho. “Legumes podem ser mesmo gostosos”, murmura ele, com sono. A mamãe dá um beijo na testa dele. “E amanhã vamos descobrir ainda mais coisas”, diz ela. O Lio sorri. Ele já está ansioso pela sua próxima aventura de legumes."
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "schnarchen",
+     "x": 57,
+     "y": 62,
+     "r": 10,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "spieluhr",
+     "x": 65,
+     "y": 86,
+     "r": 8,
+     "wort": {
+      "de": "der Mond",
+      "pt": "a lua"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 18,
+     "y": 15,
+     "r": 9,
+     "wort": {
+      "de": "das Gemüsebild",
+      "pt": "o desenho de legumes"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 53,
+     "y": 42,
+     "r": 10,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist der Mond?",
+     "pt": "Onde está a lua?"
+    },
+    "x": 65,
+    "y": 86,
+    "r": 11,
+    "ton": "spieluhr"
+   }
+  }
+ ]
+}

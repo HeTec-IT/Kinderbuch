@@ -1,0 +1,718 @@
+{
+ "format": "erlebnisbuch-1",
+ "titel": {
+  "de": "Lio – Papa ist auch da",
+  "pt": "Lio, o papai também está aqui!"
+ },
+ "untertitel": {
+  "de": "Mama braucht manchmal Ruhe – und Papa kuschelt auch gern",
+  "pt": "Às vezes a mamãe precisa de sossego — e o papai também adora carinho"
+ },
+ "ort": "baum",
+ "farbe": "#C2553A",
+ "cover": {
+  "bild": "00.jpg",
+  "breite": 1600,
+  "hoehe": 1600,
+  "fokus": [
+   55,
+   40
+  ],
+  "punkte": [
+   {
+    "ton": "quietsch",
+    "x": 8,
+    "y": 80,
+    "r": 9,
+    "wort": {
+     "de": "der Teddy",
+     "pt": "o ursinho"
+    }
+   },
+   {
+    "ton": "lachen",
+    "x": 46,
+    "y": 45,
+    "r": 11,
+    "wort": {
+     "de": "Lio",
+     "pt": "Lio"
+    }
+   },
+   {
+    "ton": "hm",
+    "x": 69,
+    "y": 17,
+    "r": 11,
+    "wort": {
+     "de": "Papa",
+     "pt": "o papai"
+    }
+   },
+   {
+    "ton": "kuss",
+    "x": 31,
+    "y": 22,
+    "r": 11,
+    "wort": {
+     "de": "Mama",
+     "pt": "a mamãe"
+    }
+   }
+  ]
+ },
+ "szenen": [
+  {
+   "bild": "01.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Mama, Mama, Mama!",
+    "pt": "Mamãe, Mamãe, Mamãe!"
+   },
+   "text": {
+    "de": "Lio ruft oft zuerst nach Mama. Er möchte kuscheln, spielen und alles am liebsten mit ihr machen. Mama lächelt liebevoll. Aber manchmal ist sie auch ein bisschen müde.",
+    "pt": "O Lio costuma chamar primeiro pela mamãe. Ele quer fazer carinho, brincar e fazer tudo, de preferência, com ela. A mamãe sorri com carinho. Mas às vezes ela também está um pouquinho cansada."
+   },
+   "punkte": [
+    {
+     "ton": "kuss",
+     "x": 44,
+     "y": 30,
+     "r": 12,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 26,
+     "y": 92,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 88,
+     "y": 34,
+     "r": 6,
+     "wort": {
+      "de": "die Dino-Tasse",
+      "pt": "a caneca de dinossauro"
+     }
+    },
+    {
+     "ton": "plapper",
+     "x": 69,
+     "y": 46,
+     "r": 10,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist Mama?",
+     "pt": "Onde está a mamãe?"
+    },
+    "x": 44,
+    "y": 35,
+    "r": 17
+   }
+  },
+  {
+   "bild": "02.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Mama braucht kurz Ruhe",
+    "pt": "A mamãe precisa de um descanso"
+   },
+   "text": {
+    "de": "Heute sagt Mama: „Ich brauche einen kleinen Moment Ruhe!“ Das ist nicht schlimm. Mama tankt neue Energie. Lio schaut sie an und hört gut zu.",
+    "pt": "Hoje a mamãe diz: “Eu preciso de um momentinho de sossego.” Isso não tem problema. A mamãe está recarregando as energias. O Lio olha para ela e escuta com atenção."
+   },
+   "punkte": [
+    {
+     "ton": "schnarchen",
+     "x": 33,
+     "y": 37,
+     "r": 12,
+     "wort": {
+      "de": "Mama ruht sich aus",
+      "pt": "A mamãe descansa"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 32,
+     "y": 57,
+     "r": 7,
+     "wort": {
+      "de": "die Tasse",
+      "pt": "a xícara"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 25,
+     "y": 79,
+     "r": 7,
+     "wort": {
+      "de": "das Auto",
+      "pt": "o carrinho"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 82,
+     "y": 15,
+     "r": 10,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Pssst! Wo ruht sich Mama aus?",
+     "pt": "Psiu! Onde a mamãe descansa?"
+    },
+    "x": 33,
+    "y": 42,
+    "r": 18
+   }
+  },
+  {
+   "bild": "03.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Papa ist auch da!",
+    "pt": "O papai também está aqui!"
+   },
+   "text": {
+    "de": "Papa lächelt und geht zu Lio. „Ich bin auch da!“, sagt er fröhlich. „Wir zwei können jetzt etwas Schönes zusammen machen.“ Lio schaut Papa an und beginnt zu lächeln.",
+    "pt": "O papai sorri e vai até o Lio. “Eu também estou aqui!”, diz ele, alegre. “Nós dois podemos fazer algo legal agora.” O Lio olha para o papai e começa a sorrir."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 72,
+     "y": 29,
+     "r": 12,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 46,
+     "y": 40,
+     "r": 11,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 10,
+     "y": 81,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 24,
+     "y": 30,
+     "r": 9,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Drück Papa! Tippe dreimal auf ihn.",
+     "pt": "Abrace o papai! Toque três vezes nele."
+    },
+    "anzahl": 3,
+    "x": 72,
+    "y": 40,
+    "r": 19,
+    "ton": "kuss"
+   }
+  },
+  {
+   "bild": "04.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Bauen mit Papa",
+    "pt": "Construindo com o papai"
+   },
+   "text": {
+    "de": "Papa und Lio holen die Bauklötze hervor. Zusammen bauen sie einen hohen, bunten Turm. „Noch einen Stein!“, ruft Lio. Papa hilft mit und beide lachen.",
+    "pt": "O papai e o Lio pegam os blocos de montar. Juntos, eles constroem uma torre alta e colorida. “Mais um bloco!”, grita o Lio. O papai ajuda, e os dois riem."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 53,
+     "y": 62,
+     "r": 11,
+     "wort": {
+      "de": "der Turm",
+      "pt": "a torre"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 5,
+     "y": 70,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 97,
+     "y": 85,
+     "r": 8,
+     "wort": {
+      "de": "der Dino",
+      "pt": "o dinossauro"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 72,
+     "y": 26,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Noch ein Stein! Tippe fünfmal auf den Turm.",
+     "pt": "Mais um bloco! Toque cinco vezes na torre."
+    },
+    "anzahl": 5,
+    "x": 53,
+    "y": 60,
+    "r": 16,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "05.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Spielzeit mit Papa",
+    "pt": "Hora de brincar com o papai"
+   },
+   "text": {
+    "de": "Dann wird es richtig lustig. Papa macht mit Lio Spielzeit! Sie lachen, toben vorsichtig und denken sich tolle Ideen aus. Lio merkt: Mit Papa macht es auch ganz viel Spaß.",
+    "pt": "Aí a coisa fica divertida de verdade. O papai brinca com o Lio! Eles riem, fazem bagunça com cuidado e inventam ideias legais. O Lio percebe: com o papai também é muito divertido."
+   },
+   "punkte": [
+    {
+     "ton": "plopp",
+     "x": 12,
+     "y": 37,
+     "r": 11,
+     "wort": {
+      "de": "das Kissen",
+      "pt": "o travesseiro"
+     }
+    },
+    {
+     "ton": "zauber",
+     "x": 45,
+     "y": 20,
+     "r": 9,
+     "wort": {
+      "de": "die Lichter",
+      "pt": "as luzinhas"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 51,
+     "y": 94,
+     "r": 8,
+     "wort": {
+      "de": "das rote Auto",
+      "pt": "o carrinho vermelho"
+     }
+    },
+    {
+     "ton": "hupe",
+     "x": 75,
+     "y": 92,
+     "r": 7,
+     "wort": {
+      "de": "das blaue Auto",
+      "pt": "o carrinho azul"
+     }
+    },
+    {
+     "ton": "quietsch",
+     "x": 54,
+     "y": 60,
+     "r": 6,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Mach die Lichter an!",
+     "pt": "Acenda as luzinhas!"
+    },
+    "x": 45,
+    "y": 22,
+    "r": 17,
+    "ton": "zauber"
+   }
+  },
+  {
+   "bild": "06.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Draußen mit Papa",
+    "pt": "Lá fora com o papai"
+   },
+   "text": {
+    "de": "Später gehen Papa und Lio nach draußen. Sie pusten Seifenblasen und rennen über das Gras. Die Sonne scheint und Lio strahlt. Was für ein schöner Nachmittag!",
+    "pt": "Mais tarde, o papai e o Lio vão lá fora. Eles fazem bolhas de sabão e correm pela grama. O sol brilha e o Lio fica radiante. Que tarde linda!"
+   },
+   "stimmung": "blasen",
+   "punkte": [
+    {
+     "ton": "lachen",
+     "x": 34,
+     "y": 42,
+     "r": 12,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "hurra",
+     "x": 76,
+     "y": 20,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    },
+    {
+     "ton": "boing",
+     "x": 96,
+     "y": 92,
+     "r": 8,
+     "wort": {
+      "de": "der Ball",
+      "pt": "a bola"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 9,
+     "y": 27,
+     "r": 8,
+     "wort": {
+      "de": "die Seifenblase",
+      "pt": "a bolha de sabão"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "zaehle",
+    "frage": {
+     "de": "Lass fünf Seifenblasen platzen!",
+     "pt": "Estoure cinco bolhas de sabão!"
+    },
+    "ziele": [
+     [
+      9,
+      28
+     ],
+     [
+      48,
+      18
+     ],
+     [
+      52,
+      35
+     ],
+     [
+      63,
+      56
+     ],
+     [
+      53,
+      70
+     ],
+     [
+      90,
+      35
+     ],
+     [
+      28,
+      21
+     ],
+     [
+      21,
+      30
+     ]
+    ],
+    "r": 9,
+    "anzahl": 5,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "07.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Ein Snack für zwei",
+    "pt": "Um lanche para dois"
+   },
+   "text": {
+    "de": "Nach dem Spielen bekommen beide Hunger. Papa und Lio machen zusammen einen kleinen Snack. Lio hilft mit und ist stolz. Gemeinsam schmeckt es noch besser.",
+    "pt": "Depois de brincar, os dois ficam com fome. O papai e o Lio fazem juntos um lanchinho. O Lio ajuda e fica orgulhoso. Juntos, fica ainda mais gostoso."
+   },
+   "punkte": [
+    {
+     "ton": "schmatzen",
+     "x": 33,
+     "y": 82,
+     "r": 11,
+     "wort": {
+      "de": "die Erdbeeren",
+      "pt": "os morangos"
+     }
+    },
+    {
+     "ton": "schmatzen",
+     "x": 8,
+     "y": 79,
+     "r": 9,
+     "wort": {
+      "de": "die Banane",
+      "pt": "a banana"
+     }
+    },
+    {
+     "ton": "plopp",
+     "x": 62,
+     "y": 87,
+     "r": 8,
+     "wort": {
+      "de": "die Blaubeeren",
+      "pt": "os mirtilos"
+     }
+    },
+    {
+     "ton": "drache",
+     "x": 18,
+     "y": 72,
+     "r": 6,
+     "wort": {
+      "de": "das Dino-Glas",
+      "pt": "o copo de dinossauro"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "bringe",
+    "frage": {
+     "de": "Gib die Erdbeere in die Schüssel!",
+     "pt": "Coloque o morango na tigela!"
+    },
+    "ding": "🍓",
+    "x": 49,
+    "y": 68,
+    "r": 15,
+    "ton": "plopp"
+   }
+  },
+  {
+   "bild": "08.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Wir lassen Mama auftanken",
+    "pt": "Deixamos a mamãe recarregar as energias"
+   },
+   "text": {
+    "de": "Leise gehen Papa und Lio zu Mama. Sie bringen ihr etwas Schönes und lassen sie weiter ausruhen. Mama freut sich sehr. So kann sie neue Energie bekommen.",
+    "pt": "Bem devagarinho, o papai e o Lio vão até a mamãe. Eles trazem algo bonito para ela e a deixam descansar mais um pouco. A mamãe fica muito feliz. Assim, ela pode recuperar as energias."
+   },
+   "stimmung": "herzen",
+   "punkte": [
+    {
+     "ton": "herz",
+     "x": 50,
+     "y": 61,
+     "r": 9,
+     "wort": {
+      "de": "das Bild für Mama",
+      "pt": "o desenho para a mamãe"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 26,
+     "y": 40,
+     "r": 12,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "klick",
+     "x": 41,
+     "y": 33,
+     "r": 8,
+     "wort": {
+      "de": "die Lampe",
+      "pt": "o abajur"
+     }
+    },
+    {
+     "ton": "zauber",
+     "x": 94,
+     "y": 37,
+     "r": 7,
+     "wort": {
+      "de": "die Blumen",
+      "pt": "as flores"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo ist das rote Herz?",
+     "pt": "Onde está o coração vermelho?"
+    },
+    "x": 50,
+    "y": 61,
+    "r": 12,
+    "ton": "herz"
+   }
+  },
+  {
+   "bild": "09.jpg",
+   "breite": 1600,
+   "hoehe": 1600,
+   "titel": {
+    "de": "Alle sind da",
+    "pt": "Todos estão aqui"
+   },
+   "text": {
+    "de": "Am Abend kuscheln alle zusammen. Mama ist wieder fit und Papa ist glücklich. Lio weiß jetzt: Mama darf sich ausruhen – und Papa ist auch da. Das fühlt sich richtig gut an.",
+    "pt": "À noite, todo mundo se aconchega junto. A mamãe está de novo cheia de energia e o papai está feliz. Agora o Lio sabe: a mamãe pode descansar — e o papai também está aqui. Isso é muito gostoso."
+   },
+   "stimmung": "sterne",
+   "punkte": [
+    {
+     "ton": "schnarchen",
+     "x": 68,
+     "y": 65,
+     "r": 9,
+     "wort": {
+      "de": "der Teddy",
+      "pt": "o ursinho"
+     }
+    },
+    {
+     "ton": "stern",
+     "x": 84,
+     "y": 28,
+     "r": 7,
+     "wort": {
+      "de": "der Stern",
+      "pt": "a estrela"
+     }
+    },
+    {
+     "ton": "lachen",
+     "x": 56,
+     "y": 51,
+     "r": 10,
+     "wort": {
+      "de": "Lio",
+      "pt": "Lio"
+     }
+    },
+    {
+     "ton": "kuss",
+     "x": 37,
+     "y": 36,
+     "r": 11,
+     "wort": {
+      "de": "Mama",
+      "pt": "a mamãe"
+     }
+    },
+    {
+     "ton": "hm",
+     "x": 65,
+     "y": 22,
+     "r": 11,
+     "wort": {
+      "de": "Papa",
+      "pt": "o papai"
+     }
+    }
+   ],
+   "spiel": {
+    "art": "finde",
+    "frage": {
+     "de": "Wo leuchtet der Stern?",
+     "pt": "Onde brilha a estrela?"
+    },
+    "x": 84,
+    "y": 28,
+    "r": 11,
+    "ton": "stern"
+   }
+  }
+ ]
+}

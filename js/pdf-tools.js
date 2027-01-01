@@ -1,7 +1,7 @@
 /* PDF.js-Werkzeuge: Laden, Layout erkennen, Seiten 1:1 rendern.
    Wird vom Adminbereich (Hochladen) und vom Leser (Fallback ohne
    vorgerenderte Seitenbilder) verwendet. */
-import { loadScript } from "./util.js";
+import { ladeSkript as loadScript } from "./hilfe.js";
 
 const BASE = new URL(".", document.baseURI);
 const PDFJS_SRC = "vendor/pdfjs/pdf.min.js";
