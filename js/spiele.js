@@ -6,15 +6,15 @@
    bringe      – Gegenstand zum Ziel ziehen (Antippen des Ziels geht auch)  */
 import { el, tx, SYMBOL } from "./hilfe.js";
 import { spiele } from "./klang.js";
-import { sprich, still } from "./stimme.js";
+import { sprich } from "./stimme.js";
 
 export function baueSpiel(sp, a, leser) {
   const s = leser.sprache;
   const frage = tx(sp.frage, s);
   const spiel = { fertig: false, faengt: false, n: 0 };
-  const knopf = el("button", { class: "frage", type: "button", onclick: () => spiel.frageVor() }, [el("span", { class: "fsymbol", svg: SYMBOL.hand }), el("span", { text: frage })]);
+  const knopf = el("button", { class: "frage", type: "button", onclick: () => spiel.zeigeFrage() }, [el("span", { class: "fsymbol", svg: SYMBOL.hand }), el("span", { text: frage })]);
   a.frage.append(knopf);
-  spiel.frageVor = () => { still(); sprich(frage, s); knopf.classList.remove("ruft"); void knopf.offsetWidth; knopf.classList.add("ruft"); setTimeout(() => spiel.hinweis(), 600); };
+  spiel.zeigeFrage = () => { spiele("_tippen"); knopf.classList.remove("ruft"); void knopf.offsetWidth; knopf.classList.add("ruft"); setTimeout(() => spiel.hinweis(), 600); };
   const fertig = (x, y) => {
     spiel.fertig = true;
     spiel.faengt = false;
@@ -26,7 +26,7 @@ export function baueSpiel(sp, a, leser) {
     const z = el("div", { class: "zahl", text: String(n), style: { left: x + "px", top: y + "px" } });
     z.addEventListener("animationend", () => z.remove());
     a.ebene.append(z);
-    if (leser.einstellung.worte && !leser.liest) sprich(leser.zahl(n), s);
+    if (leser.einstellung.worte) sprich(leser.zahl(n), s);
   };
   const ziel = (z) => ({ x: z[0], y: z[1], r: sp.r || 10 });
   const ART = {

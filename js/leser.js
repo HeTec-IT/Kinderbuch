@@ -1,8 +1,8 @@
 /* Der Erlebnis-Leser: eine Szene = ein großes lebendiges Bild + ein Zettel mit dem Text. */
-import { el, tx, schlaf, klemme, wahl, SYMBOL, FLAGGE, halteKnopf } from "./hilfe.js";
-import { bildAdresse, gibFrei, punkteVon, spielVon, aendereBuch, stimmenVon } from "./daten.js";
+import { el, tx, klemme, wahl, SYMBOL, FLAGGE, halteKnopf } from "./hilfe.js";
+import { bildAdresse, gibFrei, punkteVon, spielVon, aendereBuch } from "./daten.js";
 import { spiele } from "./klang.js";
-import { sprich, spieleAufnahme, still, zahlwort } from "./stimme.js";
+import { sprich, still, zahlwort } from "./stimme.js";
 import { Teilchen } from "./teilchen.js";
 import { baueSpiel } from "./spiele.js";
 import { Blatt, klappGroesse } from "./blaettern.js";
@@ -12,8 +12,8 @@ const BEWEGT = { donner: "zittert", sirene: "wackelt", hubschrauber: "schwebt", 
 const FLIEGT = { kuss: "herzen", herz: "herzen", schnurren: "herzen", zauber: "sterne", stern: "sterne", tada: "konfetti", hurra: "konfetti", klatschen: "sterne", xylophon: "noten", melodie: "noten", spieluhr: "noten", glocke: "noten", vogel: "noten", wasser: "tropfen", platsch: "tropfen", regen: "tropfen", spuelung: "tropfen", plumps: "tropfen", blasen: "blasen", feuer: "funken", alarm: "funken", rakete: "funken", donner: "funken", pups: "rauch" };
 const LOB = { de: ["Super!", "Toll gemacht!", "Prima!", "Genau!", "Klasse!", "Juhu!"], pt: ["Muito bem!", "Isso!", "Que legal!", "Parabéns!", "Oba!"] };
 const WORT = {
-  de: { vor: "Vorlesen lassen", selbst: "Selber lesen", nochmal: "Nochmal", welt: "In meine Welt", ende: "Ende", tipp: "Tippe auf das Ei!" },
-  pt: { vor: "Ouvir a história", selbst: "Ler juntos", nochmal: "De novo", welt: "Para o meu mundo", ende: "Fim", tipp: "Toque no ovo!" }
+  de: { los: "Los geht’s", nochmal: "Nochmal", welt: "In meine Welt", ende: "Ende", tipp: "Tippe auf das Ei!" },
+  pt: { los: "Vamos lá", nochmal: "De novo", welt: "Para o meu mundo", ende: "Fim", tipp: "Toque no ovo!" }
 };
 const TIERE = {
   fuchs: ["ein Fuchs", "uma raposa", "fuchs"], hase: ["ein Hase", "um coelho", "hase"], igel: ["ein Igel", "um ouriço", "igel"], eule: ["eine Eule", "uma coruja", "eule"],
@@ -52,10 +52,8 @@ export class Leser {
     this.eintrag = eintrag;
     this.offen = true;
     this.sprache = this.sprachen().includes(this.einstellung.sprache) ? this.einstellung.sprache : "de";
-    this.vorlesen = false;
     this.leereVorrat();
     this.urls = new Map();
-    this.aufnahmen = new Set((await stimmenVon(eintrag.id).catch(() => [])).map((k) => k[1] + k[2]));
     this.w.hidden = false;
     this.w.style.setProperty("--buchfarbe", eintrag.buch.farbe || "#2F7FB8");
     this.nr = -1;
@@ -138,7 +136,7 @@ export class Leser {
   }
 
   /** Die neue Seite liegt offen: alte weg, Leben an, Nachbarn vorbereiten. */
-  async ankunft(neu, m, blatt) {
+  ankunft(neu, m, blatt) {
     const alt = this.akt;
     this.vorrat.delete(neu.nr);
     this.akt = neu;
@@ -157,7 +155,6 @@ export class Leser {
     if (nr > (this.eintrag.weit || 0)) { this.eintrag.weit = nr; aendereBuch(this.eintrag.id, { weit: nr }).catch(() => {}); }
     neu.teilchen.stimmung(neu.daten.stimmung);
     this.planeHinweis(1500);
-    if (nr > 0 && this.vorlesen) { await schlaf(350); if (m === this.marke) this.lies(); }
   }
 
   /* ---------- Szene ---------- */
@@ -178,8 +175,8 @@ export class Leser {
     try {
       // winzig verkleinern und stufenweise vergrößern = weich verschwommen, ohne teuren Filter
       let c = img;
-      for (const b of [14, 42, 126, 320]) {
-        const n = el("canvas", { width: b, height: Math.max(6, Math.round(b / a.verh)) });
+      for (const b of [64, 16, 6, 12, 24, 48, 96, 192]) {
+        const n = el("canvas", { width: b, height: b });
         const x = n.getContext("2d");
         x.imageSmoothingQuality = "high";
         x.drawImage(c, 0, 0, n.width, n.height);
@@ -207,7 +204,6 @@ export class Leser {
   baueTitel(d, s, a) {
     const w = WORT[s];
     const ls = this.sprachen();
-    const start = (vor) => { this.vorlesen = vor; spiele("tada"); this.gehe(1); };
     a.textfeld = el("div", { class: "text" }, [
       el("h1", { text: tx(d.titel, s) }),
       tx(d.text, s) ? el("p", { text: tx(d.text, s) }) : null
@@ -217,44 +213,28 @@ export class Leser {
       el("div", { class: "fuss" }, [
         ls.length > 1 ? el("div", { class: "sprachen" }, ls.map((l) => el("button", {
           class: "flagge" + (l === s ? " an" : ""), type: "button", "aria-pressed": String(l === s), "aria-label": l === "de" ? "Deutsch" : "Português", svg: FLAGGE[l],
-          onclick: () => { if (l === this.sprache) return; this.sprache = l; this.leereVorrat(); this.einstellung.setze("sprache", l); spiele("_tippen"); this.zeige(0, 0).then(() => sprich(tx(d.titel, l), l)); }
+          onclick: () => { if (l === this.sprache) return; this.sprache = l; this.leereVorrat(); this.einstellung.setze("sprache", l); spiele("_tippen"); this.zeige(0, 0); }
         }))) : null,
-        el("button", { class: "breit tomate", type: "button", onclick: () => start(true) }, [el("span", { svg: SYMBOL.ton }), w.vor]),
-        el("button", { class: "breit weiss", type: "button", onclick: () => start(false) }, [el("span", { svg: SYMBOL.buch }), w.selbst])
+        el("button", { class: "breit tomate", type: "button", onclick: () => { spiele("tada"); this.gehe(1); } }, [el("span", { svg: SYMBOL.buch }), w.los])
       ])
     ]);
   }
 
   baueZettel(d, s, a) {
-    // Wörter einzeln, damit sie beim Vorlesen mitleuchten
-    a.worte = [];
-    let pos = 0;
-    const worte = (t) => {
-      const r = [];
-      for (const w of t.split(/(\s+)/)) {
-        if (w.trim()) { const sp = el("span", { text: w }); a.worte.push([pos, sp]); r.push(sp); } else r.push(w);
-        pos += w.length;
-      }
-      return r;
-    };
     const ti = tx(d.titel, s), te = tx(d.text, s), mi = tx(d.mitmachen, s);
-    const teile = [];
-    if (ti) { teile.push(el("h2", {}, worte(ti))); pos += 2; }
-    if (te && !d.textVersteckt) for (const p of te.split("\n")) { teile.push(el("p", {}, worte(p))); pos += 1; }
-    if (mi) teile.push(el("p", { class: "mitmachen" }, worte(mi)));
-    a.sprechtext = [ti ? ti + ". " : "", te ? te.replace(/\n/g, " ") + (mi ? " " : "") : "", mi].join("");
-    a.textfeld = el("div", { class: "text" }, teile);
-    const hatTon = a.sprechtext.trim() || this.aufnahmen.has(a.nr + s);
-    a.hoer = hatTon ? el("button", { class: "knopf gelb hoer", type: "button", "aria-label": "Vorlesen", svg: SYMBOL.ton, onclick: () => (this.liest ? (still(), this.fertigGelesen()) : this.lies()) }) : null;
+    a.textfeld = el("div", { class: "text" }, [
+      ti ? el("h2", { text: ti }) : null,
+      ...(te ? te.split("\n").map((p) => el("p", { text: p })) : []),
+      mi ? el("p", { class: "mitmachen", text: mi }) : null
+    ]);
     a.frage = el("div", { class: "frageplatz" });
     const anteil = a.nr / (this.szenen.length + 1);
-    return el("div", { class: "zettel" + (a.sprechtext.trim() && !d.textVersteckt ? "" : " ohne-text"), lang: s === "pt" ? "pt-BR" : "de" }, [
+    return el("div", { class: "zettel" + ((ti + te + mi).trim() ? "" : " ohne-text"), lang: s === "pt" ? "pt-BR" : "de" }, [
       a.textfeld,
       el("div", { class: "fuss" }, [
         a.frage,
         el("div", { class: "knoepfe" }, [
           el("button", { class: "knopf klein weiss", type: "button", "aria-label": "Zurück", svg: SYMBOL.zurueck, onclick: () => this.gehe(-1) }),
-          a.hoer,
           el("button", { class: "knopf gross gruen", type: "button", "aria-label": "Weiter", svg: SYMBOL.weiter, onclick: () => this.gehe(1) })
         ]),
         el("div", { class: "weg", "aria-hidden": "true" }, [
@@ -265,7 +245,8 @@ export class Leser {
     ]);
   }
 
-  /* ---------- Anordnung: Bild so groß wie möglich, Zettel nur so groß, wie der Text es braucht ---------- */
+  /* ---------- Anordnung: im Querformat immer links das Bild und rechts der Text, im Hochformat oben und unten.
+     Das Bild wird so groß wie möglich, der Zettel nur so groß, wie der Text es braucht. ---------- */
   ordne(a = this.akt) {
     if (!a) return;
     const W = this.rahmen.clientWidth, H = this.rahmen.clientHeight;
@@ -294,16 +275,15 @@ export class Leser {
     const seite = klemme(W * ((H < 520 ? 0.4 : 0.285) + (text ? zusatz : 0)), text ? 250 : 130, text ? W * 0.55 : 470);
     const unten = text ? klemme(H * ((W < 560 ? 0.42 : 0.27) + zusatz), 190, H * 0.6) : 150;
     const pass = (bw, bh) => Math.min(Math.max(bw / a.verh, bh), Math.min(bw / a.verh, bh) * ueber);
-    const h1 = pass(W - seite, H), h2 = pass(W, H - unten);
-    const fl = (h, bw, bh) => Math.min(h * a.verh, bw) * Math.min(h, bh);
-    const neben = W > H * 0.95 && fl(h1, W - seite, H) >= fl(h2, W, H - unten) * 0.9;
-    const h = neben ? h1 : h2, w = h * a.verh;
+    const neben = W > H;
+    const h = neben ? pass(W - seite, H) : pass(W, H - unten), w = h * a.verh;
     const feldW = neben ? W - seite : W, feldH = neben ? H : H - unten;
     const bw = Math.min(w, feldW), bh = Math.min(h, feldH);
     a.masse = { w, h, x: (bw - w) / 2, y: (bh - h) / 2, bw, bh };
     a.el.classList.toggle("neben", neben);
     a.el.classList.toggle("unten", !neben);
     a.el.classList.toggle("schwebt-frei", neben ? bh < H - 2 : bw < W - 2);
+    Object.assign(a.el.firstChild.style, { width: (neben ? bw : W) + "px", height: (neben ? H : bh) + "px" });
     Object.assign(a.bild.style, { left: (neben ? 0 : (W - bw) / 2) + "px", top: (neben ? (H - bh) / 2 : 0) + "px", width: bw + "px", height: bh + "px" });
     Object.assign(a.bild.firstChild.style, { left: a.masse.x + "px", top: a.masse.y + "px", width: w + "px", height: h + "px" });
     for (const k of ["left", "top", "width", "height"]) { a.schein.style[k] = a.bild.style[k]; a.schein.firstChild.style[k] = a.bild.firstChild.style[k]; }
@@ -421,7 +401,7 @@ export class Leser {
     const wort = tx(p.wort, this.sprache);
     if (wort && !leise) {
       this.wortblase(a, p, x, y, wort);
-      if (!this.liest && this.einstellung.worte) { clearTimeout(this.wt); this.wt = setTimeout(() => { if (this.akt === a && !this.liest) sprich(wort, this.sprache); }, 480); }
+      if (this.einstellung.worte) { clearTimeout(this.wt); this.wt = setTimeout(() => { if (this.akt === a) sprich(wort, this.sprache); }, 480); }
     }
     const i = a.punkte.indexOf(p);
     if (i >= 0 && !a.gefunden.has(i)) a.gefunden.add(i);
@@ -455,7 +435,7 @@ export class Leser {
     a.teilchen.stoss("konfetti", x, y, 46);
     const lob = wahl(LOB[this.sprache] || LOB.de);
     clearTimeout(this.wt);
-    if (!this.liest && this.einstellung.worte) setTimeout(() => { if (this.akt === a) sprich(lob, this.sprache, { hoehe: 1.2 }); }, 650);
+    if (this.einstellung.worte) setTimeout(() => { if (this.akt === a) sprich(lob, this.sprache, { hoehe: 1.2 }); }, 650);
   }
 
   /* ---------- Hinweise, wenn eine Weile nichts passiert ---------- */
@@ -467,7 +447,7 @@ export class Leser {
       if (this.akt !== a || !this.offen) return;
       const spielDran = a.spiel && !a.spiel.fertig && a.erst;
       a.erst = true;
-      if (spielDran) { if (!this.liest) a.spiel.hinweis(); }
+      if (spielDran) a.spiel.hinweis();
       else if (!(a.spiel && a.spiel.faengt)) a.punkte.forEach((p, i) => { if (!a.gefunden.has(i)) setTimeout(() => { if (this.akt === a) this.funkel(a, p); }, i * 300); });
       this.planeHinweis();
     }, ms);
@@ -478,40 +458,7 @@ export class Leser {
     n.addEventListener("animationend", () => n.remove());
     a.ebene.append(n);
   }
-  ruhe() { clearTimeout(this.ht); clearTimeout(this.wt); this.liest = false; if (this.akt && this.akt.teilchen) this.akt.teilchen.ende(); }
-
-  /* ---------- Vorlesen ---------- */
-  async lies() {
-    const a = this.akt, s = this.sprache;
-    if (!a || !a.zettel) return;
-    this.liest = true;
-    clearTimeout(this.wt);
-    a.zettel.classList.add("liest");
-    if (a.hoer) a.hoer.innerHTML = SYMBOL.stopp;
-    const mark = (pos) => {
-      if (this.akt !== a) return;
-      let n = null;
-      for (const [p, sp] of a.worte) { if (p <= pos) n = sp; else break; }
-      a.textfeld.querySelectorAll(".jetzt").forEach((x) => x.classList.remove("jetzt"));
-      if (n) { n.classList.add("jetzt"); if (a.textfeld.classList.contains("rollt")) n.scrollIntoView({ block: "center", behavior: "smooth" }); }
-    };
-    const m = this.marke;
-    const auf = this.aufnahmen.has(a.nr + s) && (await spieleAufnahme(this.eintrag.id, a.nr, s));
-    if (!auf && m === this.marke && this.liest) await sprich(a.sprechtext, s, { onWort: mark });
-    if (m === this.marke) {
-      const war = this.liest;
-      this.fertigGelesen();
-      if (war && a.spiel && !a.spiel.fertig && this.vorlesen) { await schlaf(300); if (m === this.marke) a.spiel.frageVor(); }
-    }
-  }
-  fertigGelesen() {
-    this.liest = false;
-    const a = this.akt;
-    if (!a || !a.textfeld) return;
-    a.zettel.classList.remove("liest");
-    a.textfeld.querySelectorAll(".jetzt").forEach((x) => x.classList.remove("jetzt"));
-    if (a.hoer) a.hoer.innerHTML = SYMBOL.ton;
-  }
+  ruhe() { clearTimeout(this.ht); clearTimeout(this.wt); if (this.akt && this.akt.teilchen) this.akt.teilchen.ende(); }
 
   /* ---------- Ende: das Ei schlüpft ---------- */
   baueEnde() {
@@ -536,12 +483,12 @@ export class Leser {
       sag.textContent = s === "pt" ? (neu ? `Olha só: ${wort}! Agora mora no seu mundo.` : `${wort[0].toUpperCase() + wort.slice(1)} está feliz em ver você!`) : (neu ? `Hurra, ${wort}! Ab jetzt wohnt ${/^eine /.test(wort) ? "sie" : /Schaf|Schwein/.test(wort) ? "es" : "er"} in deiner Welt.` : `${wort[0].toUpperCase() + wort.slice(1)} freut sich, dass du da bist!`);
       spiele(tierKlang(tier));
       a.teilchen.stoss("konfetti", ...mitte(), 70);
-      setTimeout(() => { spiele("tada"); sprich(sag.textContent, s); }, 900);
+      setTimeout(() => spiele("tada"), 900);
       knoepfe.hidden = false;
     };
     const bild = (k) => nest.replaceChildren(...(k === "tier" ? [el("img", { class: "unten", src: "img/ei-unten.webp", alt: "" }), el("img", { class: "tier", src: `img/tier-${tier}.webp`, alt: "" }), el("img", { class: "oben", src: "img/ei-oben.webp", alt: "" })] : [el("img", { class: "ei", src: `img/ei-${k}.webp`, alt: "" })]));
     if (schon) bild("tier"); else { bild(1); sag.textContent = w.tipp; }
-    a.beginne = () => setTimeout(() => { if (this.akt !== a) return; if (schon) da(false); else if (n === 0) sprich(w.tipp, s); }, 500);
+    a.beginne = () => setTimeout(() => { if (this.akt === a && schon) da(false); }, 500);
     nest.addEventListener("click", () => {
       if (nest.classList.contains("geschluepft")) { spiele(tierKlang(tier)); a.teilchen.stoss("herzen", ...mitte(), 10); nest.classList.remove("freut"); void nest.offsetWidth; nest.classList.add("freut"); return; }
       n++;

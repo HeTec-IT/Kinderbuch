@@ -1,6 +1,6 @@
 # Unsere Bücherwelt
 
-Ein Erlebnisbuch für kleine Kinder: eine Papierwelt zum Schieben, Bücher zum Antippen, Zuhören und Mitmachen.
+Ein Erlebnisbuch für kleine Kinder: eine Papierwelt zum Schieben, Bücher zum Vorlesen, Antippen und Mitmachen.
 Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf dem Gerät.
 
 ## Für Eltern
@@ -8,8 +8,8 @@ Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf 
 - **Elternbereich:** oben rechts das Schloss gedrückt halten, kleine Rechenaufgabe lösen.
 - **Neues Buch:** „Neues Buch“ → Auftrag für ChatGPT kopieren → in ChatGPT einfügen → ZIP-Datei herunterladen → „Datei auswählen“.
   Einzelne Bilder plus Text oder eine PDF gehen auch.
-- **Eigene Stimme:** Buch antippen → „Stimme, Texte und Tipp-Punkte“ → „Aufnehmen“. Die Aufnahme ersetzt die Computerstimme.
-- **Tipp-Punkte:** im selben Bildschirm ins Bild tippen, Geräusch und Wort wählen, mit dem Finger verschieben.
+- **Ansicht:** im Querformat immer links das Bild und rechts der Text, im Hochformat oben das Bild und unten der Text.
+- **Tipp-Punkte:** Buch antippen → „Texte und Tipp-Punkte“, dann ins Bild tippen, Geräusch und Wort wählen, mit dem Finger verschieben.
 - **Sichern:** „Sichern und Einstellungen“ → „Alles sichern“. Sicherungen der früheren App lassen sich ebenfalls zurückholen.
 - **Aus dem Buch heraus:** Haus-Knopf oben links gedrückt halten.
 
@@ -26,11 +26,11 @@ Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf 
 | --- | --- |
 | `js/app.js` | Start, Einstellungen, Schutz vor versehentlichem Verlassen |
 | `js/welt.js` | Startwelt mit Tag und Nacht |
-| `js/leser.js` | Szene anzeigen, Tipp-Punkte, Vorlesen, Ei am Ende |
+| `js/leser.js` | Szene anzeigen, Tipp-Punkte, Ei am Ende |
 | `js/blaettern.js` | Umblättern wie eine echte Buchseite |
 | `js/spiele.js` | Mitmach-Spiele |
 | `js/klang.js` | alle Geräusche, live erzeugt |
-| `js/stimme.js` | Aufnahme oder Computerstimme |
+| `js/stimme.js` | einzelne Wörter und Lob sprechen (abschaltbar) |
 | `js/teilchen.js` | Sterne, Regen, Konfetti … |
 | `js/eltern.js`, `js/import.js`, `js/auftrag.js` | Elternbereich, Import und Sicherung, Auftrag für ChatGPT |
 | `js/daten.js` | Speicher auf dem Gerät (IndexedDB) |

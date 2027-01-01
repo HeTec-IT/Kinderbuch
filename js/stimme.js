@@ -1,6 +1,4 @@
-/* Vorlesen: zuerst Papas/Mamas Aufnahme, sonst die Stimme des Geräts. */
-import { holeStimme } from "./daten.js";
-import { spielePuffer } from "./klang.js";
+/* Einzelne Wörter, Zahlen und Lob mit der Stimme des Geräts. Die Geschichte selbst liest die App nicht vor. */
 
 const LANG = { de: "de-DE", pt: "pt-BR" };
 let laeuft = null;      // { stopp }
@@ -25,8 +23,8 @@ export function still() {
 }
 export const spricht = () => !!laeuft;
 
-/** Text sprechen. onWort(Zeichenposition) für das Mitmarkieren. Promise endet, wenn fertig/abgebrochen. */
-export function sprich(text, sprache = "de", { onWort, hoehe = 1.06 } = {}) {
+/** Wort sprechen. Promise endet, wenn fertig/abgebrochen. */
+export function sprich(text, sprache = "de", { hoehe = 1.06 } = {}) {
   still();
   if (!kannSprechen() || !text || lauter === 0) return Promise.resolve(false);
   return new Promise((ok) => {
@@ -41,39 +39,10 @@ export function sprich(text, sprache = "de", { onWort, hoehe = 1.06 } = {}) {
     const ende = (erg) => { if (fertig) return; fertig = true; clearTimeout(wache); if (laeuft && laeuft.u === u) laeuft = null; ok(erg); };
     // Sicherheitsnetz: manche Geräte melden das Ende nicht
     const wache = setTimeout(() => ende(false), 4000 + text.length * 130);
-    if (onWort) u.onboundary = (e) => { if (!e.name || e.name === "word") onWort(e.charIndex); };
     u.onend = () => ende(true);
     u.onerror = () => ende(false);
     laeuft = { u, stopp: () => ende(false) };
     speechSynthesis.speak(u);
-  });
-}
-
-/** Aufnahme abspielen, falls vorhanden. Gibt false zurück, wenn es keine gibt. */
-export async function spieleAufnahme(id, szene, sprache) {
-  const blob = await holeStimme(id, szene, sprache).catch(() => null);
-  if (!blob) return false;
-  still();
-  const marke = {};
-  laeuft = { marke, stopp: () => {} };
-  const p = await spielePuffer(await blob.arrayBuffer()).catch(() => null);
-  if (!laeuft || laeuft.marke !== marke) { if (p) p.stopp(); return true; }   // inzwischen weitergeblättert
-  if (p) {
-    laeuft = { marke, stopp: p.stopp };
-    await p.ende;
-    if (laeuft && laeuft.marke === marke) laeuft = null;
-    return true;
-  }
-  // Ersatz, falls das Gerät das Format nicht direkt lesen kann
-  const url = URL.createObjectURL(blob);
-  const a = new Audio(url);
-  a.volume = lauter;
-  return new Promise((ok) => {
-    const ende = () => { a.pause(); URL.revokeObjectURL(url); if (laeuft && laeuft.a === a) laeuft = null; ok(true); };
-    laeuft = { a, stopp: ende };
-    a.onended = ende;
-    a.onerror = ende;
-    a.play().catch(ende);
   });
 }
 

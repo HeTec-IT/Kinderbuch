@@ -127,7 +127,7 @@ img { display: block; -webkit-user-drag: none; }
 .b-glanz, .b-tiefe { position: absolute; left: 0; top: 0; width: 100px; height: var(--S); transform-origin: 0 50%; will-change: transform, opacity; pointer-events: none; }
 .b-glanz { background: linear-gradient(90deg, rgba(48, 36, 70, .38), rgba(48, 36, 70, .16) 7%, rgba(255, 255, 255, .9) 24%, rgba(255, 255, 255, 0) 44%, rgba(48, 36, 70, .13) 72%, rgba(48, 36, 70, 0)); }
 .b-tiefe { background: linear-gradient(90deg, rgba(16, 12, 44, .55), rgba(16, 12, 44, .2) 35%, transparent); }
-.grund { position: absolute; inset: 0; background: var(--bild) center/cover; }
+.grund { position: absolute; left: 0; top: 0; background: var(--bild) center/100% 100%; }
 .bild { position: absolute; overflow: hidden; touch-action: none; }
 .bild > img { position: absolute; max-width: none; pointer-events: none; }
 .schwebt-frei .bild { box-shadow: 0 14px 40px rgba(22, 32, 74, .5); }
@@ -155,8 +155,6 @@ img { display: block; -webkit-user-drag: none; }
 .text p { margin: 0 0 .55em; text-wrap: pretty; }
 .text p:last-child { margin-bottom: 0; }
 .mitmachen { font-weight: 700; }
-.text span { border-radius: .3em; transition: background .12s; }
-.text .jetzt { background: var(--dotter); box-shadow: 0 0 0 .14em var(--dotter); }
 .fuss { flex: none; display: flex; flex-direction: column; gap: 10px; }
 .knoepfe { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 5px; }
 .frage { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: var(--dotter); border-radius: 18px 22px 16px 24px; padding: 9px 14px 8px 10px; font: 700 clamp(16px, 2.35vmin, 22px)/1.16 var(--titel); box-shadow: 0 4px 0 #C9930A; transition: background .3s, color .3s; }
@@ -272,6 +270,14 @@ img { display: block; -webkit-user-drag: none; }
   .fuss { gap: 6px; } .weg { height: 28px; } .wegei { height: 27px; } .schnecke { width: 34px; }
   .breit { min-height: 46px; font-size: 17px; } .flagge { width: 48px; }
   .titelseite .fuss { gap: 8px; }
+  /* Handy quer: Pfeile und Frage in einer Reihe, damit mehr Platz für den Text bleibt */
+  .neben .zettel:not(.ohne-text) .fuss:has(.knoepfe) { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 6px 12px; }
+  .neben .zettel:not(.ohne-text) .knoepfe { display: contents; }
+  .neben .zettel:not(.ohne-text) .knoepfe > * { grid-row: 1; }
+  .neben .zettel:not(.ohne-text) .gruen { grid-column: 3; }
+  .neben .zettel:not(.ohne-text) .frageplatz { grid-column: 2; grid-row: 1; }
+  .neben .zettel:not(.ohne-text) .weg { grid-column: 1 / -1; grid-row: 2; height: 24px; }
+  .frage { font-size: 15px; padding-block: 7px 6px; }
 }
 @media (max-width: 560px) {
   .knopf.gross { --g: 72px; } .knopf.gelb { --g: 60px; } .knopf.klein { --g: 50px; }
@@ -356,7 +362,4 @@ img { display: block; -webkit-user-drag: none; }
 .klangwahl .feld { flex: 1; }
 .klangwahl .knopf { --g: 48px; margin-bottom: 4px; }
 .lesetext { background: #fff; border-radius: 16px; padding: 16px 18px; font-size: 21px; line-height: 1.5; display: grid; gap: 8px; margin-bottom: 12px; }
-.aufnahme { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 24px; }
-.aufnahme > b { font-size: 24px; min-width: 2.6em; }
-.laeuft { width: 20px; height: 20px; border-radius: 50%; background: var(--tomate); animation: atmen 1s infinite; }
 @media (max-width: 760px) { .szeneraster { grid-template-columns: 1fr; } .bkopf { grid-template-columns: 110px 1fr; gap: 14px; } .ekopf h1 { font-size: 22px; } }

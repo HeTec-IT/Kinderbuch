@@ -6,7 +6,6 @@
               punkte = { [Szene]: [...] }, spiele = { [Szene]: {...} }
               von den Eltern gesetzte Tipp-Punkte und Spiel-Ziele (überstehen Updates)
      bilder   { id, datei, blob }
-     stimmen  { id, szene, sprache, blob }     Papas/Mamas Aufnahmen
      meta     { key, value }                   Einstellungen */
 
 const DB = "erlebnisbuch";
@@ -25,7 +24,6 @@ function oeffne() {
       // Neue Versionen ergänzen hier nur – nie löschen.
       if (!db.objectStoreNames.contains("buecher")) db.createObjectStore("buecher", { keyPath: "id" });
       if (!db.objectStoreNames.contains("bilder")) db.createObjectStore("bilder", { keyPath: ["id", "datei"] });
-      if (!db.objectStoreNames.contains("stimmen")) db.createObjectStore("stimmen", { keyPath: ["id", "szene", "sprache"] });
       if (!db.objectStoreNames.contains("meta")) db.createObjectStore("meta", { keyPath: "key" });
     };
     r.onsuccess = () => {
@@ -77,9 +75,8 @@ export async function aendereBuch(id, neu) {
 }
 
 export async function loescheBuch(id) {
-  await lauf(["buecher", "bilder", "stimmen"], "readwrite", (tx) => {
+  await lauf(["buecher", "bilder"], "readwrite", (tx) => {
     tx.objectStore("bilder").delete(bereich(id));
-    tx.objectStore("stimmen").delete(bereich(id));
     tx.objectStore("buecher").delete(id);
   });
 }
@@ -99,13 +96,6 @@ export async function bildAdresse(eintrag, datei) {
   return eintrag.ordner ? REPO + eintrag.ordner + "/" + datei : "";
 }
 export const gibFrei = (u) => { if (u && u.startsWith("blob:")) URL.revokeObjectURL(u); };
-
-/* ---------- Stimmen ---------- */
-
-export const speichereStimme = (id, szene, sprache, blob) => schreib("stimmen", { id, szene, sprache, blob });
-export async function holeStimme(id, szene, sprache) { const r = await lies("stimmen", [id, szene, sprache]); return r ? r.blob : null; }
-export const loescheStimme = (id, szene, sprache) => lauf(["stimmen"], "readwrite", (tx) => { tx.objectStore("stimmen").delete([id, szene, sprache]); });
-export const stimmenVon = async (id) => (await lauf(["stimmen"], "readonly", (tx) => tx.objectStore("stimmen").getAllKeys(bereich(id)))) || [];
 
 /* ---------- Einstellungen ---------- */
 
@@ -261,8 +251,8 @@ export const spielVon = (e, szene) => (e.spiele && e.spiele[szene]) || (szene ? 
 
 export async function speicherInfo() {
   let bytes = 0;
-  await lauf(["bilder", "stimmen"], "readonly", (tx) => {
-    for (const s of ["bilder", "stimmen"]) tx.objectStore(s).openCursor().onsuccess = (e) => { const c = e.target.result; if (c) { bytes += c.value.blob ? c.value.blob.size : 0; c.continue(); } };
+  await lauf(["bilder"], "readonly", (tx) => {
+    tx.objectStore("bilder").openCursor().onsuccess = (e) => { const c = e.target.result; if (c) { bytes += c.value.blob ? c.value.blob.size : 0; c.continue(); } };
   });
   return bytes;
 }

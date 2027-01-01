@@ -3,7 +3,7 @@ import { readZip, buildZip } from "./zip.js";
 import { KLAENGE, KLANG_LISTE } from "./klang.js";
 import { STIMMUNGEN } from "./teilchen.js";
 import { DECKEN_LISTE } from "./spiele.js";
-import { alleBuecher, holeBuch, speichereBuch, speichereBild, holeBild, bildNamen, zusammen, alsErlebnisbuch, loescheBuch, stimmenVon, holeStimme, speichereStimme, aendereBuch, wert, setzeWert } from "./daten.js";
+import { alleBuecher, holeBuch, speichereBuch, speichereBild, holeBild, bildNamen, zusammen, alsErlebnisbuch, loescheBuch, aendereBuch, wert, setzeWert } from "./daten.js";
 
 /** Fehler mit Text, den man versteht. */
 export class Klartext extends Error {}
@@ -146,18 +146,14 @@ export async function ausPdf(datei, titel, onStand = () => {}) {
   const info = await analyzePdf(doc, "single");
   const id = neueId();
   const seiten = new Map();
-  const texte = [];
   for (let i = 0; i < info.pages.length; i++) {
     onStand(`Seite ${i + 1} von ${info.pages.length} …`);
     const c = await renderDescriptor(doc, info.pages[i], { longSide: 1800 });
     seiten.set(i, await canvasToBlob(c, "image/jpeg", 0.88));
     releaseCanvas(c);
-    try { const t = await (await doc.getPage(i + 1)).getTextContent(); texte.push(t.items.map((x) => x.str).join(" ").replace(/\s+/g, " ").trim()); } catch (_) { texte.push(""); }
   }
   const e = await alsErlebnisbuch({ id, titel: titel || datei.name.replace(/\.pdf$/i, ""), seiten: info.pages.length }, async (i) => seiten.get(i));
   if (!e) throw new Klartext("In der PDF sind keine Seiten.");
-  // Text steht schon im Bild: nicht doppelt zeigen, aber vorlesen können
-  e.buch.szenen.forEach((s, i) => { const t = texte[info.pages.length > 1 ? i + 1 : i]; if (t && t.length > 12) { s.text = { de: t }; s.textVersteckt = true; } });
   await speichereBuch(e);
   return e;
 }
@@ -169,8 +165,6 @@ export async function sichere(onStand = () => {}) {
     const e = { ...b };
     if (b.quelle === "eigen") for (const [, d] of (await bildNamen(b.id)) || []) teile.push({ name: `bilder/${b.id}/${d}`, data: await holeBild(b.id, d) });
     else delete e.buch;
-    e.stimmen = [];
-    for (const [, sz, sp] of await stimmenVon(b.id)) { const bl = await holeStimme(b.id, sz, sp); const n = `stimmen/${b.id}/${sz}_${sp}`; e.stimmen.push({ szene: sz, sprache: sp, datei: n, typ: bl.type }); teile.push({ name: n, data: bl }); }
     buecher.push(e);
   }
   const meta = { format: "erlebnisbuch-sicherung-1", am: new Date().toISOString(), buecher, geloescht: await wert("geloescht", []) };
@@ -195,7 +189,7 @@ export async function stelleHer({ art, z }, onStand = () => {}) {
   for (const b of m.buecher) {
     if (typeof b.id !== "string") continue;
     const da = await holeBuch(b.id);
-    const { stimmen = [], ...e } = b;
+    const { stimmen, ...e } = b;      // Aufnahmen aus früheren Sicherungen gibt es nicht mehr
     if (b.quelle === "eigen") {
       if (!b.buch) continue;
       onStand(`„${(b.buch.titel && b.buch.titel.de) || "Buch"}“ …`);
@@ -203,7 +197,6 @@ export async function stelleHer({ art, z }, onStand = () => {}) {
       await speichereBuch(e);
     } else if (da) await aendereBuch(b.id, { fertig: !!e.fertig, weit: e.weit || 0, tier: e.tier || da.tier, punkte: e.punkte || {}, spiele: e.spiele || {}, aktiv: e.aktiv !== false, reihe: e.reihe });
     else continue;
-    for (const s of stimmen) await speichereStimme(b.id, s.szene, s.sprache, await z.getBlob(s.datei, s.typ || "audio/mp4"));
     n++;
   }
   if (Array.isArray(m.geloescht)) await setzeWert("geloescht", m.geloescht);

@@ -13,32 +13,15 @@ export function starteAudio() {
   const AC = window.AudioContext || window.webkitAudioContext;
   if (!AC) return;
   if (!ctx) {
-    tonSitzung("playback");
+    tonSitzung();
     ctx = new AC();
     baueMaster(ctx);
   }
   if (ctx.state !== "running") ctx.resume().catch(() => {});
 }
 
-/** iPad: "playback" = Ton auch im Stumm-Modus, "play-and-record" = nötig fürs Mikrofon. */
-export function tonSitzung(art) { try { if (navigator.audioSession) navigator.audioSession.type = art; } catch (_) { /* nur neuere Geräte */ } }
-
-/** Sprachaufnahme abspielen. Liefert { ende: Promise, stopp() } oder null, wenn das Format nicht geht. */
-export async function spielePuffer(daten) {
-  starteAudio();
-  if (!ctx) return null;
-  const b = await new Promise((ok) => { const p = ctx.decodeAudioData(daten, ok, () => ok(null)); if (p && p.catch) p.catch(() => ok(null)); });
-  if (!b) return null;
-  const q = ctx.createBufferSource(), g = ctx.createGain();
-  g.gain.value = 1.3;
-  q.buffer = b;
-  q.connect(g).connect(master);
-  let fertig;
-  const ende = new Promise((ok) => { fertig = ok; });
-  q.onended = () => fertig();
-  q.start();
-  return { ende, stopp: () => { try { q.stop(); } catch (_) { /* schon aus */ } fertig(); } };
-}
+/** iPad: Ton auch im Stumm-Modus */
+function tonSitzung() { try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (_) { /* nur neuere Geräte */ } }
 
 function baueMaster(c) {
   const begrenzer = c.createDynamicsCompressor();

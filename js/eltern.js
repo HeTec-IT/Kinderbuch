@@ -1,7 +1,7 @@
-/* Elternbereich: Bücher verwalten, ChatGPT-Bücher einfügen, Stimme aufnehmen, Tipp-Punkte setzen, sichern. */
+/* Elternbereich: Bücher verwalten, ChatGPT-Bücher einfügen, Texte und Tipp-Punkte setzen, sichern. */
 import { el, tx, SYMBOL, FLAGGE, groesse, klemme } from "./hilfe.js";
-import { alleBuecher, holeBuch, aendereBuch, loescheBuch, speichereBuch, bildAdresse, gibFrei, punkteVon, spielVon, stimmenVon, speichereStimme, loescheStimme, holeStimme, speicherInfo, wert, setzeWert, gleicheAb, ladeBilder } from "./daten.js";
-import { KLAENGE, KLANG_LISTE, spiele, tonSitzung } from "./klang.js";
+import { alleBuecher, holeBuch, aendereBuch, loescheBuch, speichereBuch, bildAdresse, gibFrei, punkteVon, spielVon, speicherInfo, wert, setzeWert, gleicheAb, ladeBilder } from "./daten.js";
+import { KLAENGE, KLANG_LISTE, spiele } from "./klang.js";
 import { FIGUREN, baueAuftrag } from "./auftrag.js";
 import { Klartext, liesText, pruefeBuch, legeAn, sichte, ausPdf, sichere, stelleHer, gibDatei } from "./import.js";
 
@@ -18,8 +18,6 @@ export class Eltern {
   leere(...kinder) {
     this.urls.forEach(gibFrei);
     this.urls = [];
-    if (this.band) { this.band.getTracks().forEach((t) => t.stop()); this.band = null; tonSitzung("playback"); }
-    if (this.ton) { this.ton.pause(); this.ton = null; }
     this.w.replaceChildren(...kinder);
     this.w.scrollTop = 0;
     this.w.hidden = false;
@@ -60,8 +58,7 @@ export class Eltern {
     for (const b of buecher) {
       const u = await bildAdresse(b, b.buch.cover.bild);
       this.urls.push(u);
-      const st = (await stimmenVon(b.id)).length;
-      const info = [`${b.buch.szenen.length} Szenen`, st ? `${st} Aufnahmen` : "", b.fertig ? "schon gelesen" : ""].filter(Boolean).join(", ");
+      const info = [`${b.buch.szenen.length} Szenen`, b.fertig ? "schon gelesen" : ""].filter(Boolean).join(", ");
       liste.append(el("button", { class: "ebuch" + (b.aktiv === false ? " aus" : ""), type: "button", onclick: () => this.buch(b.id) }, [el("img", { src: u, alt: "" }), el("span", {}, [el("b", { text: tx(b.buch.titel, "de") }), el("small", { text: b.aktiv === false ? "ausgeblendet" : info })])]));
     }
   }
@@ -83,17 +80,17 @@ export class Eltern {
     };
     this.leere(this.kopf(tx(b.buch.titel, "de"), () => this.start()), el("div", { class: "einhalt" }, [
       el("div", { class: "bkopf" }, [el("img", { src: u, alt: "" }), el("div", {}, [feld("Titel", titel), el("label", { class: "schalter" }, [el("input", { type: "checkbox", checked: b.aktiv !== false, onchange: (e) => aendereBuch(id, { aktiv: e.target.checked }) }), "In der Welt zeigen"])])]),
-      el("div", { class: "reihe" }, [knopf("Stimme, Texte und Tipp-Punkte", () => this.szene(id, 1), "haupt", "mikro")]),
+      el("div", { class: "reihe" }, [knopf("Texte und Tipp-Punkte", () => this.szene(id, 1), "haupt", "hand")]),
       el("div", { class: "reihe" }, [knopf("Weiter nach vorn", () => schieb(-1), "", "zurueck"), knopf("Weiter nach hinten", () => schieb(1), "", "weiter")]),
       el("div", { class: "reihe" }, [
         knopf("Ei wieder schließen", async () => { await aendereBuch(id, { fertig: false, weit: 0 }); this.melde("Das Ei ist wieder zu. Beim nächsten Lesen schlüpft das Tier noch einmal."); }),
-        knopf(b.quelle === "eigen" ? "Buch löschen" : "Aus der App entfernen", () => sicher(b.quelle === "eigen" ? "Das Buch mit allen Bildern und Aufnahmen wird gelöscht. Das lässt sich nur mit einer Sicherung zurückholen." : "Das Buch verschwindet mit allen Aufnahmen. Unter „Sichern und Einstellungen“ kannst du es zurückholen, die Aufnahmen nicht.", "Ja, entfernen", async () => { if (b.quelle === "repo") { const g = await wert("geloescht", []); if (!g.includes(id)) await setzeWert("geloescht", [...g, id]); } await loescheBuch(id); this.start(); }), "rotrand")
+        knopf(b.quelle === "eigen" ? "Buch löschen" : "Aus der App entfernen", () => sicher(b.quelle === "eigen" ? "Das Buch mit allen Bildern wird gelöscht. Das lässt sich nur mit einer Sicherung zurückholen." : "Das Buch verschwindet aus der Welt. Unter „Sichern und Einstellungen“ kannst du es zurückholen.", "Ja, entfernen", async () => { if (b.quelle === "repo") { const g = await wert("geloescht", []); if (!g.includes(id)) await setzeWert("geloescht", [...g, id]); } await loescheBuch(id); this.start(); }), "rotrand")
       ])
     ]));
     this.urls.push(u);
   }
 
-  /* ---------- Szene: Stimme, Text, Tipp-Punkte ---------- */
+  /* ---------- Szene: Text und Tipp-Punkte ---------- */
   async szene(id, nr, sprache) {
     const b = await holeBuch(id);
     const n = b.buch.szenen.length;
@@ -102,17 +99,6 @@ export class Eltern {
     const s = sprache && sprachen.includes(sprache) ? sprache : sprachen.includes(this.e.sprache) ? this.e.sprache : "de";
     const u = await bildAdresse(b, d.bild);
     const eigen = b.quelle === "eigen";
-
-    /* Aufnahme */
-    const aufnahme = el("div", { class: "aufnahme" });
-    const zeigeAufnahme = async () => {
-      const da = await holeStimme(id, nr, s);
-      const geht = navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder;
-      aufnahme.replaceChildren(
-        geht ? knopf(da ? "Neu aufnehmen" : "Aufnehmen", () => this.nimmAuf(id, nr, s, aufnahme, zeigeAufnahme), "rot", "mikro") : el("p", { text: "Das Mikrofon ist hier nicht verfügbar. In der App auf dem iPad geht es." }),
-        ...(da ? [knopf("Anhören", () => { if (this.ton) this.ton.pause(); const a = URL.createObjectURL(da); this.urls.push(a); this.ton = new Audio(a); this.ton.play().catch(() => {}); }, "", "play"), knopf("Löschen", async () => { await loescheStimme(id, nr, s); zeigeAufnahme(); }, "text")] : []));
-    };
-    await zeigeAufnahme();
 
     /* Texte: bei eigenen Büchern änderbar */
     const textFeld = (sp) => {
@@ -174,8 +160,9 @@ export class Eltern {
       el("div", { class: "szeneraster" }, [
         el("section", {}, [el("h2", { text: "Tipp-Punkte" }), flaeche, detail]),
         el("section", {}, [
-          ...(nr ? [el("h2", { text: "Vorlesen mit deiner Stimme" }), el("div", { class: "lesetext", lang: s }, [tx(d.titel, s) ? el("b", { text: tx(d.titel, s) }) : null, ...tx(d.text, s).split("\n").map((t) => el("p", { text: t })), tx(d.mitmachen, s) ? el("p", { text: tx(d.mitmachen, s) }) : null]), aufnahme] : [el("p", { text: "Auf dem Titelbild gibt es nur Tipp-Punkte." })]),
-          ...(eigen && nr ? [el("h2", { text: "Text ändern" }), ...sprachen.map(textFeld)] : [])
+          ...(!nr ? [el("p", { text: "Auf dem Titelbild gibt es nur Tipp-Punkte." })]
+            : eigen ? [el("h2", { text: "Text ändern" }), ...sprachen.map(textFeld)]
+            : [el("h2", { text: "Text" }), el("div", { class: "lesetext", lang: s }, [tx(d.titel, s) ? el("b", { text: tx(d.titel, s) }) : null, ...tx(d.text, s).split("\n").map((t) => el("p", { text: t })), tx(d.mitmachen, s) ? el("p", { text: tx(d.mitmachen, s) }) : null])])
         ])
       ])
     ]));
@@ -185,30 +172,6 @@ export class Eltern {
     bl[1].disabled = nr >= n;
     male();
     zeigeDetail();
-  }
-
-  async nimmAuf(id, nr, s, kasten, danach) {
-    let st;
-    tonSitzung("play-and-record");
-    try { st = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true } }); } catch (_) { tonSitzung("playback"); return this.melde("Das Mikrofon ist gesperrt. Bitte in den Einstellungen des Geräts für diese App erlauben.", "fehler"); }
-    this.band = st;
-    const typ = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find((t) => MediaRecorder.isTypeSupported(t));
-    const r = new MediaRecorder(st, typ ? { mimeType: typ } : undefined);
-    const teile = [];
-    const uhr = el("b", { text: "0:00" });
-    const an = Date.now();
-    const takt = setInterval(() => { const q = Math.floor((Date.now() - an) / 1000); uhr.textContent = `${Math.floor(q / 60)}:${String(q % 60).padStart(2, "0")}`; if (q >= 180) r.stop(); }, 250);
-    r.ondataavailable = (e) => { if (e.data.size) teile.push(e.data); };
-    r.onstop = async () => {
-      clearInterval(takt);
-      st.getTracks().forEach((t) => t.stop());
-      this.band = null;
-      tonSitzung("playback");
-      if (teile.length) await speichereStimme(id, nr, s, new Blob(teile, { type: (r.mimeType || "audio/mp4").split(";")[0] }));
-      if (kasten.isConnected) danach();
-    };
-    r.start();
-    kasten.replaceChildren(el("span", { class: "laeuft" }), uhr, knopf("Fertig", () => r.stop(), "haupt", "ok"));
   }
 
   /* ---------- Neues Buch ---------- */
@@ -304,12 +267,12 @@ export class Eltern {
       el("section", { class: "karte" }, [
         el("h2", { text: "Einstellungen" }),
         feld("Lautstärke der App", laut),
-        el("label", { class: "schalter" }, [el("input", { type: "checkbox", checked: this.e.worte, onchange: (e) => this.e.setze("worte", e.target.checked) }), "Wörter und Lob laut sprechen"]),
+        el("label", { class: "schalter" }, [el("input", { type: "checkbox", checked: this.e.worte, onchange: (e) => this.e.setze("worte", e.target.checked) }), "Einzelne Wörter und Lob laut sprechen"]),
         feld("Sprache beim Öffnen", el("select", { id: "sprache", onchange: (e) => this.e.setze("sprache", e.target.value) }, [el("option", { value: "de", text: "Deutsch", selected: this.e.sprache === "de" }), el("option", { value: "pt", text: "Português", selected: this.e.sprache === "pt" })]))
       ]),
       el("section", { class: "karte" }, [
         el("h2", { text: "Sichern" }),
-        el("p", { text: "Alles liegt nur auf diesem Gerät. Eine Sicherung enthält deine eigenen Bücher, alle Aufnahmen und die geschlüpften Tiere." }),
+        el("p", { text: "Alles liegt nur auf diesem Gerät. Eine Sicherung enthält deine eigenen Bücher, deine Tipp-Punkte und die geschlüpften Tiere." }),
         el("div", { class: "reihe" }, [
           knopf("Alles sichern", () => this.versuche(async () => { const { blob, name } = await sichere((t) => this.melde(t)); this.melde(`Die Sicherung ist fertig (${groesse(blob.size)}).`, "gut"); this.w.querySelector(".meldung").append(" ", knopf("Speichern", () => gibDatei(blob, name), "haupt")); }), "haupt"),
           knopf("Sicherung zurückholen", () => datei.click()), datei

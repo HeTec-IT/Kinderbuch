@@ -72,7 +72,7 @@ REGELN FÜR buch.json
   - "reihenfolge": Dinge der Reihe nach antippen: "ziele": [[x, y], …] und r.
   - "wische": etwas wegwischen. Braucht "decke": schaum, matsch, mehl, rauch, nebel, schnee, dunkel oder gewitter. Dazu passend "ton".
   - "bringe": Gegenstand ans Ziel ziehen. Braucht "ding" (EIN Emoji, zum Beispiel 🍎) und das Ziel als x, y, r.
-  - "frage": kurzer Satz, den mein Sohn hört. ${pt ? "Auch hier de und pt." : ""}
+  - "frage": kurzer Satz, den ich meinem Sohn vorlese. ${pt ? "Auch hier de und pt." : ""}
 
 GENAU SO MUSS buch.json AUSSEHEN (Beispiel mit einer Szene):
 ${BEISPIEL}`;

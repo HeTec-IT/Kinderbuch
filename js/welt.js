@@ -98,8 +98,11 @@ export class Welt {
     e.addEventListener("click", () => {
       spiele("klopfen");
       this.neu(e, "wackelt");
-      const t = this.einstellung.sprache === "pt" ? "Tem alguém aí dentro! Leia o livro até o fim." : "Da ist jemand drin! Lies das Buch bis zum Ende.";
-      setTimeout(() => sprich(t, this.einstellung.sprache), 600);
+      e.parentNode.querySelectorAll(".wort").forEach((n) => n.remove());
+      const t = el("div", { class: "wort", role: "status", style: { left: e.offsetLeft + e.offsetWidth / 2 + "px", top: e.offsetTop - 4 + "px" } }, [el("b", { text: this.einstellung.sprache === "pt" ? "Tem alguém aí!" : "Da ist jemand drin!" }), el("i", { text: this.einstellung.sprache === "pt" ? "Leiam o livro até o fim." : "Lest das Buch bis zum Ende." })]);
+      e.parentNode.append(t);
+      setTimeout(() => t.classList.add("weg"), 2600);
+      setTimeout(() => t.remove(), 2950);
     });
     return e;
   }
