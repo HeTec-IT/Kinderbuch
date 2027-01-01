@@ -30,7 +30,6 @@ Läuft als App auf iPad, Tablet und Handy, auch ohne Internet. Alles bleibt auf 
 | `js/blaettern.js` | Umblättern wie eine echte Buchseite |
 | `js/spiele.js` | Mitmach-Spiele |
 | `js/klang.js` | alle Geräusche, live erzeugt |
-| `js/stimme.js` | einzelne Wörter und Lob sprechen (abschaltbar) |
 | `js/teilchen.js` | Sterne, Regen, Konfetti … |
 | `js/eltern.js`, `js/import.js`, `js/auftrag.js` | Elternbereich, Import und Sicherung, Auftrag für ChatGPT |
 | `js/daten.js` | Speicher auf dem Gerät (IndexedDB) |

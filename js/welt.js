@@ -2,7 +2,6 @@
 import { el, tx, klemme, wahl, SYMBOL, halteKnopf, schlaf } from "./hilfe.js";
 import { bildAdresse, gibFrei } from "./daten.js";
 import { spiele } from "./klang.js";
-import { sprich, still } from "./stimme.js";
 import { tierKlang, tierWort } from "./leser.js";
 
 /* Fenster im Ort (Mitte x/y, Radius) als Anteil von Breite/Höhe der Zeichnung 600×780 */
@@ -109,7 +108,7 @@ export class Welt {
   tier(b) {
     const t = b.tier || "dino";
     const e = el("button", { class: "tierchen", type: "button", "aria-label": tierWort(t, this.einstellung.sprache), style: { "--w": Math.random() * 4 + "s" } }, [el("img", { src: `img/tier-${t}.webp`, alt: "", draggable: false })]);
-    e.addEventListener("click", () => { spiele(tierKlang(t)); this.neu(e, "huepft"); if (this.einstellung.worte) setTimeout(() => sprich(tierWort(t, this.einstellung.sprache), this.einstellung.sprache), 750); });
+    e.addEventListener("click", () => { spiele(tierKlang(t)); this.neu(e, "huepft"); });
     return e;
   }
   neu(n, k) { n.classList.remove(k); void n.offsetWidth; n.classList.add(k); }
@@ -140,7 +139,6 @@ export class Welt {
     if (this.taucht) return;
     this.taucht = true;
     spiele("huiii");
-    still();
     const r = knopf.querySelector(".fenster").getBoundingClientRect(), q = this.w.getBoundingClientRect();
     const iris = el("div", { class: "iris", style: { "--x": r.left - q.left + r.width / 2 + "px", "--y": r.top - q.top + r.height / 2 + "px", "--r": r.width / 2 + "px", "--weit": Math.hypot(q.width, q.height) + "px" } }, [el("img", { src: url, alt: "", style: { objectPosition: (b.buch.cover.fokus || [50, 45]).map((v) => v + "%").join(" ") } })]);
     this.w.append(iris);

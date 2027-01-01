@@ -267,7 +267,6 @@ export class Eltern {
       el("section", { class: "karte" }, [
         el("h2", { text: "Einstellungen" }),
         feld("Lautstärke der App", laut),
-        el("label", { class: "schalter" }, [el("input", { type: "checkbox", checked: this.e.worte, onchange: (e) => this.e.setze("worte", e.target.checked) }), "Einzelne Wörter und Lob laut sprechen"]),
         feld("Sprache beim Öffnen", el("select", { id: "sprache", onchange: (e) => this.e.setze("sprache", e.target.value) }, [el("option", { value: "de", text: "Deutsch", selected: this.e.sprache === "de" }), el("option", { value: "pt", text: "Português", selected: this.e.sprache === "pt" })]))
       ]),
       el("section", { class: "karte" }, [

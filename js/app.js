@@ -2,7 +2,6 @@
 import { el } from "./hilfe.js";
 import { alleBuecher, aendereBuch, gleicheAb, ladeBilder, uebernimmAlte, wert, setzeWert, bleibDa } from "./daten.js";
 import { starteAudio, setzeLautstaerke } from "./klang.js";
-import { setzeStimmeLaut, still } from "./stimme.js";
 import { Leser, TIER_FOLGE } from "./leser.js";
 import { Welt } from "./welt.js";
 
@@ -10,10 +9,10 @@ const $ = (i) => document.getElementById(i);
 
 /* ---------- Einstellungen ---------- */
 const einstellung = {
-  sprache: "de", worte: true, laut: 0.8,
-  async lade() { for (const k of ["sprache", "worte", "laut"]) this[k] = await wert("e_" + k, this[k]).catch(() => this[k]); this.wende(); },
+  sprache: "de", laut: 0.8,
+  async lade() { for (const k of ["sprache", "laut"]) this[k] = await wert("e_" + k, this[k]).catch(() => this[k]); this.wende(); },
   setze(k, v) { this[k] = v; this.wende(); setzeWert("e_" + k, v).catch(() => {}); },
-  wende() { setzeLautstaerke(this.laut); setzeStimmeLaut(this.laut > 0 ? Math.min(1, this.laut + 0.2) : 0); }
+  wende() { setzeLautstaerke(this.laut); }
 };
 
 /* ---------- Kinderhände: kein Zoomen, kein Ziehen, kein Menü ---------- */
@@ -23,7 +22,6 @@ document.addEventListener("touchmove", (e) => { if (e.touches.length > 1 && e.ca
 document.addEventListener("contextmenu", (e) => { if (!imEltern(e)) e.preventDefault(); });
 document.addEventListener("dragstart", (e) => e.preventDefault());
 for (const t of ["pointerdown", "keydown"]) document.addEventListener(t, starteAudio, { capture: true });
-document.addEventListener("visibilitychange", () => { if (document.hidden) still(); });
 
 /* ---------- Zurück-Wischen führt nicht aus der App ---------- */
 let schutz = true, letzte = 0;

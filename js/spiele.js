@@ -6,7 +6,6 @@
    bringe      – Gegenstand zum Ziel ziehen (Antippen des Ziels geht auch)  */
 import { el, tx, SYMBOL } from "./hilfe.js";
 import { spiele } from "./klang.js";
-import { sprich } from "./stimme.js";
 
 export function baueSpiel(sp, a, leser) {
   const s = leser.sprache;
@@ -26,7 +25,6 @@ export function baueSpiel(sp, a, leser) {
     const z = el("div", { class: "zahl", text: String(n), style: { left: x + "px", top: y + "px" } });
     z.addEventListener("animationend", () => z.remove());
     a.ebene.append(z);
-    if (leser.einstellung.worte) sprich(leser.zahl(n), s);
   };
   const ziel = (z) => ({ x: z[0], y: z[1], r: sp.r || 10 });
   const ART = {

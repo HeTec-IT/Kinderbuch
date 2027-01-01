@@ -1,7 +1,7 @@
 /* Service Worker: hält die App selbst offline bereit. Die Bücher liegen in der Datenbank des Geräts
    (IndexedDB) und werden hier weder gespeichert noch gelöscht.
    Bei jeder Änderung an der App: VERSION erhöhen. Neue Dateien unten eintragen. */
-const VERSION = "3.2.2";
+const VERSION = "3.2.3";
 const LAGER = "buecherwelt-" + VERSION;
 const APP = [
   "./",
@@ -19,7 +19,6 @@ const APP = [
   "js/leser.js",
   "js/pdf-tools.js",
   "js/spiele.js",
-  "js/stimme.js",
   "js/teilchen.js",
   "js/welt.js",
   "js/zip.js",

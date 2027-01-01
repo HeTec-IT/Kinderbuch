@@ -1,8 +1,7 @@
 /* Der Erlebnis-Leser: eine Szene = ein großes lebendiges Bild + ein Zettel mit dem Text. */
-import { el, tx, klemme, wahl, SYMBOL, FLAGGE, halteKnopf } from "./hilfe.js";
+import { el, tx, klemme, SYMBOL, FLAGGE, halteKnopf } from "./hilfe.js";
 import { bildAdresse, gibFrei, punkteVon, spielVon, aendereBuch } from "./daten.js";
 import { spiele } from "./klang.js";
-import { sprich, still, zahlwort } from "./stimme.js";
 import { Teilchen } from "./teilchen.js";
 import { baueSpiel } from "./spiele.js";
 import { Blatt, klappGroesse } from "./blaettern.js";
@@ -10,7 +9,6 @@ import { Blatt, klappGroesse } from "./blaettern.js";
 /* Wie sich ein angetippter Gegenstand bewegt und was herausfliegt (je Klang) */
 const BEWEGT = { donner: "zittert", sirene: "wackelt", hubschrauber: "schwebt", herz: "pocht", lachen: "wackelt", schnarchen: "pocht", auto: "zittert", feuer: "zittert", hm: "nickt", oh: "nickt", plapper: "nickt", wind: "schwebt", flugzeug: "schwebt", huiii: "schwebt", biene: "schwebt", klick: "pocht", stern: "dreht", zauber: "dreht", klopfen: "zittert", schnurren: "zittert", pups: "zittert", glocke: "wackelt", tuer: "wackelt" };
 const FLIEGT = { kuss: "herzen", herz: "herzen", schnurren: "herzen", zauber: "sterne", stern: "sterne", tada: "konfetti", hurra: "konfetti", klatschen: "sterne", xylophon: "noten", melodie: "noten", spieluhr: "noten", glocke: "noten", vogel: "noten", wasser: "tropfen", platsch: "tropfen", regen: "tropfen", spuelung: "tropfen", plumps: "tropfen", blasen: "blasen", feuer: "funken", alarm: "funken", rakete: "funken", donner: "funken", pups: "rauch" };
-const LOB = { de: ["Super!", "Toll gemacht!", "Prima!", "Genau!", "Klasse!", "Juhu!"], pt: ["Muito bem!", "Isso!", "Que legal!", "Parabéns!", "Oba!"] };
 const WORT = {
   de: { los: "Los geht’s", nochmal: "Nochmal", welt: "In meine Welt", ende: "Ende", tipp: "Tippe auf das Ei!" },
   pt: { los: "Vamos lá", nochmal: "De novo", welt: "Para o meu mundo", ende: "Fim", tipp: "Toque no ovo!" }
@@ -64,7 +62,6 @@ export class Leser {
     if (!this.offen) return;
     this.offen = false;
     this.marke++;
-    still();
     this.ruhe();
     this.w.hidden = true;
     this.leereVorrat();
@@ -120,7 +117,6 @@ export class Leser {
   async zeige(nr, richtung) {
     const m = ++this.marke;
     this.sperre = true;
-    still();
     this.ruhe();
     const neu = await this.hole(nr);
     if (m !== this.marke || !this.offen || !neu) return;
@@ -360,7 +356,7 @@ export class Leser {
       const stand = d > 0 ? blatt.t : 1 - blatt.t, schwung = -d * tempo;
       const fertig = !abbruch && schwung > -0.3 && (stand > 0.35 || schwung > 0.3);
       const m = fertig ? ++this.marke : this.marke;
-      if (fertig) { still(); this.ruhe(); spiele("_blaettern"); }
+      if (fertig) { this.ruhe(); spiele("_blaettern"); }
       const ziel = fertig === d > 0 ? 1 : 0;
       await blatt.fahre(ziel, 220 + 480 * Math.abs(ziel - blatt.t), false);
       if (m !== this.marke || !this.offen) { blatt.ende(); return; }
@@ -399,10 +395,7 @@ export class Leser {
     a.teilchen.stoss(FLIEGT[p.ton] || "sterne", x, y, 14);
     this.huepf(a, p, BEWEGT[p.ton] || "huepft");
     const wort = tx(p.wort, this.sprache);
-    if (wort && !leise) {
-      this.wortblase(a, p, x, y, wort);
-      if (this.einstellung.worte) { clearTimeout(this.wt); this.wt = setTimeout(() => { if (this.akt === a) sprich(wort, this.sprache); }, 480); }
-    }
+    if (wort && !leise) this.wortblase(a, p, x, y, wort);
     const i = a.punkte.indexOf(p);
     if (i >= 0 && !a.gefunden.has(i)) a.gefunden.add(i);
   }
@@ -433,9 +426,6 @@ export class Leser {
   geschafft(a, x, y) {
     spiele("_geschafft");
     a.teilchen.stoss("konfetti", x, y, 46);
-    const lob = wahl(LOB[this.sprache] || LOB.de);
-    clearTimeout(this.wt);
-    if (this.einstellung.worte) setTimeout(() => { if (this.akt === a) sprich(lob, this.sprache, { hoehe: 1.2 }); }, 650);
   }
 
   /* ---------- Hinweise, wenn eine Weile nichts passiert ---------- */
@@ -458,7 +448,7 @@ export class Leser {
     n.addEventListener("animationend", () => n.remove());
     a.ebene.append(n);
   }
-  ruhe() { clearTimeout(this.ht); clearTimeout(this.wt); if (this.akt && this.akt.teilchen) this.akt.teilchen.ende(); }
+  ruhe() { clearTimeout(this.ht); if (this.akt && this.akt.teilchen) this.akt.teilchen.ende(); }
 
   /* ---------- Ende: das Ei schlüpft ---------- */
   baueEnde() {
@@ -504,5 +494,4 @@ export class Leser {
     return a;
   }
 
-  zahl(n) { return zahlwort(n, this.sprache); }
 }
