@@ -101,7 +101,9 @@ export class Memory {
     const e = { art, stand: "zu", gesehen: false, risse: 0 };
     e.ganz = bild("mganz", "ei-0");
     e.el = el("button", { class: "mei", type: "button", "aria-label": "Ei", style: { "--i": i } }, [
-      el("span", { class: "mloch" }), bild("mtier", "tier-" + art), bild("munten", "ei-unten"), bild("moben", "ei-oben"), e.ganz, bild("mnest", "nest")
+      el("span", { class: "mloch" }), bild("mtier", "tier-" + art), bild("munten", "ei-unten"), bild("moben", "ei-oben"), e.ganz, bild("mnest", "nest"),
+      // zum Mitlernen: der Name auf brasilianischem Portugiesisch, nur solange das Tier zu sehen ist
+      el("span", { class: "mname", lang: "pt-BR", "aria-hidden": "true", text: art === "stern" ? "uma estrela" : tierWort(art, "pt") })
     ]);
     e.el.addEventListener("click", () => this.tippe(e));
     return e;

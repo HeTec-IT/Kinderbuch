@@ -249,6 +249,8 @@ img { display: block; -webkit-user-drag: none; }
 .mganz, .moben, .munten { bottom: 13%; width: 62%; margin-left: -31%; transform-origin: 50% 90%; }
 .mtier { bottom: 14%; width: 82%; margin-left: -41%; transform-origin: 50% 92%; visibility: hidden; }
 .moben, .munten { visibility: hidden; }
+.mname { bottom: 1.5%; transform: translateX(-50%); padding: .12em .42em .16em; border-radius: 1em; background: var(--papier); color: var(--tinte); font: 700 max(12px, calc(var(--z) * .085))/1.2 var(--lese); white-space: nowrap; opacity: 0; transition: opacity .25s; }
+.mei[data-stand="offen"] .mname, .mei[data-stand="gefunden"] .mname { opacity: 1; }
 .mei.wackelt .mganz { animation: wackeln .5s; }
 .mei.wackelt .mtier, .mei.huepft .mtier { animation: sprung .7s; }
 .mei[data-stand="offen"] .mganz, .mei[data-stand="gefunden"] .mganz { visibility: hidden; }

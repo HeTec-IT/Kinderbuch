@@ -2,10 +2,10 @@
 export const TIERE = {
   fuchs: ["ein Fuchs", "uma raposa", "fuchs"], hase: ["ein Hase", "um coelho", "hase"], igel: ["ein Igel", "um ouriço", "igel"], eule: ["eine Eule", "uma coruja", "eule"],
   schaf: ["ein Schaf", "uma ovelha", "schaf"], kuh: ["eine Kuh", "uma vaca", "kuh"], frosch: ["ein Frosch", "um sapo", "frosch"], ente: ["eine Ente", "um pato", "ente"],
-  schwein: ["ein Schwein", "um porquinho", "schwein"], elefant: ["ein Elefant", "um elefante", "elefant"], katze: ["eine Katze", "um gato", "katze"], dino: ["ein Dino", "um dinossauro", "drache"],
+  schwein: ["ein Schwein", "um porco", "schwein"], elefant: ["ein Elefant", "um elefante", "elefant"], katze: ["eine Katze", "um gato", "katze"], dino: ["ein Dino", "um dinossauro", "drache"],
   hund: ["ein Hund", "um cachorro", "hund"], loewe: ["ein Löwe", "um leão", "loewe"], tiger: ["ein Tiger", "um tigre", "tiger"], affe: ["ein Affe", "um macaco", "affe"],
-  baer: ["ein Bär", "um urso", "baer"], panda: ["ein Panda", "um panda", "schmatzen"], koala: ["ein Koala", "um coala", "schnarchen"], maus: ["eine Maus", "um ratinho", "maus"],
-  pferd: ["ein Pferd", "um cavalo", "pferd"], zebra: ["ein Zebra", "uma zebra", "pferd"], giraffe: ["eine Giraffe", "uma girafa", "hm"], esel: ["ein Esel", "um burrinho", "esel"],
+  baer: ["ein Bär", "um urso", "baer"], panda: ["ein Panda", "um panda", "schmatzen"], koala: ["ein Koala", "um coala", "schnarchen"], maus: ["eine Maus", "um rato", "maus"],
+  pferd: ["ein Pferd", "um cavalo", "pferd"], zebra: ["ein Zebra", "uma zebra", "pferd"], giraffe: ["eine Giraffe", "uma girafa", "hm"], esel: ["ein Esel", "um burro", "esel"],
   krokodil: ["ein Krokodil", "um jacaré", "schnapp"], schildkroete: ["eine Schildkröte", "uma tartaruga", "schritte"], schlange: ["eine Schlange", "uma cobra", "schlange"], pinguin: ["ein Pinguin", "um pinguim", "pinguin"],
   flamingo: ["ein Flamingo", "um flamingo", "ente"], papagei: ["ein Papagei", "um papagaio", "papagei"], hahn: ["ein Hahn", "um galo", "hahn"], kueken: ["ein Küken", "um pintinho", "kueken"],
   wal: ["ein Wal", "uma baleia", "wal"], delfin: ["ein Delfin", "um golfinho", "delfin"], hai: ["ein Hai", "um tubarão", "platsch"], fisch: ["ein Fisch", "um peixe", "blasen"],
